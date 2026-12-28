@@ -1,1896 +1,1043 @@
 {
   "sessions": [
     {
-      "id": "r8-may-extra",
-      "name": "令和8年第2回羽島市議会（5月臨時会）",
-      "kind": "臨時会",
-      "starts_on": "2026-05-15",
-      "ends_on": "2026-05-15",
-      "status": "held",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260511giun.pdf",
-      "sort_order": 1,
-      "summary": "令和8年度の流れ：5月臨時会（正副議長改選）、6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。5月15日に1日間で開催。専決処分の承認4件・補正予算1件・動産取得1件・監査委員選任1件の計7件を収録しています。正副議長の改選が行われ、議長は原一郎議員、副議長は南谷清司議員となりました。懲罰動議も議題とされましたが、公式審議結果で件名・結果を確認できていないため未収録です。議員別賛否は公式の審議結果・賛否一覧で公表される形式です（令和6・7年分で確認）。令和8年分の審議結果PDFは2026年12月28日時点で特定できなかったため、結果は公式確認待ちとして「結果は公式サイトで未公表」としています。"
-    },
-    {
       "id": "r8-june",
-      "name": "令和8年第3回羽島市議会（6月定例会）",
+      "name": "令和8年第2回恵那市議会定例会（6月定例会）",
       "kind": "定例会",
-      "starts_on": "2026-06-05",
-      "ends_on": "2026-06-30",
+      "starts_on": "2026-05-26",
+      "ends_on": "2026-06-26",
       "status": "held",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
+      "sort_order": 1,
+      "summary": "令和8年度の流れ：6月定例会、9月定例会（令和7年度決算審査）、11月臨時会、12月定例会と続き、令和9年3月定例会が開催予定です。6月定例会は5月26日に招集され6月26日に閉会し、一般質問は6月17日・18日に9人が行いました。議決案件13件（専決処分の承認3件、条例関係4件、その他3件、補正予算2件、議員辞職勧告決議1件）は議会だよりNo.87（2026年9月1日発行）の議決結果に基づき、提出事項・報告事項も公式報道発表に基づき収録しています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。"
+    },
+    {
+      "id": "r8-sept",
+      "name": "令和8年第3回恵那市議会定例会（9月定例会）",
+      "kind": "定例会",
+      "starts_on": "2026-08-27",
+      "ends_on": "2026-09-29",
+      "status": "held",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_2_120260819gikainittei.pdf",
       "sort_order": 2,
-      "summary": "令和8年度の流れ：5月臨時会（正副議長改選）、6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。6月5日から6月30日まで開催。一般質問は6月15日から18日に16人が行いました。報告2件・諮問2件・議案29件・請願1件の計34件を収録しています。答弁要旨は議会だよりの縦書きPDFから正確に転記できていないため、通告段階として掲載しています（転記待ち）。議員別賛否は公式の審議結果・賛否一覧で公表される形式です（令和6・7年分で確認）。令和8年分の審議結果PDFは2026年12月28日時点で特定できなかったため、結果は公式確認待ちとして「結果は公式サイトで未公表」としています。"
+      "summary": "令和8年度の流れ：6月定例会の次に開かれた9月定例会で、8月27日に本会議が開かれ、決算審査特別委員会（9月9日・10日）で令和7年度決算が審査され、一般質問は9月24日・25日、最終本会議は9月29日でした。初日に財産の取得・人事案件等が議決されたことが総務文教委員会会議録に記されていますが、その件名・番号と、本会議の議決結果一覧・一般質問通告一覧は公式サイトで確認できなかったため、本seedには確認できた議案・決算・補正予算のみを収録し、結果は未公表として扱っています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。"
     },
     {
-      "id": "r8-september",
-      "name": "令和8年第4回羽島市議会（9月定例会）",
-      "kind": "定例会",
-      "starts_on": "2026-08-28",
-      "ends_on": "2026-09-18",
+      "id": "r8-nov",
+      "name": "令和8年第4回恵那市議会臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-11-17",
+      "ends_on": "2026-11-17",
       "status": "held",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/houdou1112_1.pdf",
       "sort_order": 3,
-      "summary": "令和8年度の流れ：5月臨時会（正副議長改選）、6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。議案書は令和8年8月28日提出で、最終日は9月18日です。一般質問は9月3日・4日・7日・8日に16人が行いました。市長提出案件29件（報告6件・議案15件・決算認定8件）を収録しています。請願・発議・懲罰案件は公式審議結果で確認できていないため未収録です（公式確認待ち）。答弁要旨は議会だよりの縦書きPDFから正確に転記できていないため、通告段階として掲載しています（転記待ち）。議員別賛否は公式の審議結果・賛否一覧で公表される形式です（令和6・7年分で確認）。令和8年分の審議結果PDFは2026年12月28日時点で特定できなかったため、結果は公式確認待ちとして「結果は公式サイトで未公表」としています。"
+      "summary": "令和8年度の流れ：9月定例会と12月定例会の間に開かれた臨時会で、11月17日に開催されました。公式報道発表（11月12日）によれば、報告事項1件（専決処分の報告：和解及び損害賠償の額を定めることについて）と議案1件（令和8年度恵那市一般会計補正予算（第6号））が提出されました。議案番号と議決結果は公式サイトで確認できなかったため、結果は未公表として扱っています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。"
     },
     {
-      "id": "r8-december",
-      "name": "令和8年第5回羽島市議会（12月定例会）",
+      "id": "r8-dec",
+      "name": "令和8年第5回恵那市議会定例会（12月定例会）",
       "kind": "定例会",
-      "starts_on": "2026-11-26",
-      "ends_on": "2026-12-18",
+      "starts_on": "2026-11-27",
+      "ends_on": null,
       "status": "held",
-      "source_url": "https://www.city.hashima.lg.jp/",
+      "source_url": "https://www.city.ena.lg.jp/gikai/index.html",
       "sort_order": 4,
-      "summary": "令和8年度の流れ：5月臨時会（正副議長改選）、6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。12月定例会は11月26日から12月18日まで開催され、一般質問は12月3日から8日に行われたとされていますが、2026年12月28日時点で公式の議案書・一般質問順序・審議結果PDFを特定できなかったため、議案・一般質問は未収録です（公式確認待ち・収録はここまで）。議員別賛否は公式の審議結果・賛否一覧で公表される形式です（令和6・7年分で確認）。令和8年分の審議結果PDFは2026年12月28日時点で特定できなかったため、結果は公式確認待ちとして「結果は公式サイトで未公表」としています。"
+      "summary": "令和8年度の流れ：11月臨時会の後に開かれた12月定例会で、11月27日に開会しました。閉会日、提出議案、一般質問の通告者・標題、議決結果は、2026年12月28日時点で公式サイトの資料で確認できなかったため、本seedには議案・一般質問を収録していません（未公表かどうかを含め、公式資料の公表・確認待ちです）。議会だよりの12月議会号も確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年3月定例会",
+      "name": "令和9年3月恵那市議会定例会",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.city.hashima.lg.jp/",
+      "source_url": "https://www.city.ena.lg.jp/gikai/index.html",
       "sort_order": 5,
-      "summary": "開催予定です。日程・議案・質問者は2026年12月28日時点で公式確認できていません。"
+      "summary": "令和8年度の流れ：6月・9月・12月の定例会と11月臨時会の次に予定される令和9年3月定例会です。日程・議案・一般質問は公式サイトで未公表のため、予定会期としてのみ掲載し、資料は入れていません。"
     }
   ],
   "bills": [
     {
-      "id": "hashima-r8-may-extra-01",
-      "session_id": "r8-may-extra",
-      "number_label": "承第2号",
-      "kind": "専決処分",
-      "title": "専決処分の報告並びにその承認について（専第3号 羽島市税条例の一部を改正する条例について）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf",
+      "id": "ena-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "提出事項",
+      "title": "令和7年陳情処理の経過及び結果報告書の提出について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "hashima-r8-may-extra-02",
-      "session_id": "r8-may-extra",
-      "number_label": "承第3号",
-      "kind": "専決処分",
-      "title": "専決処分の報告並びにその承認について（専第4号 羽島市国民健康保険税条例の一部を改正する条例について）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf",
+      "id": "ena-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "提出事項",
+      "title": "市の出資等に係る法人の経営状況を説明する書類の提出について（9法人分）",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "hashima-r8-may-extra-03",
-      "session_id": "r8-may-extra",
-      "number_label": "承第4号",
-      "kind": "専決処分",
-      "title": "専決処分の報告並びにその承認について（専第5号 令和7年度羽島市一般会計補正予算（第13号）について）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf",
+      "id": "ena-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "報告",
+      "title": "専決処分の報告について（和解及び損害賠償の額を定めることについて）",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "hashima-r8-may-extra-04",
-      "session_id": "r8-may-extra",
-      "number_label": "承第5号",
-      "kind": "専決処分",
-      "title": "専決処分の報告並びにその承認について（専第6号 令和7年度羽島市後期高齢者医療特別会計補正予算（第1号）について）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf",
+      "id": "ena-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "報告",
+      "title": "専決処分の報告について（和解及び損害賠償の額を定めることについて）",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "hashima-r8-may-extra-05",
-      "session_id": "r8-may-extra",
-      "number_label": "議第32号",
-      "kind": "議案",
-      "title": "令和8年度羽島市一般会計補正予算（第1号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf",
+      "id": "ena-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "報告",
+      "title": "令和7年度恵那市一般会計繰越明許費繰越計算書の報告について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "hashima-r8-may-extra-06",
-      "session_id": "r8-may-extra",
-      "number_label": "議第33号",
-      "kind": "議案",
-      "title": "動産の取得について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf",
+      "id": "ena-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "報告",
+      "title": "令和7年度恵那市介護保険事業特別会計繰越明許費繰越計算書の報告について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "hashima-r8-may-extra-07",
-      "session_id": "r8-may-extra",
-      "number_label": "議第34号",
-      "kind": "議案",
-      "title": "羽島市監査委員の選任について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/805tuikagian.pdf",
+      "id": "ena-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "報告",
+      "title": "令和7年度恵那市水道事業会計予算繰越計算書の報告について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "hashima-r8-june-01",
+      "id": "ena-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "報第3号",
+      "number_label": "番号は公式資料で未確認",
       "kind": "報告",
-      "title": "令和7年度羽島市一般会計予算繰越明許費繰越計算書の報告について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "hashima-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "報第4号",
-      "kind": "報告",
-      "title": "令和7年度羽島市下水道事業会計予算繰越計算書の報告について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "hashima-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "諮第3号",
-      "kind": "諮問",
-      "title": "人権擁護委員の候補者の推薦について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "hashima-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "諮第4号",
-      "kind": "諮問",
-      "title": "人権擁護委員の候補者の推薦について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "hashima-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "議第35号",
-      "kind": "議案",
-      "title": "羽島市農業委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "hashima-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議第36号",
-      "kind": "議案",
-      "title": "羽島市農業委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "hashima-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議第37号",
-      "kind": "議案",
-      "title": "羽島市農業委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "hashima-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "議第38号",
-      "kind": "議案",
-      "title": "羽島市農業委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "title": "令和7年度恵那市下水道事業会計予算繰越計算書の報告について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "hashima-r8-june-09",
+      "id": "ena-r8-june-09",
       "session_id": "r8-june",
-      "number_label": "議第39号",
-      "kind": "議案",
-      "title": "羽島市農業委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "報告",
+      "title": "令和7年度恵那市病院事業会計予算繰越計算書の報告について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "hashima-r8-june-10",
+      "id": "ena-r8-june-10",
       "session_id": "r8-june",
-      "number_label": "議第40号",
-      "kind": "議案",
-      "title": "羽島市農業委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "number_label": "専第5号",
+      "kind": "専決処分",
+      "title": "専決処分の承認について（恵那市税条例の一部改正について）",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "hashima-r8-june-11",
+      "id": "ena-r8-june-11",
       "session_id": "r8-june",
-      "number_label": "議第41号",
-      "kind": "議案",
-      "title": "羽島市農業委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "number_label": "専第6号",
+      "kind": "専決処分",
+      "title": "専決処分の承認について（恵那市都市計画税条例の一部改正について）",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "hashima-r8-june-12",
+      "id": "ena-r8-june-12",
       "session_id": "r8-june",
-      "number_label": "議第42号",
-      "kind": "議案",
-      "title": "羽島市農業委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "number_label": "専第7号",
+      "kind": "専決処分",
+      "title": "専決処分の承認について（恵那市地方活力向上地域における固定資産税の課税免除及び不均一課税に関する条例の一部改正について）",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "hashima-r8-june-13",
+      "id": "ena-r8-june-13",
       "session_id": "r8-june",
-      "number_label": "議第43号",
-      "kind": "議案",
-      "title": "羽島市農業委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "条例",
+      "title": "恵那市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "hashima-r8-june-14",
+      "id": "ena-r8-june-14",
       "session_id": "r8-june",
-      "number_label": "議第44号",
-      "kind": "議案",
-      "title": "羽島市農業委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "条例",
+      "title": "恵那市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "hashima-r8-june-15",
+      "id": "ena-r8-june-15",
       "session_id": "r8-june",
-      "number_label": "議第45号",
-      "kind": "議案",
-      "title": "羽島市農業委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "条例",
+      "title": "恵那市岩村地域特産物販売施設条例の廃止について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "hashima-r8-june-16",
-      "session_id": "r8-june",
-      "number_label": "議第46号",
-      "kind": "議案",
-      "title": "羽島市農業委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "hashima-r8-june-17",
-      "session_id": "r8-june",
-      "number_label": "議第47号",
-      "kind": "議案",
-      "title": "羽島市農業委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "hashima-r8-june-18",
-      "session_id": "r8-june",
-      "number_label": "議第48号",
-      "kind": "議案",
-      "title": "羽島市農業委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "hashima-r8-june-19",
-      "session_id": "r8-june",
-      "number_label": "議第49号",
-      "kind": "議案",
-      "title": "羽島市農業委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "hashima-r8-june-20",
-      "session_id": "r8-june",
-      "number_label": "議第50号",
-      "kind": "議案",
-      "title": "羽島市農業委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "hashima-r8-june-21",
-      "session_id": "r8-june",
-      "number_label": "議第51号",
-      "kind": "議案",
-      "title": "羽島市税条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "hashima-r8-june-22",
-      "session_id": "r8-june",
-      "number_label": "議第52号",
-      "kind": "議案",
-      "title": "羽島市手数料条例及び羽島市印鑑条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "hashima-r8-june-23",
+      "id": "ena-r8-june-16",
       "session_id": "r8-june",
       "number_label": "議第53号",
-      "kind": "議案",
-      "title": "羽島市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "hashima-r8-june-24",
-      "session_id": "r8-june",
-      "number_label": "議第54号",
-      "kind": "議案",
-      "title": "羽島市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "hashima-r8-june-25",
-      "session_id": "r8-june",
-      "number_label": "議第55号",
-      "kind": "議案",
-      "title": "羽島市岐阜羽島インター南部地区地区計画区域企業立地促進条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "hashima-r8-june-26",
-      "session_id": "r8-june",
-      "number_label": "議第56号",
-      "kind": "議案",
-      "title": "羽島市消防団員等公務災害補償条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "hashima-r8-june-27",
-      "session_id": "r8-june",
-      "number_label": "議第57号",
-      "kind": "議案",
-      "title": "令和8年度羽島市一般会計補正予算（第2号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "hashima-r8-june-28",
-      "session_id": "r8-june",
-      "number_label": "議第58号",
-      "kind": "議案",
-      "title": "令和8年度羽島市国民健康保険特別会計補正予算（第1号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "hashima-r8-june-29",
-      "session_id": "r8-june",
-      "number_label": "議第59号",
-      "kind": "議案",
-      "title": "動産の取得について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 29
-    },
-    {
-      "id": "hashima-r8-june-30",
-      "session_id": "r8-june",
-      "number_label": "議第60号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 30
-    },
-    {
-      "id": "hashima-r8-june-31",
-      "session_id": "r8-june",
-      "number_label": "議第61号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 31
-    },
-    {
-      "id": "hashima-r8-june-32",
-      "session_id": "r8-june",
-      "number_label": "議第62号",
-      "kind": "議案",
-      "title": "損害賠償の額を定めることについて",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 32
-    },
-    {
-      "id": "hashima-r8-june-33",
-      "session_id": "r8-june",
-      "number_label": "議第63号",
-      "kind": "議案",
-      "title": "市道路線の認定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 33
-    },
-    {
-      "id": "hashima-r8-june-34",
-      "session_id": "r8-june",
-      "number_label": "請第1号",
-      "kind": "請願",
-      "title": "自衛官募集に係る「対象者情報」（個人情報）提供の中止を求める請願",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
-      "source_is_pdf": true,
-      "sort_order": 34
-    },
-    {
-      "id": "hashima-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "報第5号",
-      "kind": "報告",
-      "title": "専決処分の報告について（専第7号 損害賠償の額を定めることについて）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "hashima-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "報第6号",
-      "kind": "報告",
-      "title": "専決処分の報告について（専第8号 損害賠償の額を定めることについて）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "hashima-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "報第7号",
-      "kind": "報告",
-      "title": "専決処分の報告について（専第9号 損害賠償の額を定めることについて）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "hashima-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "報第8号",
-      "kind": "報告",
-      "title": "令和7年度羽島市健全化判断比率の報告について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "hashima-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "報第9号",
-      "kind": "報告",
-      "title": "令和7年度羽島市資金不足比率の報告について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "hashima-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "報第10号",
-      "kind": "報告",
-      "title": "放棄した債権の報告について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "hashima-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "議第64号",
-      "kind": "議案",
-      "title": "羽島市公平委員会委員の選任について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "hashima-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議第65号",
-      "kind": "議案",
-      "title": "羽島市教育委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "hashima-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議第66号",
-      "kind": "議案",
-      "title": "羽島市不当要求行為等対策条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "hashima-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議第67号",
-      "kind": "議案",
-      "title": "羽島市福祉ふれあい会館条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "hashima-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議第68号",
-      "kind": "議案",
-      "title": "羽島市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "hashima-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "議第69号",
-      "kind": "議案",
-      "title": "羽島市廃棄物の処理及び清掃に関する条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "hashima-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議第70号",
-      "kind": "議案",
-      "title": "羽島市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "hashima-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "議第71号",
-      "kind": "議案",
-      "title": "羽島市景観条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "hashima-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "議第72号",
-      "kind": "議案",
-      "title": "羽島市駐車場条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "hashima-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "議第73号",
-      "kind": "議案",
-      "title": "羽島市火災予防条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "kind": "条例",
+      "title": "恵那市消防団員等公務災害補償条例の一部改正について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/reiwa8nenn2tuikagiann.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "hashima-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "議第74号",
-      "kind": "議案",
-      "title": "令和8年度羽島市一般会計補正予算（第3号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "id": "ena-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "その他",
+      "title": "財産の取得について（恵那消防団消防ポンプ自動車購入事業）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "hashima-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "議第75号",
-      "kind": "議案",
-      "title": "令和8年度羽島市国民健康保険特別会計補正予算（第2号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "id": "ena-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "その他",
+      "title": "財産の取得について（岩村消防署上矢作分署水槽付消防ポンプ自動車購入事業）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "hashima-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "議第76号",
-      "kind": "議案",
-      "title": "令和8年度羽島市介護保険特別会計補正予算（第1号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "id": "ena-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "その他",
+      "title": "市道路線の廃止について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "hashima-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "議第77号",
-      "kind": "議案",
-      "title": "市道路線の廃止について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "id": "ena-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "議第52号",
+      "kind": "補正予算",
+      "title": "令和8年度恵那市一般会計補正予算（第1号）",
+      "result": "可決（採決が分かれたもの）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/157_R8-6yosansyo.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "hashima-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "議第78号",
-      "kind": "議案",
-      "title": "市道路線の認定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "id": "ena-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "議第54号",
+      "kind": "補正予算",
+      "title": "令和8年度恵那市一般会計補正予算（第2号）",
+      "result": "可決（採決が分かれたもの）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/159_R8-6-2yosansyo.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "hashima-r8-september-22",
-      "session_id": "r8-september",
-      "number_label": "認第1号",
-      "kind": "決算認定",
-      "title": "令和7年度羽島市一般会計歳入歳出決算の認定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "id": "ena-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "決議",
+      "title": "各務美穂議員に対する議員辞職勧告決議について",
+      "result": "可決（採決が分かれたもの）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "hashima-r8-september-23",
-      "session_id": "r8-september",
-      "number_label": "認第2号",
-      "kind": "決算認定",
-      "title": "令和7年度羽島市国民健康保険特別会計歳入歳出決算の認定について",
+      "id": "ena-r8-sept-01",
+      "session_id": "r8-sept",
+      "number_label": "議第58号",
+      "kind": "条例",
+      "title": "恵那市情報通信技術を活用した行政の推進に関する条例の制定について",
       "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf",
       "source_is_pdf": true,
-      "sort_order": 23
+      "sort_order": 1
     },
     {
-      "id": "hashima-r8-september-24",
-      "session_id": "r8-september",
-      "number_label": "認第3号",
-      "kind": "決算認定",
-      "title": "令和7年度羽島市介護保険特別会計歳入歳出決算の認定について",
+      "id": "ena-r8-sept-02",
+      "session_id": "r8-sept",
+      "number_label": "議第59号",
+      "kind": "条例",
+      "title": "恵那市認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について",
       "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf",
       "source_is_pdf": true,
-      "sort_order": 24
+      "sort_order": 2
     },
     {
-      "id": "hashima-r8-september-25",
-      "session_id": "r8-september",
-      "number_label": "認第4号",
-      "kind": "決算認定",
-      "title": "令和7年度羽島市・羽島郡二町介護認定審査会事業特別会計歳入歳出決算の認定について",
+      "id": "ena-r8-sept-03",
+      "session_id": "r8-sept",
+      "number_label": "議第60号",
+      "kind": "条例",
+      "title": "恵那市税条例の一部改正について",
       "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf",
       "source_is_pdf": true,
-      "sort_order": 25
+      "sort_order": 3
     },
     {
-      "id": "hashima-r8-september-26",
-      "session_id": "r8-september",
-      "number_label": "認第5号",
-      "kind": "決算認定",
-      "title": "令和7年度羽島市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "id": "ena-r8-sept-04",
+      "session_id": "r8-sept",
+      "number_label": "議第62号",
+      "kind": "条例",
+      "title": "恵那市市立公園条例の一部改正について",
       "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf",
       "source_is_pdf": true,
-      "sort_order": 26
+      "sort_order": 4
     },
     {
-      "id": "hashima-r8-september-27",
-      "session_id": "r8-september",
-      "number_label": "認第6号",
+      "id": "ena-r8-sept-05",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式資料で未確認",
       "kind": "決算認定",
-      "title": "令和7年度羽島市病院事業会計決算の認定について",
+      "title": "令和7年度恵那市一般会計歳入歳出決算の認定について",
       "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf",
       "source_is_pdf": true,
-      "sort_order": 27
+      "sort_order": 5
     },
     {
-      "id": "hashima-r8-september-28",
-      "session_id": "r8-september",
-      "number_label": "認第7号",
+      "id": "ena-r8-sept-06",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式資料で未確認",
       "kind": "決算認定",
-      "title": "令和7年度羽島市水道事業会計決算の認定について",
+      "title": "令和7年度恵那市国民健康保険事業特別会計歳入歳出決算の認定について",
       "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf",
       "source_is_pdf": true,
-      "sort_order": 28
+      "sort_order": 6
     },
     {
-      "id": "hashima-r8-september-29",
-      "session_id": "r8-september",
-      "number_label": "認第8号",
+      "id": "ena-r8-sept-07",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式資料で未確認",
       "kind": "決算認定",
-      "title": "令和7年度羽島市下水道事業会計決算の認定について",
+      "title": "令和7年度恵那市介護保険事業特別会計歳入歳出決算の認定について",
       "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf",
       "source_is_pdf": true,
-      "sort_order": 29
+      "sort_order": 7
+    },
+    {
+      "id": "ena-r8-sept-08",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "決算認定",
+      "title": "令和7年度恵那市遠山財産区特別会計歳入歳出決算の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "ena-r8-sept-09",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "決算認定",
+      "title": "令和7年度恵那市上財産区特別会計歳入歳出決算の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "ena-r8-sept-10",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "決算認定",
+      "title": "令和7年度恵那市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "ena-r8-sept-11",
+      "session_id": "r8-sept",
+      "number_label": "議第74号",
+      "kind": "補正予算",
+      "title": "令和8年度恵那市一般会計補正予算（第4号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "ena-r8-sept-12",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "補正予算",
+      "title": "令和8年度恵那市国民健康保険事業特別会計補正予算（第1号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/164_R8-9yosanshiryou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "ena-r8-sept-13",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "補正予算",
+      "title": "令和8年度恵那市介護保険事業特別会計補正予算（第1号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/164_R8-9yosanshiryou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "ena-r8-sept-14",
+      "session_id": "r8-sept",
+      "number_label": "議第77号",
+      "kind": "補正予算",
+      "title": "令和8年度恵那市遠山財産区特別会計補正予算（第1号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "ena-r8-sept-15",
+      "session_id": "r8-sept",
+      "number_label": "議第78号",
+      "kind": "補正予算",
+      "title": "令和8年度恵那市上財産区特別会計補正予算（第1号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "ena-r8-sept-16",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "補正予算",
+      "title": "令和8年度恵那市後期高齢者医療特別会計補正予算（第1号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/164_R8-9yosanshiryou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "ena-r8-sept-17",
+      "session_id": "r8-sept",
+      "number_label": "議第80号",
+      "kind": "補正予算",
+      "title": "令和8年度恵那市一般会計補正予算（第5号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/houdou0917.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "ena-r8-nov-01",
+      "session_id": "r8-nov",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "報告",
+      "title": "専決処分の報告について（和解及び損害賠償の額を定めることについて）",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/houdou1112_1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "ena-r8-nov-02",
+      "session_id": "r8-nov",
+      "number_label": "番号は公式資料で未確認",
+      "kind": "補正予算",
+      "title": "令和8年度恵那市一般会計補正予算（第6号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/houdou1112_1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "hashima-r8-may-extra-01",
+      "bill_id": "ena-r8-june-01",
       "level": "normal",
-      "summary": "「専決処分の報告並びにその承認について（専第3号 羽島市税条例の一部を改正する条例について）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に承第2号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「専決処分の報告並びにその承認について（専第3号 羽島市税条例の一部を改正する条例について）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に承第2号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf"
+      "summary": "『令和7年陳情処理の経過及び結果報告書の提出について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和7年陳情処理の経過及び結果報告書の提出について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
     },
     {
-      "bill_id": "hashima-r8-may-extra-02",
+      "bill_id": "ena-r8-june-02",
       "level": "normal",
-      "summary": "「専決処分の報告並びにその承認について（専第4号 羽島市国民健康保険税条例の一部を改正する条例について）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に承第3号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「専決処分の報告並びにその承認について（専第4号 羽島市国民健康保険税条例の一部を改正する条例について）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に承第3号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf"
+      "summary": "『市の出資等に係る法人の経営状況を説明する書類の提出について（9法人分）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。提出事項は公式報道発表で11件とされています（陳情処理報告書1件と出資法人9法人分など）。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『市の出資等に係る法人の経営状況を説明する書類の提出について（9法人分）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。提出事項は公式報道発表で11件とされています（陳情処理報告書1件と出資法人9法人分など）。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
     },
     {
-      "bill_id": "hashima-r8-may-extra-03",
+      "bill_id": "ena-r8-june-03",
       "level": "normal",
-      "summary": "「専決処分の報告並びにその承認について（専第5号 令和7年度羽島市一般会計補正予算（第13号）について）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に承第4号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「専決処分の報告並びにその承認について（専第5号 令和7年度羽島市一般会計補正予算（第13号）について）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に承第4号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf"
+      "summary": "『専決処分の報告について（和解及び損害賠償の額を定めることについて）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『専決処分の報告について（和解及び損害賠償の額を定めることについて）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
     },
     {
-      "bill_id": "hashima-r8-may-extra-04",
+      "bill_id": "ena-r8-june-04",
       "level": "normal",
-      "summary": "「専決処分の報告並びにその承認について（専第6号 令和7年度羽島市後期高齢者医療特別会計補正予算（第1号）について）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に承第5号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「専決処分の報告並びにその承認について（専第6号 令和7年度羽島市後期高齢者医療特別会計補正予算（第1号）について）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に承第5号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf"
+      "summary": "『専決処分の報告について（和解及び損害賠償の額を定めることについて）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『専決処分の報告について（和解及び損害賠償の額を定めることについて）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
     },
     {
-      "bill_id": "hashima-r8-may-extra-05",
+      "bill_id": "ena-r8-june-05",
       "level": "normal",
-      "summary": "「令和8年度羽島市一般会計補正予算（第1号）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に議第32号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和8年度羽島市一般会計補正予算（第1号）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に議第32号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf"
+      "summary": "『令和7年度恵那市一般会計繰越明許費繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和7年度恵那市一般会計繰越明許費繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
     },
     {
-      "bill_id": "hashima-r8-may-extra-06",
+      "bill_id": "ena-r8-june-06",
       "level": "normal",
-      "summary": "「動産の取得について」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に議第33号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「動産の取得について」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に議第33号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf"
+      "summary": "『令和7年度恵那市介護保険事業特別会計繰越明許費繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和7年度恵那市介護保険事業特別会計繰越明許費繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
     },
     {
-      "bill_id": "hashima-r8-may-extra-07",
+      "bill_id": "ena-r8-june-07",
       "level": "normal",
-      "summary": "「羽島市監査委員の選任について」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に議第34号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市監査委員の選任について」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に議第34号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/805tuikagian.pdf"
+      "summary": "『令和7年度恵那市水道事業会計予算繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和7年度恵那市水道事業会計予算繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-01",
+      "bill_id": "ena-r8-june-08",
       "level": "normal",
-      "summary": "「令和7年度羽島市一般会計予算繰越明許費繰越計算書の報告について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に報第3号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和7年度羽島市一般会計予算繰越明許費繰越計算書の報告について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に報第3号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『令和7年度恵那市下水道事業会計予算繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和7年度恵那市下水道事業会計予算繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-02",
+      "bill_id": "ena-r8-june-09",
       "level": "normal",
-      "summary": "「令和7年度羽島市下水道事業会計予算繰越計算書の報告について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に報第4号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和7年度羽島市下水道事業会計予算繰越計算書の報告について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に報第4号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『令和7年度恵那市病院事業会計予算繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和7年度恵那市病院事業会計予算繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-03",
+      "bill_id": "ena-r8-june-10",
       "level": "normal",
-      "summary": "「人権擁護委員の候補者の推薦について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に諮第3号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「人権擁護委員の候補者の推薦について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に諮第3号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『専決処分の承認について（恵那市税条例の一部改正について）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に専第5号として掲載されています。結果は『承認（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『専決処分の承認について（恵那市税条例の一部改正について）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に専第5号として掲載されています。結果は『承認（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-04",
+      "bill_id": "ena-r8-june-11",
       "level": "normal",
-      "summary": "「人権擁護委員の候補者の推薦について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に諮第4号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「人権擁護委員の候補者の推薦について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に諮第4号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『専決処分の承認について（恵那市都市計画税条例の一部改正について）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に専第6号として掲載されています。結果は『承認（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『専決処分の承認について（恵那市都市計画税条例の一部改正について）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に専第6号として掲載されています。結果は『承認（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-05",
+      "bill_id": "ena-r8-june-12",
       "level": "normal",
-      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第35号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第35号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『専決処分の承認について（恵那市地方活力向上地域における固定資産税の課税免除及び不均一課税に関する条例の一部改正について）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に専第7号として掲載されています。結果は『承認（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『専決処分の承認について（恵那市地方活力向上地域における固定資産税の課税免除及び不均一課税に関する条例の一部改正について）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に専第7号として掲載されています。結果は『承認（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-06",
+      "bill_id": "ena-r8-june-13",
       "level": "normal",
-      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第36号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第36号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『恵那市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『恵那市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-07",
+      "bill_id": "ena-r8-june-14",
       "level": "normal",
-      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第37号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第37号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『恵那市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『恵那市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-08",
+      "bill_id": "ena-r8-june-15",
       "level": "normal",
-      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第38号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第38号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『恵那市岩村地域特産物販売施設条例の廃止について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『恵那市岩村地域特産物販売施設条例の廃止について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-09",
+      "bill_id": "ena-r8-june-16",
       "level": "normal",
-      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第39号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第39号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『恵那市消防団員等公務災害補償条例の一部改正について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に議第53号として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。6月18日提出の追加議案です。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『恵那市消防団員等公務災害補償条例の一部改正について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に議第53号として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。6月18日提出の追加議案です。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/reiwa8nenn2tuikagiann.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-10",
+      "bill_id": "ena-r8-june-17",
       "level": "normal",
-      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第40号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第40号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『財産の取得について（恵那消防団消防ポンプ自動車購入事業）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『財産の取得について（恵那消防団消防ポンプ自動車購入事業）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-11",
+      "bill_id": "ena-r8-june-18",
       "level": "normal",
-      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第41号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第41号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『財産の取得について（岩村消防署上矢作分署水槽付消防ポンプ自動車購入事業）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『財産の取得について（岩村消防署上矢作分署水槽付消防ポンプ自動車購入事業）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-12",
+      "bill_id": "ena-r8-june-19",
       "level": "normal",
-      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第42号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第42号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『市道路線の廃止について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議会だよりNo.87の議決結果では『市道路線の廃止について』と掲載されていますが、提出時の公式報道発表と議会だよりの議案概要では『市道路線の認定について』とされており、件名表記に食い違いがあります。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『市道路線の廃止について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議会だよりNo.87の議決結果では『市道路線の廃止について』と掲載されていますが、提出時の公式報道発表と議会だよりの議案概要では『市道路線の認定について』とされており、件名表記に食い違いがあります。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-13",
+      "bill_id": "ena-r8-june-20",
       "level": "normal",
-      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第43号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第43号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『令和8年度恵那市一般会計補正予算（第1号）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に議第52号として掲載されています。結果は『可決（採決が分かれたもの）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は議会だよりNo.87の賛否表に掲載されています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和8年度恵那市一般会計補正予算（第1号）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に議第52号として掲載されています。結果は『可決（採決が分かれたもの）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は議会だよりNo.87の賛否表に掲載されています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/157_R8-6yosansyo.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-14",
+      "bill_id": "ena-r8-june-21",
       "level": "normal",
-      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第44号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第44号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『令和8年度恵那市一般会計補正予算（第2号）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に議第54号として掲載されています。結果は『可決（採決が分かれたもの）』です。公式資料（恵那市公式ホームページ）に基づきます。6月18日提出の追加議案です。議員別賛否は議会だよりNo.87の賛否表に掲載されています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和8年度恵那市一般会計補正予算（第2号）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に議第54号として掲載されています。結果は『可決（採決が分かれたもの）』です。公式資料（恵那市公式ホームページ）に基づきます。6月18日提出の追加議案です。議員別賛否は議会だよりNo.87の賛否表に掲載されています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/159_R8-6-2yosansyo.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-15",
+      "bill_id": "ena-r8-june-22",
       "level": "normal",
-      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第45号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第45号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『各務美穂議員に対する議員辞職勧告決議について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（採決が分かれたもの）』です。公式資料（恵那市公式ホームページ）に基づきます。最終日の6月26日に決議され、決議文全文と議員別賛否（当該議員は除斥）が議会だよりNo.87に掲載されています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『各務美穂議員に対する議員辞職勧告決議について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（採決が分かれたもの）』です。公式資料（恵那市公式ホームページ）に基づきます。最終日の6月26日に決議され、決議文全文と議員別賛否（当該議員は除斥）が議会だよりNo.87に掲載されています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-16",
+      "bill_id": "ena-r8-sept-01",
       "level": "normal",
-      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第46号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第46号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『恵那市情報通信技術を活用した行政の推進に関する条例の制定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第58号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）では原案のとおり可決すべきものと決しました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『恵那市情報通信技術を活用した行政の推進に関する条例の制定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第58号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）では原案のとおり可決すべきものと決しました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-17",
+      "bill_id": "ena-r8-sept-02",
       "level": "normal",
-      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第47号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第47号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『恵那市認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第59号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）では原案のとおり可決すべきものと決しました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『恵那市認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第59号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）では原案のとおり可決すべきものと決しました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-18",
+      "bill_id": "ena-r8-sept-03",
       "level": "normal",
-      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第48号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第48号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『恵那市税条例の一部改正について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第60号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）で審査されました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『恵那市税条例の一部改正について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第60号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）で審査されました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-19",
+      "bill_id": "ena-r8-sept-04",
       "level": "normal",
-      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第49号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第49号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『恵那市市立公園条例の一部改正について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第62号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）で審査されました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『恵那市市立公園条例の一部改正について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第62号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）で審査されました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-20",
+      "bill_id": "ena-r8-sept-05",
       "level": "normal",
-      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第50号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第50号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『令和7年度恵那市一般会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和7年度恵那市一般会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-21",
+      "bill_id": "ena-r8-sept-06",
       "level": "normal",
-      "summary": "「羽島市税条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第51号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市税条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第51号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『令和7年度恵那市国民健康保険事業特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和7年度恵那市国民健康保険事業特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-22",
+      "bill_id": "ena-r8-sept-07",
       "level": "normal",
-      "summary": "「羽島市手数料条例及び羽島市印鑑条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第52号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市手数料条例及び羽島市印鑑条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第52号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『令和7年度恵那市介護保険事業特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和7年度恵那市介護保険事業特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-23",
+      "bill_id": "ena-r8-sept-08",
       "level": "normal",
-      "summary": "「羽島市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第53号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第53号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『令和7年度恵那市遠山財産区特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和7年度恵那市遠山財産区特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-24",
+      "bill_id": "ena-r8-sept-09",
       "level": "normal",
-      "summary": "「羽島市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第54号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第54号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『令和7年度恵那市上財産区特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和7年度恵那市上財産区特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-25",
+      "bill_id": "ena-r8-sept-10",
       "level": "normal",
-      "summary": "「羽島市岐阜羽島インター南部地区地区計画区域企業立地促進条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第55号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市岐阜羽島インター南部地区地区計画区域企業立地促進条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第55号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『令和7年度恵那市後期高齢者医療特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和7年度恵那市後期高齢者医療特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-26",
+      "bill_id": "ena-r8-sept-11",
       "level": "normal",
-      "summary": "「羽島市消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第56号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第56号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『令和8年度恵那市一般会計補正予算（第4号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第74号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）では所管部分について原案のとおり可決すべきものと決しました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和8年度恵那市一般会計補正予算（第4号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第74号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）では所管部分について原案のとおり可決すべきものと決しました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-27",
+      "bill_id": "ena-r8-sept-12",
       "level": "normal",
-      "summary": "「令和8年度羽島市一般会計補正予算（第2号）について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第57号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和8年度羽島市一般会計補正予算（第2号）について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第57号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『令和8年度恵那市国民健康保険事業特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和8年度恵那市国民健康保険事業特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/164_R8-9yosanshiryou.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-28",
+      "bill_id": "ena-r8-sept-13",
       "level": "normal",
-      "summary": "「令和8年度羽島市国民健康保険特別会計補正予算（第1号）について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第58号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和8年度羽島市国民健康保険特別会計補正予算（第1号）について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第58号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『令和8年度恵那市介護保険事業特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和8年度恵那市介護保険事業特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/164_R8-9yosanshiryou.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-29",
+      "bill_id": "ena-r8-sept-14",
       "level": "normal",
-      "summary": "「動産の取得について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第59号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「動産の取得について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第59号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『令和8年度恵那市遠山財産区特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第77号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和8年度恵那市遠山財産区特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第77号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-30",
+      "bill_id": "ena-r8-sept-15",
       "level": "normal",
-      "summary": "「工事請負契約の締結について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第60号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「工事請負契約の締結について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第60号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『令和8年度恵那市上財産区特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第78号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和8年度恵那市上財産区特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第78号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-31",
+      "bill_id": "ena-r8-sept-16",
       "level": "normal",
-      "summary": "「工事請負契約の締結について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第61号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「工事請負契約の締結について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第61号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『令和8年度恵那市後期高齢者医療特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和8年度恵那市後期高齢者医療特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/164_R8-9yosanshiryou.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-32",
+      "bill_id": "ena-r8-sept-17",
       "level": "normal",
-      "summary": "「損害賠償の額を定めることについて」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第62号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「損害賠償の額を定めることについて」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第62号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『令和8年度恵那市一般会計補正予算（第5号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第80号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。9月24日の本会議に追加上程された追加議案です。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和8年度恵那市一般会計補正予算（第5号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第80号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。9月24日の本会議に追加上程された追加議案です。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/houdou0917.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-33",
+      "bill_id": "ena-r8-nov-01",
       "level": "normal",
-      "summary": "「市道路線の認定について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第63号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「市道路線の認定について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第63号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+      "summary": "『専決処分の報告について（和解及び損害賠償の額を定めることについて）』は、令和8年第4回恵那市議会臨時会の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『専決処分の報告について（和解及び損害賠償の額を定めることについて）』は、令和8年第4回恵那市議会臨時会の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/houdou1112_1.pdf"
     },
     {
-      "bill_id": "hashima-r8-june-34",
+      "bill_id": "ena-r8-nov-02",
       "level": "normal",
-      "summary": "「自衛官募集に係る「対象者情報」（個人情報）提供の中止を求める請願」は、令和8年第3回羽島市議会（6月定例会）の公式資料に請第1号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「自衛官募集に係る「対象者情報」（個人情報）提供の中止を求める請願」は、令和8年第3回羽島市議会（6月定例会）の公式資料に請第1号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-01",
-      "level": "normal",
-      "summary": "「専決処分の報告について（専第7号 損害賠償の額を定めることについて）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第5号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「専決処分の報告について（専第7号 損害賠償の額を定めることについて）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第5号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-02",
-      "level": "normal",
-      "summary": "「専決処分の報告について（専第8号 損害賠償の額を定めることについて）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第6号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「専決処分の報告について（専第8号 損害賠償の額を定めることについて）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第6号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-03",
-      "level": "normal",
-      "summary": "「専決処分の報告について（専第9号 損害賠償の額を定めることについて）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第7号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「専決処分の報告について（専第9号 損害賠償の額を定めることについて）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第7号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-04",
-      "level": "normal",
-      "summary": "「令和7年度羽島市健全化判断比率の報告について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第8号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和7年度羽島市健全化判断比率の報告について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第8号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-05",
-      "level": "normal",
-      "summary": "「令和7年度羽島市資金不足比率の報告について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第9号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和7年度羽島市資金不足比率の報告について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第9号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-06",
-      "level": "normal",
-      "summary": "「放棄した債権の報告について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第10号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「放棄した債権の報告について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第10号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-07",
-      "level": "normal",
-      "summary": "「羽島市公平委員会委員の選任について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第64号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市公平委員会委員の選任について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第64号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-08",
-      "level": "normal",
-      "summary": "「羽島市教育委員会委員の任命について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第65号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市教育委員会委員の任命について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第65号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-09",
-      "level": "normal",
-      "summary": "「羽島市不当要求行為等対策条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第66号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市不当要求行為等対策条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第66号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-10",
-      "level": "normal",
-      "summary": "「羽島市福祉ふれあい会館条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第67号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市福祉ふれあい会館条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第67号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-11",
-      "level": "normal",
-      "summary": "「羽島市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第68号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第68号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-12",
-      "level": "normal",
-      "summary": "「羽島市廃棄物の処理及び清掃に関する条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第69号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市廃棄物の処理及び清掃に関する条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第69号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-13",
-      "level": "normal",
-      "summary": "「羽島市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第70号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第70号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-14",
-      "level": "normal",
-      "summary": "「羽島市景観条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第71号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市景観条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第71号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-15",
-      "level": "normal",
-      "summary": "「羽島市駐車場条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第72号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市駐車場条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第72号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-16",
-      "level": "normal",
-      "summary": "「羽島市火災予防条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第73号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「羽島市火災予防条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第73号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-17",
-      "level": "normal",
-      "summary": "「令和8年度羽島市一般会計補正予算（第3号）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第74号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和8年度羽島市一般会計補正予算（第3号）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第74号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-18",
-      "level": "normal",
-      "summary": "「令和8年度羽島市国民健康保険特別会計補正予算（第2号）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第75号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和8年度羽島市国民健康保険特別会計補正予算（第2号）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第75号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-19",
-      "level": "normal",
-      "summary": "「令和8年度羽島市介護保険特別会計補正予算（第1号）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第76号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和8年度羽島市介護保険特別会計補正予算（第1号）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第76号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-20",
-      "level": "normal",
-      "summary": "「市道路線の廃止について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第77号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「市道路線の廃止について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第77号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-21",
-      "level": "normal",
-      "summary": "「市道路線の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第78号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「市道路線の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第78号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-22",
-      "level": "normal",
-      "summary": "「令和7年度羽島市一般会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第1号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和7年度羽島市一般会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第1号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-23",
-      "level": "normal",
-      "summary": "「令和7年度羽島市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第2号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和7年度羽島市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第2号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-24",
-      "level": "normal",
-      "summary": "「令和7年度羽島市介護保険特別会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第3号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和7年度羽島市介護保険特別会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第3号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-25",
-      "level": "normal",
-      "summary": "「令和7年度羽島市・羽島郡二町介護認定審査会事業特別会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第4号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和7年度羽島市・羽島郡二町介護認定審査会事業特別会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第4号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-26",
-      "level": "normal",
-      "summary": "「令和7年度羽島市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第5号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和7年度羽島市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第5号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-27",
-      "level": "normal",
-      "summary": "「令和7年度羽島市病院事業会計決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第6号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和7年度羽島市病院事業会計決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第6号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-28",
-      "level": "normal",
-      "summary": "「令和7年度羽島市水道事業会計決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第7号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和7年度羽島市水道事業会計決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第7号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
-    },
-    {
-      "bill_id": "hashima-r8-september-29",
-      "level": "normal",
-      "summary": "「令和7年度羽島市下水道事業会計決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第8号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "body": "「令和7年度羽島市下水道事業会計決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第8号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+      "summary": "『令和8年度恵那市一般会計補正予算（第6号）』は、令和8年第4回恵那市議会臨時会の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "body": "『令和8年度恵那市一般会計補正予算（第6号）』は、令和8年第4回恵那市議会臨時会の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/houdou1112_1.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "河﨑周平",
-      "faction": "清和クラブ",
+      "member_name": "服部紀史",
+      "faction": "新政会",
       "topics": [
-        "災害に備えた防災力の向上について",
-        "市民の移動安全と活動機会確保について",
-        "酷暑から市民を守る対策について"
+        "希望のもてる地域づくり～土地利用構想の具現化に向けて～"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "answer_summary": "立地適正化計画の居住誘導区域内外で住宅開発支援に地域差がある現状を問われ、市は旧恵南地域など区域外のニーズも把握し、開発支援補助制度の見直し（面積要件や補助上限など）を検討すると答えました（議会だよりNo.87）。",
+      "notice_only": false,
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "南谷佳寛",
-      "faction": "清風クラブ",
+      "member_name": "佐々木透",
+      "faction": "無所属（リベラルえな）",
       "topics": [
-        "今後の市の財政課題について",
-        "市民病院の経営改善について",
-        "企業誘致について"
+        "大規模山林火災への備えと予防対策について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "answer_summary": "市の面積の多くが山林である中での山林火災のリスクと予防を問われ、市は令和8年1月から運用される林野火災注意報・警報の周知や、火気の取扱いに関する注意喚起、市民メールや防災行政無線等での呼びかけを行うと答えました（議会だよりNo.87）。",
+      "notice_only": false,
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "粟津明",
-      "faction": "自由クラブ",
+      "member_name": "千賀丈史",
+      "faction": "無所属",
       "topics": [
-        "羽島市民病院の現状と今後の経営方針について"
+        "女性の就労支援について",
+        "中山道大井宿の活用について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "answer_summary": "女性の就労・活躍支援については、デジタル人材育成や両立支援、働きやすい環境づくりへの働きかけを行うと答えました。中山道大井宿については、観光とふるさと学習の双方から活用し、関係団体と連携して回遊性を高めていくと答えました（議会だよりNo.87）。",
+      "notice_only": false,
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "豊島保夫",
-      "faction": "元気・羽島クラブ",
+      "member_name": "猿渡南江",
+      "faction": "日本共産党",
       "topics": [
-        "ごみの出し方等について",
-        "施設の使用料等について"
+        "恵那市の保有債券「含み損」その後の対応について",
+        "中山間地域における農業の持続的発展のために"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "answer_summary": "保有債券については、公金管理運用委員会で決定された基本方針に基づき、超長期国債などは満期まで保有する方針を当面継続すると答えました。農業については、耕作放棄地の発生防止や集落機能の維持、鳥獣害対策などを地域ぐるみで支えていくと答えました（議会だよりNo.87）。",
+      "notice_only": false,
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "後藤徹",
-      "faction": "公明党",
+      "member_name": "秋山佳寛",
+      "faction": "無所属",
       "topics": [
-        "市民へのリフィル処方箋の周知について",
-        "街路樹・公園樹木の安全管理について",
-        "防災DXについて"
+        "市民の健康増進について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "answer_summary": "健診データの活用や受診率向上を問われ、市は年齢に応じた健診を実施し、結果に基づく健康管理や受診勧奨、保健師による丁寧な説明・相談体制づくりに努めると答えました（議会だよりNo.87）。",
+      "notice_only": false,
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "堀隆和",
-      "faction": "正統派・無所属の会",
+      "member_name": "町野道明",
+      "faction": "無所属（公明党）",
       "topics": [
-        "道路整備と羽島市の発展について",
-        "学校・学級の規模とこれからの羽島市の教育について"
+        "防災と安全について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "answer_summary": "事前防災や避難の在り方、交通安全を問われ、市は住宅の耐震化・家具固定化の普及啓発、防災士の育成、避難行動要支援者への支援体制づくり、自転車利用のルール周知などに取り組むと答えました（議会だよりNo.87）。",
+      "notice_only": false,
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "花村隆",
-      "faction": "日本共産党羽島市議団",
+      "member_name": "高橋隼人",
+      "faction": "新政会",
       "topics": [
-        "生活保護、要保護・準要保護就学援助制度について",
-        "羽島市の教育について",
-        "ペットについて"
+        "少子化・未婚化時代における若者支援と希望を持てる地域づくりについて",
+        "子育て支援パッケージの充実と魅力あるまちづくりについて"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "answer_summary": "若者支援については、婚活イベントなど地域資源を生かした取組を展開すると答えました。子育て支援については、学校給食費の実質無償化や保育料の負担軽減など、令和8年度施策を進め、子どもたちが安心して過ごせる環境の充実を図ると答えました（議会だよりNo.87）。",
+      "notice_only": false,
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-june",
-      "member_name": "近藤伸二",
-      "faction": "新伸会",
+      "member_name": "伊藤勝彦",
+      "faction": "新政会",
       "topics": [
-        "学校施設と人口減少への対応について",
-        "プロ野球・中日ドラゴンズ2軍拠点施設の誘致について",
-        "今後の農業政策について"
+        "恵那市の公共交通の在り方"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "answer_summary": "公共交通の現状と課題を問われ、市は明智・上矢作地域でのデマンド交通等の取組を踏まえ、住民ニーズを的確に把握して次期地域公共交通計画の策定を進め、令和9年3月を目途に計画案を作成すると答えました（議会だよりNo.87）。",
+      "notice_only": false,
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-june",
-      "member_name": "川柳雅裕",
-      "faction": null,
+      "member_name": "平林多津子",
+      "faction": "日本共産党",
       "topics": [
-        "中東情勢の混乱による物資不足などの影響と対策について",
-        "名鉄「羽島市役所前駅」周辺の整備構想と交通滞留の解消について",
-        "頑張れ、羽島市民病院「市民の財産であり、安心の砦である病院を、市民の手で支え、育てる」ために、「ファンクラブ」型ボランティア組織の創設について"
+        "空家等対策計画と移住定住政策について",
+        "「よりそう子育て支援」のための体制について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "answer_summary": "空き家対策については、空き家バンクの登録・成約状況や移住定住の実績を示し、所有者への登録奨励や関係団体・民間事業者との連携により利活用を促進すると答えました（議会だよりNo.87）。",
+      "notice_only": false,
+      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
       "sort_order": 9
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "野口佳宏",
-      "faction": null,
-      "topics": [
-        "生物多様性施策について",
-        "イタセンパラの保護について",
-        "学校外活動における安全対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "安藤誠",
-      "faction": "清風クラブ",
-      "topics": [
-        "羽島市くらし応援商品券事業について",
-        "小中学生の登下校の安全指導について",
-        "水防団活動の現状と災害対応について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "南谷清司",
-      "faction": null,
-      "topics": [
-        "市長の県市長会長就任の意義について",
-        "市職員の自家用車による出張について",
-        "青少年育成とスポーツ文化振興について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "藤川貴雄",
-      "faction": null,
-      "topics": [
-        "「ふるさと住民登録制度」について",
-        "自治体DXについて",
-        "自転車の安全対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "山田紘治",
-      "faction": null,
-      "topics": [
-        "LRT構想について",
-        "中日ドラゴンズ2軍球場施設応募について",
-        "美濃縞伝承館の継承の活動場所提供について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "安井智子",
-      "faction": null,
-      "topics": [
-        "マイナンバーカードについて",
-        "命と暮らしを守る地域力の向上について",
-        "ナフサショックについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "佐藤健",
-      "faction": null,
-      "topics": [
-        "朝鮮学校補助金について",
-        "ごみの処理や自治会負担軽減",
-        "自治会の強制的共同募金からの移行と、寄付の充実に向けた税額控除の広報のあり方について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
-      "sort_order": 16
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "安藤誠",
-      "faction": "清風クラブ",
-      "topics": [
-        "羽島市民病院の経営改善について",
-        "保育人材の確保と羽島市独自の保育士ジョブフェア開催について",
-        "高齢者インフルエンザ予防接種について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "河﨑周平",
-      "faction": "清和クラブ",
-      "topics": [
-        "誰一人取り残さない子育て支援について",
-        "多様な学びと地域連携の推進について",
-        "官民共創によるまちづくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "豊島保夫",
-      "faction": "元気・羽島クラブ",
-      "topics": [
-        "子どもたちを対象にしたスポーツ関係団体・クラブ等に対するハラスメント対策と個人負担の重荷について",
-        "小中学校等における児童・生徒・教職員の近況について",
-        "地域猫活動への支援と災害時のペットの避難対応について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "後藤徹",
-      "faction": "公明党",
-      "topics": [
-        "感震ブレーカーの普及促進について",
-        "高齢者の肺炎予防対策について",
-        "生涯学習とデジタルデバイド対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "佐藤健",
-      "faction": null,
-      "topics": [
-        "粗大ごみの戸別回収の利便性向上",
-        "市職員資格等取得助成金交付規程の現代化",
-        "猫の不妊手術の支援充実",
-        "新幹線の終電の延長など",
-        "街灯不足について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "粟津明",
-      "faction": "自由クラブ",
-      "topics": [
-        "羽島市民病院の今後の経営方針について",
-        "物価高騰対応重点支援地方創生臨時交付金について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "近藤伸二",
-      "faction": "新伸会",
-      "topics": [
-        "令和8年熊本地震を教訓とした災害対応について",
-        "指定管理者への職員派遣について",
-        "観光事業と花火大会について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "花村隆",
-      "faction": "日本共産党羽島市議団",
-      "topics": [
-        "羽島市の教育について",
-        "避難所の環境改善について",
-        "補聴器購入費の一部助成について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "南谷佳寛",
-      "faction": "清風クラブ",
-      "topics": [
-        "持続可能な自治会活動について",
-        "高齢者の社会参画と生きがいづくりについて",
-        "雑草・雑木の管理について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "堀隆和",
-      "faction": "正統派・無所属の会",
-      "topics": [
-        "ごみの不法投棄問題の対応について",
-        "羽島市の観光資源と観光行政について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "安井智子",
-      "faction": null,
-      "topics": [
-        "審議会等における女性登用の加速と「女性人材バンク」の活性化について",
-        "「子育て支援企業認証制度」の普及について",
-        "女性活躍の推進と女性消防吏員の採用について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "南谷清司",
-      "faction": null,
-      "topics": [
-        "消費税減税の市財政への影響について",
-        "中学生年代のスポーツ文化環境について",
-        "ネット利用を巡る青少年育成について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "藤川貴雄",
-      "faction": null,
-      "topics": [
-        "外国語教育の現状と今後について",
-        "「羽島市くらし応援商品券事業」について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "川柳雅裕",
-      "faction": null,
-      "topics": [
-        "災害時の避難・物資確保や避難所の高温対策について",
-        "頑張れ、羽島市民病院「大切な市民病院を市民で支え守るために」寄附やスポンサーの開拓、有料広告などによる収入増について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "後藤國弘",
-      "faction": null,
-      "topics": [
-        "消防行政について",
-        "大規模災害に備えて",
-        "ゴミ集積所の管理について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "野口佳宏",
-      "faction": null,
-      "topics": [
-        "子ども達への安全対策",
-        "ボランティア環境の充実について",
-        "子ども会組織の現状と将来に向けた取り組みについて",
-        "公共施設の雨漏り対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
-      "sort_order": 16
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "河﨑周平",
+      "name": "各務美穂",
       "role": null,
-      "faction": "清和クラブ",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "faction": "無所属",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     },
     {
       "seat_number": 2,
-      "name": "安藤誠",
-      "role": null,
-      "faction": "清風クラブ",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "name": "高橋隼人",
+      "role": "総務文教副委員長",
+      "faction": "新政会",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     },
     {
       "seat_number": 3,
-      "name": "後藤徹",
+      "name": "千賀丈史",
       "role": null,
-      "faction": "公明党",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "faction": "無所属",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     },
     {
       "seat_number": 4,
-      "name": "佐藤健",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "name": "渡辺武彦",
+      "role": "市民福祉副委員長",
+      "faction": "新政会",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     },
     {
       "seat_number": 5,
-      "name": "南谷清司",
-      "role": "副議長",
-      "faction": null,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "name": "林貴光",
+      "role": "監査委員",
+      "faction": "新政会",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     },
     {
       "seat_number": 6,
-      "name": "粟津明",
-      "role": null,
-      "faction": "自由クラブ",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "name": "太田敦之",
+      "role": "総務文教委員長・議会運営副委員長",
+      "faction": "新政会",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     },
     {
       "seat_number": 7,
-      "name": "原一郎",
-      "role": "議長",
-      "faction": null,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "name": "秋山佳寛",
+      "role": null,
+      "faction": "無所属",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     },
     {
       "seat_number": 8,
-      "name": "安井智子",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "name": "服部紀史",
+      "role": "副議長",
+      "faction": "新政会",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     },
     {
       "seat_number": 9,
-      "name": "川柳雅裕",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "name": "伊藤勝彦",
+      "role": "市民福祉委員長",
+      "faction": "新政会",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     },
     {
       "seat_number": 10,
-      "name": "野口佳宏",
+      "name": "平林多津子",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "faction": "日本共産党",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     },
     {
       "seat_number": 11,
-      "name": "後藤國弘",
+      "name": "猿渡南江",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "faction": "日本共産党",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     },
     {
       "seat_number": 12,
-      "name": "堀隆和",
+      "name": "佐々木透",
       "role": null,
-      "faction": "正統派・無所属の会",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "faction": "無所属（リベラルえな）",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     },
     {
       "seat_number": 13,
-      "name": "藤川貴雄",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "name": "柘植孝彦",
+      "role": "議長",
+      "faction": "新政会",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     },
     {
       "seat_number": 14,
-      "name": "豊島保夫",
-      "role": null,
-      "faction": "元気・羽島クラブ",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "name": "西尾努",
+      "role": "経済建設委員長",
+      "faction": "新政会",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     },
     {
       "seat_number": 15,
-      "name": "南谷佳寛",
-      "role": null,
-      "faction": "清風クラブ",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "name": "千藤安雄",
+      "role": "議会運営委員長",
+      "faction": "新政会",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     },
     {
       "seat_number": 16,
-      "name": "花村隆",
-      "role": null,
-      "faction": "日本共産党羽島市議団",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "name": "鵜飼伸幸",
+      "role": "経済建設副委員長",
+      "faction": "新政会",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     },
     {
       "seat_number": 17,
-      "name": "山田紘治",
+      "name": "後藤康司",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "faction": "新政会",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     },
     {
       "seat_number": 18,
-      "name": "近藤伸二",
+      "name": "町野道明",
       "role": null,
-      "faction": "新伸会",
-      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+      "faction": "無所属（公明党）",
+      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
     }
   ]
 }
