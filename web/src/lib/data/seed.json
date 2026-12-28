@@ -1,1043 +1,2303 @@
 {
   "sessions": [
     {
-      "id": "r8-june",
-      "name": "令和8年第2回恵那市議会定例会（6月定例会）",
+      "id": "r8-2",
+      "name": "令和8年美濃加茂市議会第2回定例会（6月）",
       "kind": "定例会",
-      "starts_on": "2026-05-26",
+      "starts_on": "2026-06-05",
       "ends_on": "2026-06-26",
       "status": "held",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "sort_order": 1,
-      "summary": "令和8年度の流れ：6月定例会、9月定例会（令和7年度決算審査）、11月臨時会、12月定例会と続き、令和9年3月定例会が開催予定です。6月定例会は5月26日に招集され6月26日に閉会し、一般質問は6月17日・18日に9人が行いました。議決案件13件（専決処分の承認3件、条例関係4件、その他3件、補正予算2件、議員辞職勧告決議1件）は議会だよりNo.87（2026年9月1日発行）の議決結果に基づき、提出事項・報告事項も公式報道発表に基づき収録しています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。"
+      "summary": "令和8年度の流れ：6月の第2回定例会（議員定数16人から10人への削減案を否決）、8月19日開会・9月18日閉会の第3回定例会（令和7年度決算認定、18歳年度末までの医療費無料化を求める請願は不採択）、10月13日の改選を経て10月23日の第2回臨時会で新議長・副議長を選出、11月26日開会・12月18日閉会の第4回定例会（医療費無料化と中央図書館存続の請願を採択）まで進み、令和9年第1回定例会が開催予定です。議員別賛否は各定例会の公式議決結果PDFで公表されています。 第2回定例会は6月5日から6月26日までの22日間。一般質問は6月16〜18日に15人が行い、答弁要旨は議会だよりNo.206（令和8年9月1日号）に基づきます。専決処分4件・議案29件の計33件を収録。議員提案の議員定数条例改正（16人→10人、議第68号）は賛成3・反対12で原案否決、その他は原案承認・原案同意・原案可決でした。"
     },
     {
-      "id": "r8-sept",
-      "name": "令和8年第3回恵那市議会定例会（9月定例会）",
+      "id": "r8-3",
+      "name": "令和8年美濃加茂市議会第3回定例会（8〜9月）",
       "kind": "定例会",
-      "starts_on": "2026-08-27",
-      "ends_on": "2026-09-29",
+      "starts_on": "2026-08-19",
+      "ends_on": "2026-09-18",
       "status": "held",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_2_120260819gikainittei.pdf",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "sort_order": 2,
-      "summary": "令和8年度の流れ：6月定例会の次に開かれた9月定例会で、8月27日に本会議が開かれ、決算審査特別委員会（9月9日・10日）で令和7年度決算が審査され、一般質問は9月24日・25日、最終本会議は9月29日でした。初日に財産の取得・人事案件等が議決されたことが総務文教委員会会議録に記されていますが、その件名・番号と、本会議の議決結果一覧・一般質問通告一覧は公式サイトで確認できなかったため、本seedには確認できた議案・決算・補正予算のみを収録し、結果は未公表として扱っています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。"
+      "summary": "令和8年度の流れ：6月の第2回定例会（議員定数16人から10人への削減案を否決）、8月19日開会・9月18日閉会の第3回定例会（令和7年度決算認定、18歳年度末までの医療費無料化を求める請願は不採択）、10月13日の改選を経て10月23日の第2回臨時会で新議長・副議長を選出、11月26日開会・12月18日閉会の第4回定例会（医療費無料化と中央図書館存続の請願を採択）まで進み、令和9年第1回定例会が開催予定です。議員別賛否は各定例会の公式議決結果PDFで公表されています。 第3回定例会は8月19日から9月18日までの31日間。一般質問は9月3・4・7日に15人が行い、答弁要旨は議会だよりNo.207（令和8年12月1日号）に基づきます。専決処分1件・議案11件・諮問2件・決算認定9件・請願1件の計24件を収録。18歳年度末までの子どもの医療費無料化を求める請願（請第1号）は不採択でした。"
     },
     {
-      "id": "r8-nov",
-      "name": "令和8年第4回恵那市議会臨時会",
+      "id": "r8-temp2",
+      "name": "令和8年美濃加茂市議会第2回臨時会（10月・改選後初議会）",
       "kind": "臨時会",
-      "starts_on": "2026-11-17",
-      "ends_on": "2026-11-17",
+      "starts_on": "2026-10-23",
+      "ends_on": "2026-10-23",
       "status": "held",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/houdou1112_1.pdf",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22565.pdf",
       "sort_order": 3,
-      "summary": "令和8年度の流れ：9月定例会と12月定例会の間に開かれた臨時会で、11月17日に開催されました。公式報道発表（11月12日）によれば、報告事項1件（専決処分の報告：和解及び損害賠償の額を定めることについて）と議案1件（令和8年度恵那市一般会計補正予算（第6号））が提出されました。議案番号と議決結果は公式サイトで確認できなかったため、結果は未公表として扱っています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。"
+      "summary": "令和8年度の流れ：6月の第2回定例会（議員定数16人から10人への削減案を否決）、8月19日開会・9月18日閉会の第3回定例会（令和7年度決算認定、18歳年度末までの医療費無料化を求める請願は不採択）、10月13日の改選を経て10月23日の第2回臨時会で新議長・副議長を選出、11月26日開会・12月18日閉会の第4回定例会（医療費無料化と中央図書館存続の請願を採択）まで進み、令和9年第1回定例会が開催予定です。議員別賛否は各定例会の公式議決結果PDFで公表されています。 第2回臨時会は10月23日の1日間、改選後の初議会として開かれ、議長に山田栄議員、副議長に田口智子議員が当選し、監査委員の選任と2つの特別委員会（新庁舎新体育館建設等・議会改革）の設置を行いました。選挙3件・議案3件の計6件を収録。一般質問はありません。"
     },
     {
-      "id": "r8-dec",
-      "name": "令和8年第5回恵那市議会定例会（12月定例会）",
+      "id": "r8-4",
+      "name": "令和8年美濃加茂市議会第4回定例会（11〜12月）",
       "kind": "定例会",
-      "starts_on": "2026-11-27",
-      "ends_on": null,
+      "starts_on": "2026-11-26",
+      "ends_on": "2026-12-18",
       "status": "held",
-      "source_url": "https://www.city.ena.lg.jp/gikai/index.html",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
       "sort_order": 4,
-      "summary": "令和8年度の流れ：11月臨時会の後に開かれた12月定例会で、11月27日に開会しました。閉会日、提出議案、一般質問の通告者・標題、議決結果は、2026年12月28日時点で公式サイトの資料で確認できなかったため、本seedには議案・一般質問を収録していません（未公表かどうかを含め、公式資料の公表・確認待ちです）。議会だよりの12月議会号も確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。"
+      "summary": "令和8年度の流れ：6月の第2回定例会（議員定数16人から10人への削減案を否決）、8月19日開会・9月18日閉会の第3回定例会（令和7年度決算認定、18歳年度末までの医療費無料化を求める請願は不採択）、10月13日の改選を経て10月23日の第2回臨時会で新議長・副議長を選出、11月26日開会・12月18日閉会の第4回定例会（医療費無料化と中央図書館存続の請願を採択）まで進み、令和9年第1回定例会が開催予定です。議員別賛否は各定例会の公式議決結果PDFで公表されています。 第4回定例会は11月26日から12月18日までの23日間。一般質問は12月8〜10日に15人が行いましたが、議会だよりは最新No.207（第3回定例会分）で第4回定例会分の答弁要旨は未発行（次回は令和9年3月1日予定）のため、質問は通告段階として収録しています。議案16件・請願3件・選挙1件の計20件を収録。医療費無料化（請第2号）と中央図書館の耐用年数までの存続（請第3号）の請願は採択、プラザちゅうたいと中央図書館の存続を求める請願（請第4号）は不採択でした。"
     },
     {
-      "id": "r9-march",
-      "name": "令和9年3月恵那市議会定例会",
+      "id": "r9-1",
+      "name": "令和9年美濃加茂市議会第1回定例会（開催予定）",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.city.ena.lg.jp/gikai/index.html",
+      "source_url": "https://www.city.minokamo.lg.jp/site/gikai/20708.html",
       "sort_order": 5,
-      "summary": "令和8年度の流れ：6月・9月・12月の定例会と11月臨時会の次に予定される令和9年3月定例会です。日程・議案・一般質問は公式サイトで未公表のため、予定会期としてのみ掲載し、資料は入れていません。"
+      "summary": "令和8年度の流れ：6月の第2回定例会（議員定数16人から10人への削減案を否決）、8月19日開会・9月18日閉会の第3回定例会（令和7年度決算認定、18歳年度末までの医療費無料化を求める請願は不採択）、10月13日の改選を経て10月23日の第2回臨時会で新議長・副議長を選出、11月26日開会・12月18日閉会の第4回定例会（医療費無料化と中央図書館存続の請願を採択）まで進み、令和9年第1回定例会が開催予定です。議員別賛否は各定例会の公式議決結果PDFで公表されています。 令和9年第1回定例会は開催予定としてのみ表示します。日程・議案・質問者は公式サイトで未公表のため、資料は入れていません。"
     }
   ],
   "bills": [
     {
-      "id": "ena-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "提出事項",
-      "title": "令和7年陳情処理の経過及び結果報告書の提出について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
+      "id": "minokamo-r8-2-01",
+      "session_id": "r8-2",
+      "number_label": "承第2号",
+      "kind": "専決処分",
+      "title": "専決処分の承認を求めることについて（令和7年度美濃加茂市一般会計補正予算（第13号））",
+      "result": "原案承認",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "ena-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "提出事項",
-      "title": "市の出資等に係る法人の経営状況を説明する書類の提出について（9法人分）",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
+      "id": "minokamo-r8-2-02",
+      "session_id": "r8-2",
+      "number_label": "承第3号",
+      "kind": "専決処分",
+      "title": "専決処分の承認を求めることについて（令和7年度美濃加茂市下水道事業会計補正予算（第4号））",
+      "result": "原案承認",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "ena-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "報告",
-      "title": "専決処分の報告について（和解及び損害賠償の額を定めることについて）",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
+      "id": "minokamo-r8-2-03",
+      "session_id": "r8-2",
+      "number_label": "承第4号",
+      "kind": "専決処分",
+      "title": "専決処分の承認を求めることについて（美濃加茂市税条例等の一部を改正する条例について）",
+      "result": "原案承認",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "ena-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "報告",
-      "title": "専決処分の報告について（和解及び損害賠償の額を定めることについて）",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
+      "id": "minokamo-r8-2-04",
+      "session_id": "r8-2",
+      "number_label": "承第5号",
+      "kind": "専決処分",
+      "title": "専決処分の承認を求めることについて（美濃加茂市都市計画税条例の一部を改正する条例について）",
+      "result": "原案承認",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "ena-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "報告",
-      "title": "令和7年度恵那市一般会計繰越明許費繰越計算書の報告について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
+      "id": "minokamo-r8-2-05",
+      "session_id": "r8-2",
+      "number_label": "議第42号",
+      "kind": "議案",
+      "title": "美濃加茂市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "ena-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "報告",
-      "title": "令和7年度恵那市介護保険事業特別会計繰越明許費繰越計算書の報告について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
+      "id": "minokamo-r8-2-06",
+      "session_id": "r8-2",
+      "number_label": "議第43号",
+      "kind": "議案",
+      "title": "美濃加茂市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "ena-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "報告",
-      "title": "令和7年度恵那市水道事業会計予算繰越計算書の報告について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
+      "id": "minokamo-r8-2-07",
+      "session_id": "r8-2",
+      "number_label": "議第44号",
+      "kind": "議案",
+      "title": "美濃加茂市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "ena-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "報告",
-      "title": "令和7年度恵那市下水道事業会計予算繰越計算書の報告について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
+      "id": "minokamo-r8-2-08",
+      "session_id": "r8-2",
+      "number_label": "議第45号",
+      "kind": "議案",
+      "title": "美濃加茂市印鑑条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "ena-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "報告",
-      "title": "令和7年度恵那市病院事業会計予算繰越計算書の報告について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf",
+      "id": "minokamo-r8-2-09",
+      "session_id": "r8-2",
+      "number_label": "議第46号",
+      "kind": "議案",
+      "title": "美濃加茂市消防団員等公務災害補償条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "ena-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "専第5号",
-      "kind": "専決処分",
-      "title": "専決処分の承認について（恵那市税条例の一部改正について）",
-      "result": "承認（全会一致）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
+      "id": "minokamo-r8-2-10",
+      "session_id": "r8-2",
+      "number_label": "議第47号",
+      "kind": "議案",
+      "title": "美濃加茂市非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "ena-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "専第6号",
-      "kind": "専決処分",
-      "title": "専決処分の承認について（恵那市都市計画税条例の一部改正について）",
-      "result": "承認（全会一致）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
+      "id": "minokamo-r8-2-11",
+      "session_id": "r8-2",
+      "number_label": "議第48号",
+      "kind": "議案",
+      "title": "令和8年度美濃加茂市一般会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "ena-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "専第7号",
-      "kind": "専決処分",
-      "title": "専決処分の承認について（恵那市地方活力向上地域における固定資産税の課税免除及び不均一課税に関する条例の一部改正について）",
-      "result": "承認（全会一致）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
+      "id": "minokamo-r8-2-12",
+      "session_id": "r8-2",
+      "number_label": "議第49号",
+      "kind": "議案",
+      "title": "令和8年度美濃加茂市介護保険会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "ena-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "条例",
-      "title": "恵那市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
-      "result": "可決（全会一致）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
+      "id": "minokamo-r8-2-13",
+      "session_id": "r8-2",
+      "number_label": "議第50号",
+      "kind": "議案",
+      "title": "指定金融機関の指定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "ena-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "条例",
-      "title": "恵那市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
-      "result": "可決（全会一致）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
+      "id": "minokamo-r8-2-14",
+      "session_id": "r8-2",
+      "number_label": "議第51号",
+      "kind": "議案",
+      "title": "市道路線の認定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "ena-r8-june-15",
-      "session_id": "r8-june",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "条例",
-      "title": "恵那市岩村地域特産物販売施設条例の廃止について",
-      "result": "可決（全会一致）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
+      "id": "minokamo-r8-2-15",
+      "session_id": "r8-2",
+      "number_label": "議第52号",
+      "kind": "議案",
+      "title": "美濃加茂市監査委員の選任について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "ena-r8-june-16",
-      "session_id": "r8-june",
+      "id": "minokamo-r8-2-16",
+      "session_id": "r8-2",
       "number_label": "議第53号",
-      "kind": "条例",
-      "title": "恵那市消防団員等公務災害補償条例の一部改正について",
-      "result": "可決（全会一致）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/reiwa8nenn2tuikagiann.pdf",
+      "kind": "議案",
+      "title": "美濃加茂市農業委員会の委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "ena-r8-june-17",
-      "session_id": "r8-june",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "その他",
-      "title": "財産の取得について（恵那消防団消防ポンプ自動車購入事業）",
-      "result": "可決（全会一致）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
+      "id": "minokamo-r8-2-17",
+      "session_id": "r8-2",
+      "number_label": "議第54号",
+      "kind": "議案",
+      "title": "美濃加茂市農業委員会の委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "ena-r8-june-18",
-      "session_id": "r8-june",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "その他",
-      "title": "財産の取得について（岩村消防署上矢作分署水槽付消防ポンプ自動車購入事業）",
-      "result": "可決（全会一致）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
+      "id": "minokamo-r8-2-18",
+      "session_id": "r8-2",
+      "number_label": "議第55号",
+      "kind": "議案",
+      "title": "美濃加茂市農業委員会の委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "ena-r8-june-19",
-      "session_id": "r8-june",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "その他",
-      "title": "市道路線の廃止について",
-      "result": "可決（全会一致）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
+      "id": "minokamo-r8-2-19",
+      "session_id": "r8-2",
+      "number_label": "議第56号",
+      "kind": "議案",
+      "title": "美濃加茂市農業委員会の委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "ena-r8-june-20",
-      "session_id": "r8-june",
-      "number_label": "議第52号",
-      "kind": "補正予算",
-      "title": "令和8年度恵那市一般会計補正予算（第1号）",
-      "result": "可決（採決が分かれたもの）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/157_R8-6yosansyo.pdf",
+      "id": "minokamo-r8-2-20",
+      "session_id": "r8-2",
+      "number_label": "議第57号",
+      "kind": "議案",
+      "title": "美濃加茂市農業委員会の委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "ena-r8-june-21",
-      "session_id": "r8-june",
-      "number_label": "議第54号",
-      "kind": "補正予算",
-      "title": "令和8年度恵那市一般会計補正予算（第2号）",
-      "result": "可決（採決が分かれたもの）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/159_R8-6-2yosansyo.pdf",
+      "id": "minokamo-r8-2-21",
+      "session_id": "r8-2",
+      "number_label": "議第58号",
+      "kind": "議案",
+      "title": "美濃加茂市農業委員会の委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "ena-r8-june-22",
-      "session_id": "r8-june",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "決議",
-      "title": "各務美穂議員に対する議員辞職勧告決議について",
-      "result": "可決（採決が分かれたもの）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf",
+      "id": "minokamo-r8-2-22",
+      "session_id": "r8-2",
+      "number_label": "議第59号",
+      "kind": "議案",
+      "title": "美濃加茂市農業委員会の委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "ena-r8-sept-01",
-      "session_id": "r8-sept",
-      "number_label": "議第58号",
-      "kind": "条例",
-      "title": "恵那市情報通信技術を活用した行政の推進に関する条例の制定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf",
+      "id": "minokamo-r8-2-23",
+      "session_id": "r8-2",
+      "number_label": "議第60号",
+      "kind": "議案",
+      "title": "美濃加茂市農業委員会の委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "minokamo-r8-2-24",
+      "session_id": "r8-2",
+      "number_label": "議第61号",
+      "kind": "議案",
+      "title": "美濃加茂市農業委員会の委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "minokamo-r8-2-25",
+      "session_id": "r8-2",
+      "number_label": "議第62号",
+      "kind": "議案",
+      "title": "美濃加茂市農業委員会の委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "minokamo-r8-2-26",
+      "session_id": "r8-2",
+      "number_label": "議第63号",
+      "kind": "議案",
+      "title": "美濃加茂市農業委員会の委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "minokamo-r8-2-27",
+      "session_id": "r8-2",
+      "number_label": "議第64号",
+      "kind": "議案",
+      "title": "美濃加茂市農業委員会の委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "minokamo-r8-2-28",
+      "session_id": "r8-2",
+      "number_label": "議第65号",
+      "kind": "議案",
+      "title": "美濃加茂市農業委員会の委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "minokamo-r8-2-29",
+      "session_id": "r8-2",
+      "number_label": "議第66号",
+      "kind": "議案",
+      "title": "美濃加茂市農業委員会の委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "minokamo-r8-2-30",
+      "session_id": "r8-2",
+      "number_label": "議第67号",
+      "kind": "議案",
+      "title": "美濃加茂市古井財産区管理委員の選任について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "minokamo-r8-2-31",
+      "session_id": "r8-2",
+      "number_label": "議第68号",
+      "kind": "議案",
+      "title": "美濃加茂市議会議員定数条例の一部を改正する条例について",
+      "result": "原案否決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "minokamo-r8-2-32",
+      "session_id": "r8-2",
+      "number_label": "議第69号",
+      "kind": "議案",
+      "title": "令和8年度美濃加茂市一般会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
+    },
+    {
+      "id": "minokamo-r8-2-33",
+      "session_id": "r8-2",
+      "number_label": "議第70号",
+      "kind": "議案",
+      "title": "令和8年度美濃加茂市一般会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf",
+      "source_is_pdf": true,
+      "sort_order": 33
+    },
+    {
+      "id": "minokamo-r8-3-01",
+      "session_id": "r8-3",
+      "number_label": "承第6号",
+      "kind": "専決処分",
+      "title": "専決処分の承認を求めることについて（令和8年度美濃加茂市一般会計補正予算（第4号））",
+      "result": "原案承認",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "ena-r8-sept-02",
-      "session_id": "r8-sept",
-      "number_label": "議第59号",
-      "kind": "条例",
-      "title": "恵那市認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf",
+      "id": "minokamo-r8-3-02",
+      "session_id": "r8-3",
+      "number_label": "議第71号",
+      "kind": "議案",
+      "title": "美濃加茂市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "ena-r8-sept-03",
-      "session_id": "r8-sept",
-      "number_label": "議第60号",
-      "kind": "条例",
-      "title": "恵那市税条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf",
+      "id": "minokamo-r8-3-03",
+      "session_id": "r8-3",
+      "number_label": "議第72号",
+      "kind": "議案",
+      "title": "美濃加茂市附属機関の設置に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "ena-r8-sept-04",
-      "session_id": "r8-sept",
-      "number_label": "議第62号",
-      "kind": "条例",
-      "title": "恵那市市立公園条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf",
+      "id": "minokamo-r8-3-04",
+      "session_id": "r8-3",
+      "number_label": "議第73号",
+      "kind": "議案",
+      "title": "美濃加茂市児童発達支援センターの設置及び管理に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "ena-r8-sept-05",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "決算認定",
-      "title": "令和7年度恵那市一般会計歳入歳出決算の認定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf",
+      "id": "minokamo-r8-3-05",
+      "session_id": "r8-3",
+      "number_label": "議第74号",
+      "kind": "議案",
+      "title": "美濃加茂市景観条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "ena-r8-sept-06",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "決算認定",
-      "title": "令和7年度恵那市国民健康保険事業特別会計歳入歳出決算の認定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf",
+      "id": "minokamo-r8-3-06",
+      "session_id": "r8-3",
+      "number_label": "議第75号",
+      "kind": "議案",
+      "title": "美濃加茂市監査委員条例及び美濃加茂市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "ena-r8-sept-07",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "決算認定",
-      "title": "令和7年度恵那市介護保険事業特別会計歳入歳出決算の認定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf",
+      "id": "minokamo-r8-3-07",
+      "session_id": "r8-3",
+      "number_label": "議第76号",
+      "kind": "議案",
+      "title": "令和8年度美濃加茂市一般会計補正予算（第5号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "ena-r8-sept-08",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "決算認定",
-      "title": "令和7年度恵那市遠山財産区特別会計歳入歳出決算の認定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf",
+      "id": "minokamo-r8-3-08",
+      "session_id": "r8-3",
+      "number_label": "議第77号",
+      "kind": "議案",
+      "title": "令和8年度美濃加茂市国民健康保険会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "ena-r8-sept-09",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "決算認定",
-      "title": "令和7年度恵那市上財産区特別会計歳入歳出決算の認定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf",
+      "id": "minokamo-r8-3-09",
+      "session_id": "r8-3",
+      "number_label": "議第78号",
+      "kind": "議案",
+      "title": "令和8年度美濃加茂市介護保険会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "ena-r8-sept-10",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "決算認定",
-      "title": "令和7年度恵那市後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf",
+      "id": "minokamo-r8-3-10",
+      "session_id": "r8-3",
+      "number_label": "議第79号",
+      "kind": "議案",
+      "title": "財産の取得について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "ena-r8-sept-11",
-      "session_id": "r8-sept",
-      "number_label": "議第74号",
-      "kind": "補正予算",
-      "title": "令和8年度恵那市一般会計補正予算（第4号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf",
+      "id": "minokamo-r8-3-11",
+      "session_id": "r8-3",
+      "number_label": "議第80号",
+      "kind": "議案",
+      "title": "市道路線の認定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "ena-r8-sept-12",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "補正予算",
-      "title": "令和8年度恵那市国民健康保険事業特別会計補正予算（第1号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/164_R8-9yosanshiryou.pdf",
+      "id": "minokamo-r8-3-12",
+      "session_id": "r8-3",
+      "number_label": "議第81号",
+      "kind": "議案",
+      "title": "美濃加茂市教育委員会の委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "ena-r8-sept-13",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "補正予算",
-      "title": "令和8年度恵那市介護保険事業特別会計補正予算（第1号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/164_R8-9yosanshiryou.pdf",
+      "id": "minokamo-r8-3-13",
+      "session_id": "r8-3",
+      "number_label": "諮第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員の候補者の推薦について",
+      "result": "異議がない旨意見を付する",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "ena-r8-sept-14",
-      "session_id": "r8-sept",
-      "number_label": "議第77号",
-      "kind": "補正予算",
-      "title": "令和8年度恵那市遠山財産区特別会計補正予算（第1号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf",
+      "id": "minokamo-r8-3-14",
+      "session_id": "r8-3",
+      "number_label": "諮第2号",
+      "kind": "諮問",
+      "title": "人権擁護委員の候補者の推薦について",
+      "result": "異議がない旨意見を付する",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "ena-r8-sept-15",
-      "session_id": "r8-sept",
-      "number_label": "議第78号",
-      "kind": "補正予算",
-      "title": "令和8年度恵那市上財産区特別会計補正予算（第1号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf",
+      "id": "minokamo-r8-3-15",
+      "session_id": "r8-3",
+      "number_label": "認第1号",
+      "kind": "決算認定",
+      "title": "令和7年度美濃加茂市一般会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "ena-r8-sept-16",
-      "session_id": "r8-sept",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "補正予算",
-      "title": "令和8年度恵那市後期高齢者医療特別会計補正予算（第1号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/164_R8-9yosanshiryou.pdf",
+      "id": "minokamo-r8-3-16",
+      "session_id": "r8-3",
+      "number_label": "認第2号",
+      "kind": "決算認定",
+      "title": "令和7年度美濃加茂市国民健康保険会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "ena-r8-sept-17",
-      "session_id": "r8-sept",
-      "number_label": "議第80号",
-      "kind": "補正予算",
-      "title": "令和8年度恵那市一般会計補正予算（第5号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/houdou0917.pdf",
+      "id": "minokamo-r8-3-17",
+      "session_id": "r8-3",
+      "number_label": "認第3号",
+      "kind": "決算認定",
+      "title": "令和7年度美濃加茂市介護保険会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "ena-r8-nov-01",
-      "session_id": "r8-nov",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "報告",
-      "title": "専決処分の報告について（和解及び損害賠償の額を定めることについて）",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/houdou1112_1.pdf",
+      "id": "minokamo-r8-3-18",
+      "session_id": "r8-3",
+      "number_label": "認第4号",
+      "kind": "決算認定",
+      "title": "令和7年度美濃加茂市後期高齢者医療会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "minokamo-r8-3-19",
+      "session_id": "r8-3",
+      "number_label": "認第5号",
+      "kind": "決算認定",
+      "title": "令和7年度美濃加茂市介護認定・障がい者自立支援認定審査会会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "minokamo-r8-3-20",
+      "session_id": "r8-3",
+      "number_label": "認第6号",
+      "kind": "決算認定",
+      "title": "令和7年度美濃加茂市古井財産区会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "minokamo-r8-3-21",
+      "session_id": "r8-3",
+      "number_label": "認第7号",
+      "kind": "決算認定",
+      "title": "令和7年度美濃加茂市山之上財産区会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "minokamo-r8-3-22",
+      "session_id": "r8-3",
+      "number_label": "認第8号",
+      "kind": "決算認定",
+      "title": "令和7年度美濃加茂市水道事業会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "minokamo-r8-3-23",
+      "session_id": "r8-3",
+      "number_label": "認第9号",
+      "kind": "決算認定",
+      "title": "令和7年度美濃加茂市下水道事業会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "minokamo-r8-3-24",
+      "session_id": "r8-3",
+      "number_label": "請第1号",
+      "kind": "請願",
+      "title": "18歳年度末までの子どもの医療費無料化を求める請願書について",
+      "result": "不採択",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "minokamo-r8-temp2-01",
+      "session_id": "r8-temp2",
+      "number_label": "選第2号",
+      "kind": "選挙",
+      "title": "議長選挙",
+      "result": "山田栄議員当選",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22565.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "ena-r8-nov-02",
-      "session_id": "r8-nov",
-      "number_label": "番号は公式資料で未確認",
-      "kind": "補正予算",
-      "title": "令和8年度恵那市一般会計補正予算（第6号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/houdou1112_1.pdf",
+      "id": "minokamo-r8-temp2-02",
+      "session_id": "r8-temp2",
+      "number_label": "選第3号",
+      "kind": "選挙",
+      "title": "副議長選挙",
+      "result": "田口智子議員当選",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22565.pdf",
       "source_is_pdf": true,
       "sort_order": 2
+    },
+    {
+      "id": "minokamo-r8-temp2-03",
+      "session_id": "r8-temp2",
+      "number_label": "選第4号",
+      "kind": "選挙",
+      "title": "美濃加茂市・富加町中学校組合議会議員の選挙",
+      "result": "山田栄議員・田口智子議員・森弓子議員・髙井実枝議員・堀部益男議員当選",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22565.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "minokamo-r8-temp2-04",
+      "session_id": "r8-temp2",
+      "number_label": "議第82号",
+      "kind": "議案",
+      "title": "美濃加茂市監査委員の選任について",
+      "result": "原案同意",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22565.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "minokamo-r8-temp2-05",
+      "session_id": "r8-temp2",
+      "number_label": "議第83号",
+      "kind": "議案",
+      "title": "新庁舎新体育館建設等特別委員会の設置について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22565.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "minokamo-r8-temp2-06",
+      "session_id": "r8-temp2",
+      "number_label": "議第84号",
+      "kind": "議案",
+      "title": "議会改革特別委員会の設置について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22565.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "minokamo-r8-4-01",
+      "session_id": "r8-4",
+      "number_label": "議第85号",
+      "kind": "議案",
+      "title": "美濃加茂市福祉医療費助成に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "minokamo-r8-4-02",
+      "session_id": "r8-4",
+      "number_label": "議第86号",
+      "kind": "議案",
+      "title": "美濃加茂市公共下水道及び都市下水路の構造の技術上の基準等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "minokamo-r8-4-03",
+      "session_id": "r8-4",
+      "number_label": "議第87号",
+      "kind": "議案",
+      "title": "美濃加茂市情報公開条例及び美濃加茂市個人情報の保護に関する法律施行条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "minokamo-r8-4-04",
+      "session_id": "r8-4",
+      "number_label": "議第88号",
+      "kind": "議案",
+      "title": "美濃加茂市財政状況の公表に関する条例及び美濃加茂市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "minokamo-r8-4-05",
+      "session_id": "r8-4",
+      "number_label": "議第89号",
+      "kind": "議案",
+      "title": "美濃加茂市職員の給与に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "minokamo-r8-4-06",
+      "session_id": "r8-4",
+      "number_label": "議第90号",
+      "kind": "議案",
+      "title": "美濃加茂市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "minokamo-r8-4-07",
+      "session_id": "r8-4",
+      "number_label": "議第91号",
+      "kind": "議案",
+      "title": "美濃加茂市会計年度任用職員の報酬等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "minokamo-r8-4-08",
+      "session_id": "r8-4",
+      "number_label": "議第92号",
+      "kind": "議案",
+      "title": "美濃加茂市常勤の特別職職員の給与に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "minokamo-r8-4-09",
+      "session_id": "r8-4",
+      "number_label": "議第93号",
+      "kind": "議案",
+      "title": "美濃加茂市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "minokamo-r8-4-10",
+      "session_id": "r8-4",
+      "number_label": "議第94号",
+      "kind": "議案",
+      "title": "美濃加茂市附属機関の設置に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "minokamo-r8-4-11",
+      "session_id": "r8-4",
+      "number_label": "議第95号",
+      "kind": "議案",
+      "title": "令和8年度美濃加茂市一般会計補正予算（第6号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "minokamo-r8-4-12",
+      "session_id": "r8-4",
+      "number_label": "議第96号",
+      "kind": "議案",
+      "title": "令和8年度美濃加茂市介護保険会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "minokamo-r8-4-13",
+      "session_id": "r8-4",
+      "number_label": "議第97号",
+      "kind": "議案",
+      "title": "令和8年度美濃加茂市水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "minokamo-r8-4-14",
+      "session_id": "r8-4",
+      "number_label": "議第98号",
+      "kind": "議案",
+      "title": "市道路線の廃止について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "minokamo-r8-4-15",
+      "session_id": "r8-4",
+      "number_label": "議第99号",
+      "kind": "議案",
+      "title": "市道路線の認定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "minokamo-r8-4-16",
+      "session_id": "r8-4",
+      "number_label": "議第100号",
+      "kind": "議案",
+      "title": "美濃加茂市と富加町の定住自立圏の形成に関する協定の一部を変更する協定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "minokamo-r8-4-17",
+      "session_id": "r8-4",
+      "number_label": "請第2号",
+      "kind": "請願",
+      "title": "18歳年度末までの子どもの医療費無料化を求める請願書について",
+      "result": "採択",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "minokamo-r8-4-18",
+      "session_id": "r8-4",
+      "number_label": "請第3号",
+      "kind": "請願",
+      "title": "中央図書館の耐用年数までの存続を求める請願書について",
+      "result": "採択",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "minokamo-r8-4-19",
+      "session_id": "r8-4",
+      "number_label": "請第4号",
+      "kind": "請願",
+      "title": "プラザちゅうたいと中央図書館の存続を求める請願書について",
+      "result": "不採択",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "minokamo-r8-4-20",
+      "session_id": "r8-4",
+      "number_label": "選第5号",
+      "kind": "選挙",
+      "title": "岐阜県後期高齢者医療広域連合議会議員の選挙",
+      "result": "佐藤文彦氏（副市長）・山田栄氏（議長）当選",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "ena-r8-june-01",
+      "bill_id": "minokamo-r8-2-01",
       "level": "normal",
-      "summary": "『令和7年陳情処理の経過及び結果報告書の提出について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和7年陳情処理の経過及び結果報告書の提出について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
+      "summary": "「専決処分の承認を求めることについて（令和7年度美濃加茂市一般会計補正予算（第13号））」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に承第2号として掲載されています。結果は「原案承認」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「専決処分の承認を求めることについて（令和7年度美濃加茂市一般会計補正予算（第13号））」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に承第2号として掲載されています。結果は「原案承認」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-02",
+      "bill_id": "minokamo-r8-2-02",
       "level": "normal",
-      "summary": "『市の出資等に係る法人の経営状況を説明する書類の提出について（9法人分）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。提出事項は公式報道発表で11件とされています（陳情処理報告書1件と出資法人9法人分など）。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『市の出資等に係る法人の経営状況を説明する書類の提出について（9法人分）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。提出事項は公式報道発表で11件とされています（陳情処理報告書1件と出資法人9法人分など）。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
+      "summary": "「専決処分の承認を求めることについて（令和7年度美濃加茂市下水道事業会計補正予算（第4号））」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に承第3号として掲載されています。結果は「原案承認」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「専決処分の承認を求めることについて（令和7年度美濃加茂市下水道事業会計補正予算（第4号））」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に承第3号として掲載されています。結果は「原案承認」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-03",
+      "bill_id": "minokamo-r8-2-03",
       "level": "normal",
-      "summary": "『専決処分の報告について（和解及び損害賠償の額を定めることについて）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『専決処分の報告について（和解及び損害賠償の額を定めることについて）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
+      "summary": "「専決処分の承認を求めることについて（美濃加茂市税条例等の一部を改正する条例について）」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に承第4号として掲載されています。結果は「原案承認」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「専決処分の承認を求めることについて（美濃加茂市税条例等の一部を改正する条例について）」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に承第4号として掲載されています。結果は「原案承認」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-04",
+      "bill_id": "minokamo-r8-2-04",
       "level": "normal",
-      "summary": "『専決処分の報告について（和解及び損害賠償の額を定めることについて）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『専決処分の報告について（和解及び損害賠償の額を定めることについて）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
+      "summary": "「専決処分の承認を求めることについて（美濃加茂市都市計画税条例の一部を改正する条例について）」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に承第5号として掲載されています。結果は「原案承認」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「専決処分の承認を求めることについて（美濃加茂市都市計画税条例の一部を改正する条例について）」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に承第5号として掲載されています。結果は「原案承認」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-05",
+      "bill_id": "minokamo-r8-2-05",
       "level": "normal",
-      "summary": "『令和7年度恵那市一般会計繰越明許費繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和7年度恵那市一般会計繰越明許費繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
+      "summary": "「美濃加茂市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第42号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第42号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-06",
+      "bill_id": "minokamo-r8-2-06",
       "level": "normal",
-      "summary": "『令和7年度恵那市介護保険事業特別会計繰越明許費繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和7年度恵那市介護保険事業特別会計繰越明許費繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
+      "summary": "「美濃加茂市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第43号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第43号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-07",
+      "bill_id": "minokamo-r8-2-07",
       "level": "normal",
-      "summary": "『令和7年度恵那市水道事業会計予算繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和7年度恵那市水道事業会計予算繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
+      "summary": "「美濃加茂市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第44号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第44号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-08",
+      "bill_id": "minokamo-r8-2-08",
       "level": "normal",
-      "summary": "『令和7年度恵那市下水道事業会計予算繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和7年度恵那市下水道事業会計予算繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
+      "summary": "「美濃加茂市印鑑条例の一部を改正する条例について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第45号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市印鑑条例の一部を改正する条例について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第45号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-09",
+      "bill_id": "minokamo-r8-2-09",
       "level": "normal",
-      "summary": "『令和7年度恵那市病院事業会計予算繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和7年度恵那市病院事業会計予算繰越計算書の報告について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/1/1_1_2giannnosyousai.pdf"
+      "summary": "「美濃加茂市消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第46号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第46号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-10",
+      "bill_id": "minokamo-r8-2-10",
       "level": "normal",
-      "summary": "『専決処分の承認について（恵那市税条例の一部改正について）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に専第5号として掲載されています。結果は『承認（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『専決処分の承認について（恵那市税条例の一部改正について）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に専第5号として掲載されています。結果は『承認（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
+      "summary": "「美濃加茂市非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第47号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第47号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-11",
+      "bill_id": "minokamo-r8-2-11",
       "level": "normal",
-      "summary": "『専決処分の承認について（恵那市都市計画税条例の一部改正について）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に専第6号として掲載されています。結果は『承認（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『専決処分の承認について（恵那市都市計画税条例の一部改正について）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に専第6号として掲載されています。結果は『承認（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
+      "summary": "「令和8年度美濃加茂市一般会計補正予算（第1号）」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第48号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和8年度美濃加茂市一般会計補正予算（第1号）」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第48号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-12",
+      "bill_id": "minokamo-r8-2-12",
       "level": "normal",
-      "summary": "『専決処分の承認について（恵那市地方活力向上地域における固定資産税の課税免除及び不均一課税に関する条例の一部改正について）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に専第7号として掲載されています。結果は『承認（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『専決処分の承認について（恵那市地方活力向上地域における固定資産税の課税免除及び不均一課税に関する条例の一部改正について）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に専第7号として掲載されています。結果は『承認（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
+      "summary": "「令和8年度美濃加茂市介護保険会計補正予算（第1号）」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第49号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和8年度美濃加茂市介護保険会計補正予算（第1号）」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第49号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-13",
+      "bill_id": "minokamo-r8-2-13",
       "level": "normal",
-      "summary": "『恵那市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『恵那市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
+      "summary": "「指定金融機関の指定について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第50号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「指定金融機関の指定について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第50号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-14",
+      "bill_id": "minokamo-r8-2-14",
       "level": "normal",
-      "summary": "『恵那市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『恵那市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
+      "summary": "「市道路線の認定について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第51号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「市道路線の認定について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第51号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-15",
+      "bill_id": "minokamo-r8-2-15",
       "level": "normal",
-      "summary": "『恵那市岩村地域特産物販売施設条例の廃止について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『恵那市岩村地域特産物販売施設条例の廃止について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
+      "summary": "「美濃加茂市監査委員の選任について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第52号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市監査委員の選任について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第52号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-16",
+      "bill_id": "minokamo-r8-2-16",
       "level": "normal",
-      "summary": "『恵那市消防団員等公務災害補償条例の一部改正について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に議第53号として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。6月18日提出の追加議案です。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『恵那市消防団員等公務災害補償条例の一部改正について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に議第53号として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。6月18日提出の追加議案です。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/reiwa8nenn2tuikagiann.pdf"
+      "summary": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第53号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第53号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-17",
+      "bill_id": "minokamo-r8-2-17",
       "level": "normal",
-      "summary": "『財産の取得について（恵那消防団消防ポンプ自動車購入事業）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『財産の取得について（恵那消防団消防ポンプ自動車購入事業）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
+      "summary": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第54号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第54号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-18",
+      "bill_id": "minokamo-r8-2-18",
       "level": "normal",
-      "summary": "『財産の取得について（岩村消防署上矢作分署水槽付消防ポンプ自動車購入事業）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『財産の取得について（岩村消防署上矢作分署水槽付消防ポンプ自動車購入事業）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
+      "summary": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第55号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第55号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-19",
+      "bill_id": "minokamo-r8-2-19",
       "level": "normal",
-      "summary": "『市道路線の廃止について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議会だよりNo.87の議決結果では『市道路線の廃止について』と掲載されていますが、提出時の公式報道発表と議会だよりの議案概要では『市道路線の認定について』とされており、件名表記に食い違いがあります。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『市道路線の廃止について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（全会一致）』です。公式資料（恵那市公式ホームページ）に基づきます。議会だよりNo.87の議決結果では『市道路線の廃止について』と掲載されていますが、提出時の公式報道発表と議会だよりの議案概要では『市道路線の認定について』とされており、件名表記に食い違いがあります。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
+      "summary": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第56号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第56号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-20",
+      "bill_id": "minokamo-r8-2-20",
       "level": "normal",
-      "summary": "『令和8年度恵那市一般会計補正予算（第1号）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に議第52号として掲載されています。結果は『可決（採決が分かれたもの）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は議会だよりNo.87の賛否表に掲載されています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和8年度恵那市一般会計補正予算（第1号）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に議第52号として掲載されています。結果は『可決（採決が分かれたもの）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は議会だよりNo.87の賛否表に掲載されています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/157_R8-6yosansyo.pdf"
+      "summary": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第57号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第57号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-21",
+      "bill_id": "minokamo-r8-2-21",
       "level": "normal",
-      "summary": "『令和8年度恵那市一般会計補正予算（第2号）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に議第54号として掲載されています。結果は『可決（採決が分かれたもの）』です。公式資料（恵那市公式ホームページ）に基づきます。6月18日提出の追加議案です。議員別賛否は議会だよりNo.87の賛否表に掲載されています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和8年度恵那市一般会計補正予算（第2号）』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に議第54号として掲載されています。結果は『可決（採決が分かれたもの）』です。公式資料（恵那市公式ホームページ）に基づきます。6月18日提出の追加議案です。議員別賛否は議会だよりNo.87の賛否表に掲載されています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/159_R8-6-2yosansyo.pdf"
+      "summary": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第58号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第58号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-june-22",
+      "bill_id": "minokamo-r8-2-22",
       "level": "normal",
-      "summary": "『各務美穂議員に対する議員辞職勧告決議について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（採決が分かれたもの）』です。公式資料（恵那市公式ホームページ）に基づきます。最終日の6月26日に決議され、決議文全文と議員別賛否（当該議員は除斥）が議会だよりNo.87に掲載されています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『各務美穂議員に対する議員辞職勧告決議について』は、令和8年第2回恵那市議会定例会（6月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『可決（採決が分かれたもの）』です。公式資料（恵那市公式ホームページ）に基づきます。最終日の6月26日に決議され、決議文全文と議員別賛否（当該議員は除斥）が議会だよりNo.87に掲載されています。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/gd87.pdf"
+      "summary": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第59号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第59号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-sept-01",
+      "bill_id": "minokamo-r8-2-23",
       "level": "normal",
-      "summary": "『恵那市情報通信技術を活用した行政の推進に関する条例の制定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第58号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）では原案のとおり可決すべきものと決しました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『恵那市情報通信技術を活用した行政の推進に関する条例の制定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第58号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）では原案のとおり可決すべきものと決しました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf"
+      "summary": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第60号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第60号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-sept-02",
+      "bill_id": "minokamo-r8-2-24",
       "level": "normal",
-      "summary": "『恵那市認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第59号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）では原案のとおり可決すべきものと決しました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『恵那市認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第59号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）では原案のとおり可決すべきものと決しました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf"
+      "summary": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第61号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第61号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-sept-03",
+      "bill_id": "minokamo-r8-2-25",
       "level": "normal",
-      "summary": "『恵那市税条例の一部改正について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第60号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）で審査されました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『恵那市税条例の一部改正について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第60号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）で審査されました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf"
+      "summary": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第62号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第62号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-sept-04",
+      "bill_id": "minokamo-r8-2-26",
       "level": "normal",
-      "summary": "『恵那市市立公園条例の一部改正について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第62号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）で審査されました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『恵那市市立公園条例の一部改正について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第62号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）で審査されました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf"
+      "summary": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第63号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第63号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-sept-05",
+      "bill_id": "minokamo-r8-2-27",
       "level": "normal",
-      "summary": "『令和7年度恵那市一般会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和7年度恵那市一般会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf"
+      "summary": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第64号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第64号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-sept-06",
+      "bill_id": "minokamo-r8-2-28",
       "level": "normal",
-      "summary": "『令和7年度恵那市国民健康保険事業特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和7年度恵那市国民健康保険事業特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf"
+      "summary": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第65号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第65号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-sept-07",
+      "bill_id": "minokamo-r8-2-29",
       "level": "normal",
-      "summary": "『令和7年度恵那市介護保険事業特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和7年度恵那市介護保険事業特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf"
+      "summary": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第66号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市農業委員会の委員の任命について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第66号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-sept-08",
+      "bill_id": "minokamo-r8-2-30",
       "level": "normal",
-      "summary": "『令和7年度恵那市遠山財産区特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和7年度恵那市遠山財産区特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf"
+      "summary": "「美濃加茂市古井財産区管理委員の選任について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第67号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市古井財産区管理委員の選任について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第67号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-sept-09",
+      "bill_id": "minokamo-r8-2-31",
       "level": "normal",
-      "summary": "『令和7年度恵那市上財産区特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和7年度恵那市上財産区特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf"
+      "summary": "「美濃加茂市議会議員定数条例の一部を改正する条例について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第68号として掲載されています。結果は「原案否決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市議会議員定数条例の一部を改正する条例について」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第68号として掲載されています。結果は「原案否決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-sept-10",
+      "bill_id": "minokamo-r8-2-32",
       "level": "normal",
-      "summary": "『令和7年度恵那市後期高齢者医療特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和7年度恵那市後期高齢者医療特別会計歳入歳出決算の認定について』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。決算審査特別委員会（9月9日・10日）で審査される令和7年度決算です。認定議案の番号と本会議の議決結果は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/r7ikensyoippann.pdf"
+      "summary": "「令和8年度美濃加茂市一般会計補正予算（第2号）」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第69号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和8年度美濃加茂市一般会計補正予算（第2号）」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第69号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-sept-11",
+      "bill_id": "minokamo-r8-2-33",
       "level": "normal",
-      "summary": "『令和8年度恵那市一般会計補正予算（第4号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第74号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）では所管部分について原案のとおり可決すべきものと決しました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和8年度恵那市一般会計補正予算（第4号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第74号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。総務文教委員会（9月3日）では所管部分について原案のとおり可決すべきものと決しました。本会議の議決結果一覧は確認できていません。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf"
+      "summary": "「令和8年度美濃加茂市一般会計補正予算（第3号）」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第70号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和8年度美濃加茂市一般会計補正予算（第3号）」は、令和8年美濃加茂市議会第2回定例会（6月）の公式議決結果に議第70号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21311.pdf"
     },
     {
-      "bill_id": "ena-r8-sept-12",
+      "bill_id": "minokamo-r8-3-01",
       "level": "normal",
-      "summary": "『令和8年度恵那市国民健康保険事業特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和8年度恵那市国民健康保険事業特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/164_R8-9yosanshiryou.pdf"
+      "summary": "「専決処分の承認を求めることについて（令和8年度美濃加茂市一般会計補正予算（第4号））」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に承第6号として掲載されています。結果は「原案承認」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「専決処分の承認を求めることについて（令和8年度美濃加茂市一般会計補正予算（第4号））」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に承第6号として掲載されています。結果は「原案承認」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
     },
     {
-      "bill_id": "ena-r8-sept-13",
+      "bill_id": "minokamo-r8-3-02",
       "level": "normal",
-      "summary": "『令和8年度恵那市介護保険事業特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和8年度恵那市介護保険事業特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/164_R8-9yosanshiryou.pdf"
+      "summary": "「美濃加茂市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第71号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第71号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
     },
     {
-      "bill_id": "ena-r8-sept-14",
+      "bill_id": "minokamo-r8-3-03",
       "level": "normal",
-      "summary": "『令和8年度恵那市遠山財産区特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第77号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和8年度恵那市遠山財産区特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第77号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf"
+      "summary": "「美濃加茂市附属機関の設置に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第72号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市附属機関の設置に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第72号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
     },
     {
-      "bill_id": "ena-r8-sept-15",
+      "bill_id": "minokamo-r8-3-04",
       "level": "normal",
-      "summary": "『令和8年度恵那市上財産区特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第78号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和8年度恵那市上財産区特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第78号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/20260903_soubun5.pdf"
+      "summary": "「美濃加茂市児童発達支援センターの設置及び管理に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第73号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市児童発達支援センターの設置及び管理に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第73号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
     },
     {
-      "bill_id": "ena-r8-sept-16",
+      "bill_id": "minokamo-r8-3-05",
       "level": "normal",
-      "summary": "『令和8年度恵那市後期高齢者医療特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和8年度恵那市後期高齢者医療特別会計補正予算（第1号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/3/164_R8-9yosanshiryou.pdf"
+      "summary": "「美濃加茂市景観条例の一部を改正する条例について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第74号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市景観条例の一部を改正する条例について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第74号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
     },
     {
-      "bill_id": "ena-r8-sept-17",
+      "bill_id": "minokamo-r8-3-06",
       "level": "normal",
-      "summary": "『令和8年度恵那市一般会計補正予算（第5号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第80号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。9月24日の本会議に追加上程された追加議案です。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和8年度恵那市一般会計補正予算（第5号）』は、令和8年第3回恵那市議会定例会（9月定例会）の公式資料に議第80号として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。9月24日の本会議に追加上程された追加議案です。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/houdou0917.pdf"
+      "summary": "「美濃加茂市監査委員条例及び美濃加茂市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第75号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市監査委員条例及び美濃加茂市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第75号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
     },
     {
-      "bill_id": "ena-r8-nov-01",
+      "bill_id": "minokamo-r8-3-07",
       "level": "normal",
-      "summary": "『専決処分の報告について（和解及び損害賠償の額を定めることについて）』は、令和8年第4回恵那市議会臨時会の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『専決処分の報告について（和解及び損害賠償の額を定めることについて）』は、令和8年第4回恵那市議会臨時会の公式資料に番号は公式資料で未確認として掲載されています。結果は『報告（議決なし）』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/houdou1112_1.pdf"
+      "summary": "「令和8年度美濃加茂市一般会計補正予算（第5号）」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第76号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和8年度美濃加茂市一般会計補正予算（第5号）」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第76号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
     },
     {
-      "bill_id": "ena-r8-nov-02",
+      "bill_id": "minokamo-r8-3-08",
       "level": "normal",
-      "summary": "『令和8年度恵那市一般会計補正予算（第6号）』は、令和8年第4回恵那市議会臨時会の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "body": "『令和8年度恵那市一般会計補正予算（第6号）』は、令和8年第4回恵那市議会臨時会の公式資料に番号は公式資料で未確認として掲載されています。結果は『結果は公式サイトで未公表』です。公式資料（恵那市公式ホームページ）に基づきます。議員別賛否は、採決が分かれた案件について議会だよりに議員別・会派別の賛否表が掲載される形で公式に公表されています（全会一致の案件は件名と結果のみ掲載）。",
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/2/houdou1112_1.pdf"
+      "summary": "「令和8年度美濃加茂市国民健康保険会計補正予算（第1号）」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第77号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和8年度美濃加茂市国民健康保険会計補正予算（第1号）」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第77号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-3-09",
+      "level": "normal",
+      "summary": "「令和8年度美濃加茂市介護保険会計補正予算（第2号）」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第78号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和8年度美濃加茂市介護保険会計補正予算（第2号）」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第78号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-3-10",
+      "level": "normal",
+      "summary": "「財産の取得について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第79号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「財産の取得について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第79号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-3-11",
+      "level": "normal",
+      "summary": "「市道路線の認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第80号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「市道路線の認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第80号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-3-12",
+      "level": "normal",
+      "summary": "「美濃加茂市教育委員会の委員の任命について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第81号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市教育委員会の委員の任命について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に議第81号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-3-13",
+      "level": "normal",
+      "summary": "「人権擁護委員の候補者の推薦について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に諮第1号として掲載されています。結果は「異議がない旨意見を付する」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「人権擁護委員の候補者の推薦について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に諮第1号として掲載されています。結果は「異議がない旨意見を付する」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-3-14",
+      "level": "normal",
+      "summary": "「人権擁護委員の候補者の推薦について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に諮第2号として掲載されています。結果は「異議がない旨意見を付する」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「人権擁護委員の候補者の推薦について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に諮第2号として掲載されています。結果は「異議がない旨意見を付する」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-3-15",
+      "level": "normal",
+      "summary": "「令和7年度美濃加茂市一般会計歳入歳出決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第1号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和7年度美濃加茂市一般会計歳入歳出決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第1号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-3-16",
+      "level": "normal",
+      "summary": "「令和7年度美濃加茂市国民健康保険会計歳入歳出決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第2号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和7年度美濃加茂市国民健康保険会計歳入歳出決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第2号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-3-17",
+      "level": "normal",
+      "summary": "「令和7年度美濃加茂市介護保険会計歳入歳出決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第3号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和7年度美濃加茂市介護保険会計歳入歳出決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第3号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-3-18",
+      "level": "normal",
+      "summary": "「令和7年度美濃加茂市後期高齢者医療会計歳入歳出決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第4号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和7年度美濃加茂市後期高齢者医療会計歳入歳出決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第4号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-3-19",
+      "level": "normal",
+      "summary": "「令和7年度美濃加茂市介護認定・障がい者自立支援認定審査会会計歳入歳出決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第5号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和7年度美濃加茂市介護認定・障がい者自立支援認定審査会会計歳入歳出決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第5号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-3-20",
+      "level": "normal",
+      "summary": "「令和7年度美濃加茂市古井財産区会計歳入歳出決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第6号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和7年度美濃加茂市古井財産区会計歳入歳出決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第6号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-3-21",
+      "level": "normal",
+      "summary": "「令和7年度美濃加茂市山之上財産区会計歳入歳出決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第7号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和7年度美濃加茂市山之上財産区会計歳入歳出決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第7号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-3-22",
+      "level": "normal",
+      "summary": "「令和7年度美濃加茂市水道事業会計決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第8号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和7年度美濃加茂市水道事業会計決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第8号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-3-23",
+      "level": "normal",
+      "summary": "「令和7年度美濃加茂市下水道事業会計決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第9号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和7年度美濃加茂市下水道事業会計決算認定について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に認第9号として掲載されています。結果は「原案認定」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-3-24",
+      "level": "normal",
+      "summary": "「18歳年度末までの子どもの医療費無料化を求める請願書について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に請第1号として掲載されています。結果は「不採択」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「18歳年度末までの子どもの医療費無料化を求める請願書について」は、令和8年美濃加茂市議会第3回定例会（8〜9月）の公式議決結果に請第1号として掲載されています。結果は「不採択」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22149.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-temp2-01",
+      "level": "normal",
+      "summary": "「議長選挙」は、令和8年美濃加茂市議会第2回臨時会（10月・改選後初議会）の公式議決結果に選第2号として掲載されています。結果は「山田栄議員当選」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「議長選挙」は、令和8年美濃加茂市議会第2回臨時会（10月・改選後初議会）の公式議決結果に選第2号として掲載されています。結果は「山田栄議員当選」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22565.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-temp2-02",
+      "level": "normal",
+      "summary": "「副議長選挙」は、令和8年美濃加茂市議会第2回臨時会（10月・改選後初議会）の公式議決結果に選第3号として掲載されています。結果は「田口智子議員当選」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「副議長選挙」は、令和8年美濃加茂市議会第2回臨時会（10月・改選後初議会）の公式議決結果に選第3号として掲載されています。結果は「田口智子議員当選」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22565.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-temp2-03",
+      "level": "normal",
+      "summary": "「美濃加茂市・富加町中学校組合議会議員の選挙」は、令和8年美濃加茂市議会第2回臨時会（10月・改選後初議会）の公式議決結果に選第4号として掲載されています。結果は「山田栄議員・田口智子議員・森弓子議員・髙井実枝議員・堀部益男議員当選」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市・富加町中学校組合議会議員の選挙」は、令和8年美濃加茂市議会第2回臨時会（10月・改選後初議会）の公式議決結果に選第4号として掲載されています。結果は「山田栄議員・田口智子議員・森弓子議員・髙井実枝議員・堀部益男議員当選」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22565.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-temp2-04",
+      "level": "normal",
+      "summary": "「美濃加茂市監査委員の選任について」は、令和8年美濃加茂市議会第2回臨時会（10月・改選後初議会）の公式議決結果に議第82号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市監査委員の選任について」は、令和8年美濃加茂市議会第2回臨時会（10月・改選後初議会）の公式議決結果に議第82号として掲載されています。結果は「原案同意」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22565.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-temp2-05",
+      "level": "normal",
+      "summary": "「新庁舎新体育館建設等特別委員会の設置について」は、令和8年美濃加茂市議会第2回臨時会（10月・改選後初議会）の公式議決結果に議第83号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「新庁舎新体育館建設等特別委員会の設置について」は、令和8年美濃加茂市議会第2回臨時会（10月・改選後初議会）の公式議決結果に議第83号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22565.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-temp2-06",
+      "level": "normal",
+      "summary": "「議会改革特別委員会の設置について」は、令和8年美濃加茂市議会第2回臨時会（10月・改選後初議会）の公式議決結果に議第84号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「議会改革特別委員会の設置について」は、令和8年美濃加茂市議会第2回臨時会（10月・改選後初議会）の公式議決結果に議第84号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22565.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-01",
+      "level": "normal",
+      "summary": "「美濃加茂市福祉医療費助成に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第85号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市福祉医療費助成に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第85号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-02",
+      "level": "normal",
+      "summary": "「美濃加茂市公共下水道及び都市下水路の構造の技術上の基準等に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第86号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市公共下水道及び都市下水路の構造の技術上の基準等に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第86号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-03",
+      "level": "normal",
+      "summary": "「美濃加茂市情報公開条例及び美濃加茂市個人情報の保護に関する法律施行条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第87号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市情報公開条例及び美濃加茂市個人情報の保護に関する法律施行条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第87号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-04",
+      "level": "normal",
+      "summary": "「美濃加茂市財政状況の公表に関する条例及び美濃加茂市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第88号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市財政状況の公表に関する条例及び美濃加茂市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第88号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-05",
+      "level": "normal",
+      "summary": "「美濃加茂市職員の給与に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第89号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市職員の給与に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第89号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-06",
+      "level": "normal",
+      "summary": "「美濃加茂市一般職の任期付職員の採用等に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第90号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市一般職の任期付職員の採用等に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第90号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-07",
+      "level": "normal",
+      "summary": "「美濃加茂市会計年度任用職員の報酬等に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第91号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市会計年度任用職員の報酬等に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第91号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-08",
+      "level": "normal",
+      "summary": "「美濃加茂市常勤の特別職職員の給与に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第92号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市常勤の特別職職員の給与に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第92号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-09",
+      "level": "normal",
+      "summary": "「美濃加茂市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第93号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第93号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-10",
+      "level": "normal",
+      "summary": "「美濃加茂市附属機関の設置に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第94号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市附属機関の設置に関する条例の一部を改正する条例について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第94号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-11",
+      "level": "normal",
+      "summary": "「令和8年度美濃加茂市一般会計補正予算（第6号）」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第95号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和8年度美濃加茂市一般会計補正予算（第6号）」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第95号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-12",
+      "level": "normal",
+      "summary": "「令和8年度美濃加茂市介護保険会計補正予算（第3号）」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第96号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和8年度美濃加茂市介護保険会計補正予算（第3号）」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第96号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-13",
+      "level": "normal",
+      "summary": "「令和8年度美濃加茂市水道事業会計補正予算（第1号）」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第97号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「令和8年度美濃加茂市水道事業会計補正予算（第1号）」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第97号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-14",
+      "level": "normal",
+      "summary": "「市道路線の廃止について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第98号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「市道路線の廃止について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第98号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-15",
+      "level": "normal",
+      "summary": "「市道路線の認定について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第99号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「市道路線の認定について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第99号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-16",
+      "level": "normal",
+      "summary": "「美濃加茂市と富加町の定住自立圏の形成に関する協定の一部を変更する協定について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第100号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「美濃加茂市と富加町の定住自立圏の形成に関する協定の一部を変更する協定について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に議第100号として掲載されています。結果は「原案可決」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-17",
+      "level": "normal",
+      "summary": "「18歳年度末までの子どもの医療費無料化を求める請願書について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に請第2号として掲載されています。結果は「採択」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「18歳年度末までの子どもの医療費無料化を求める請願書について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に請第2号として掲載されています。結果は「採択」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-18",
+      "level": "normal",
+      "summary": "「中央図書館の耐用年数までの存続を求める請願書について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に請第3号として掲載されています。結果は「採択」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「中央図書館の耐用年数までの存続を求める請願書について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に請第3号として掲載されています。結果は「採択」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-19",
+      "level": "normal",
+      "summary": "「プラザちゅうたいと中央図書館の存続を求める請願書について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に請第4号として掲載されています。結果は「不採択」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「プラザちゅうたいと中央図書館の存続を求める請願書について」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に請第4号として掲載されています。結果は「不採択」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
+    },
+    {
+      "bill_id": "minokamo-r8-4-20",
+      "level": "normal",
+      "summary": "「岐阜県後期高齢者医療広域連合議会議員の選挙」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に選第5号として掲載されています。結果は「佐藤文彦氏（副市長）・山田栄氏（議長）当選」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "body": "「岐阜県後期高齢者医療広域連合議会議員の選挙」は、令和8年美濃加茂市議会第4回定例会（11〜12月）の公式議決結果に選第5号として掲載されています。結果は「佐藤文彦氏（副市長）・山田栄氏（議長）当選」です。公式資料（美濃加茂市議会公式ホームページの議決結果PDF）に基づきます。議員別賛否は公式議決結果PDFで公表されています（選挙案件を除く）。",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23126.pdf"
     }
   ],
   "general_questions": [
     {
-      "session_id": "r8-june",
-      "member_name": "服部紀史",
-      "faction": "新政会",
+      "session_id": "r8-2",
+      "member_name": "坂井文好",
+      "faction": "結いの会・みのかも農供",
       "topics": [
-        "希望のもてる地域づくり～土地利用構想の具現化に向けて～"
+        "「地域計画」の現状と今後について",
+        "新体育館建設計画について"
       ],
-      "answer_summary": "立地適正化計画の居住誘導区域内外で住宅開発支援に地域差がある現状を問われ、市は旧恵南地域など区域外のニーズも把握し、開発支援補助制度の見直し（面積要件や補助上限など）を検討すると答えました（議会だよりNo.87）。",
+      "answer_summary": "パイプラインの保全には令和8年度に約6,100万円の補助金予算を計上し、安定的な水供給に欠かせない投資と位置づけ、農地基盤の改善も担い手の円滑な作業と持続可能な農業に不可欠で財政支援の必要性を感じていると答えました（議会だよりNo.206）。",
       "notice_only": false,
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21205.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-june",
-      "member_name": "佐々木透",
-      "faction": "無所属（リベラルえな）",
+      "session_id": "r8-2",
+      "member_name": "森弓子",
+      "faction": "結いの会・みのかも農供",
       "topics": [
-        "大規模山林火災への備えと予防対策について"
+        "水道・下水道について",
+        "登下校に対する対応について",
+        "下米田小学校学童保育について",
+        "北部地域の諸問題について",
+        "市名のひらがな表記について"
       ],
-      "answer_summary": "市の面積の多くが山林である中での山林火災のリスクと予防を問われ、市は令和8年1月から運用される林野火災注意報・警報の周知や、火気の取扱いに関する注意喚起、市民メールや防災行政無線等での呼びかけを行うと答えました（議会だよりNo.87）。",
+      "answer_summary": "山之上小学校は幼保小連携を進め地区ならではの特色を生かした特認校をめざし、山之上果樹園の存続は喫緊の課題として基礎調査を実施し県や果実農協と連携して新たな担い手育成を支援すると答えました（議会だよりNo.206）。",
       "notice_only": false,
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21205.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-june",
-      "member_name": "千賀丈史",
-      "faction": "無所属",
+      "session_id": "r8-2",
+      "member_name": "纐纈源太",
+      "faction": null,
       "topics": [
-        "女性の就労支援について",
-        "中山道大井宿の活用について"
+        "新庁舎、新体育館関連について",
+        "美濃太田駅南地区再開発事業について",
+        "18歳以下の医療費無償化について"
       ],
-      "answer_summary": "女性の就労・活躍支援については、デジタル人材育成や両立支援、働きやすい環境づくりへの働きかけを行うと答えました。中山道大井宿については、観光とふるさと学習の双方から活用し、関係団体と連携して回遊性を高めていくと答えました（議会だよりNo.87）。",
+      "answer_summary": "18歳以下の医療費無償化が県内で未実施なのは、他の子育て支援策もある中で重点的に財源を投入する事業の優先順位を判断した結果であり、今後も市民ニーズを見ながら子育て支援全体のバランスと優先順位を検証し検討していくと答えました（議会だよりNo.206）。",
       "notice_only": false,
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21205.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-june",
-      "member_name": "猿渡南江",
-      "faction": "日本共産党",
+      "session_id": "r8-2",
+      "member_name": "亀井滋昭",
+      "faction": null,
       "topics": [
-        "恵那市の保有債券「含み損」その後の対応について",
-        "中山間地域における農業の持続的発展のために"
+        "持続可能な市政運営と議員定数の最適化について",
+        "学校開放について",
+        "新体育館整備について"
       ],
-      "answer_summary": "保有債券については、公金管理運用委員会で決定された基本方針に基づき、超長期国債などは満期まで保有する方針を当面継続すると答えました。農業については、耕作放棄地の発生防止や集落機能の維持、鳥獣害対策などを地域ぐるみで支えていくと答えました（議会だよりNo.87）。",
+      "answer_summary": "行政組織や公共施設、地域自治などの制度は社会やDXの進展に応じて常に検証し見直すことが重要で、前例や慣例にとらわれず再構築を目指しており、この考え方は議会も共有すべきだと答えました（議会だよりNo.206）。",
       "notice_only": false,
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21205.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-june",
-      "member_name": "秋山佳寛",
-      "faction": "無所属",
+      "session_id": "r8-2",
+      "member_name": "田口智子",
+      "faction": "結いの会・みのかも農供",
       "topics": [
-        "市民の健康増進について"
+        "R8年度重点方針「未来をつくる教育」について",
+        "副市長2人制について",
+        "18歳までの医療費無償化について",
+        "新庁舎整備事業関連について"
       ],
-      "answer_summary": "健診データの活用や受診率向上を問われ、市は年齢に応じた健診を実施し、結果に基づく健康管理や受診勧奨、保健師による丁寧な説明・相談体制づくりに努めると答えました（議会だよりNo.87）。",
+      "answer_summary": "学童事業の充実や学校支援員の増員、あじさいフリースペースなど多岐にわたる支援を推進してきており、今後は高校生対象の健康啓発事業を実施し、医療費無償化は事業効果や財政面・優先順位を勘案しながら研究していくと答えました（議会だよりNo.206）。",
       "notice_only": false,
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21205.pdf",
       "sort_order": 5
     },
     {
-      "session_id": "r8-june",
-      "member_name": "町野道明",
-      "faction": "無所属（公明党）",
+      "session_id": "r8-2",
+      "member_name": "渡辺孝男",
+      "faction": null,
       "topics": [
-        "防災と安全について"
+        "学校プールの在り方について",
+        "自転車の青切符導入について"
       ],
-      "answer_summary": "事前防災や避難の在り方、交通安全を問われ、市は住宅の耐震化・家具固定化の普及啓発、防災士の育成、避難行動要支援者への支援体制づくり、自転車利用のルール周知などに取り組むと答えました（議会だよりNo.87）。",
+      "answer_summary": "プール施設のある9校のうち5校が利用中で4校は老朽化により利用中止。利用中の5校を20年間使い続ける場合、大規模改修費は1校当たり約1億5千万〜2億円、維持管理費は約2千万円と試算していると答えました（議会だよりNo.206）。",
       "notice_only": false,
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21205.pdf",
       "sort_order": 6
     },
     {
-      "session_id": "r8-june",
-      "member_name": "高橋隼人",
-      "faction": "新政会",
+      "session_id": "r8-2",
+      "member_name": "渡邉一子",
+      "faction": null,
       "topics": [
-        "少子化・未婚化時代における若者支援と希望を持てる地域づくりについて",
-        "子育て支援パッケージの充実と魅力あるまちづくりについて"
+        "AIデマンドバスチョイソコみのかもについて",
+        "農業における鳥獣被害対策について"
       ],
-      "answer_summary": "若者支援については、婚活イベントなど地域資源を生かした取組を展開すると答えました。子育て支援については、学校給食費の実質無償化や保育料の負担軽減など、令和8年度施策を進め、子どもたちが安心して過ごせる環境の充実を図ると答えました（議会だよりNo.87）。",
+      "answer_summary": "チョイソコみのかものエリアスポンサーは実証運行で要望のあった市内クリニック等を主要ターゲットに目標30〜35件・年間約100万円を見込み、定住自立圏中心市として連携型の公共交通ネットワークを目指すと答えました（議会だよりNo.206）。",
       "notice_only": false,
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21205.pdf",
       "sort_order": 7
     },
     {
-      "session_id": "r8-june",
-      "member_name": "伊藤勝彦",
-      "faction": "新政会",
+      "session_id": "r8-2",
+      "member_name": "岸一夫",
+      "faction": "結いの会・みのかも農供",
       "topics": [
-        "恵那市の公共交通の在り方"
+        "交通安全について",
+        "防犯について"
       ],
-      "answer_summary": "公共交通の現状と課題を問われ、市は明智・上矢作地域でのデマンド交通等の取組を踏まえ、住民ニーズを的確に把握して次期地域公共交通計画の策定を進め、令和9年3月を目途に計画案を作成すると答えました（議会だよりNo.87）。",
+      "answer_summary": "蜂屋小学校校門前の横断歩道は白線の約8割が消えかかっており早急な引き直しが必要で、加茂警察署からは優先順位の高い案件として令和8年度内に実施予定との回答を得ていると答えました（議会だよりNo.206）。",
       "notice_only": false,
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21205.pdf",
       "sort_order": 8
     },
     {
-      "session_id": "r8-june",
-      "member_name": "平林多津子",
-      "faction": "日本共産党",
+      "session_id": "r8-2",
+      "member_name": "森厚夫",
+      "faction": "新生会",
       "topics": [
-        "空家等対策計画と移住定住政策について",
-        "「よりそう子育て支援」のための体制について"
+        "体育館建設について",
+        "新たな気象情報について"
       ],
-      "answer_summary": "空き家対策については、空き家バンクの登録・成約状況や移住定住の実績を示し、所有者への登録奨励や関係団体・民間事業者との連携により利活用を促進すると答えました（議会だよりNo.87）。",
+      "answer_summary": "新体育館の候補地は畜産研究所跡地と前平プール跡地の2か所で早急に決定したいとし、令和9年度から基本設計、10年度から実施設計、11年度から工事を進め15年度中の竣工・供用開始を目指すと答えました（議会だよりNo.206）。",
       "notice_only": false,
-      "source_url": "https://www.city.ena.lg.jp/material/files/group/36/202606_ippan.pdf",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21205.pdf",
       "sort_order": 9
+    },
+    {
+      "session_id": "r8-2",
+      "member_name": "出口峻佑",
+      "faction": null,
+      "topics": [
+        "将来を見据えた議会改革と議員定数について",
+        "自治会加入率の実態把握と加入促進、ごみ集積所をめぐる公平性の確保について"
+      ],
+      "answer_summary": "ごみ集積所の設置・管理・費用・清掃など維持の背景を書いたテンプレートを早速検討し、地域ごとのルールも追記できるようにして自治会へ提供し環境課窓口でも活用すると答えました（議会だよりNo.206）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21205.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-2",
+      "member_name": "谷本梓",
+      "faction": null,
+      "topics": [
+        "AIデマンドバス「チョイソコみのかも」の運行開始に向けた取り組みについて",
+        "議会機能の維持と議員定数の在り方について"
+      ],
+      "answer_summary": "提言は単なる定数削減ではなく議会が「数」から「質」による代表へ進化することへの期待であり、議会報告会やデジタル活用で民意を吸収する仕組みの強化も重要だと答えました（議会だよりNo.206）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21205.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-2",
+      "member_name": "髙井実枝",
+      "faction": "結いの会・みのかも農供",
+      "topics": [
+        "子ども政策について",
+        "防犯について",
+        "都市計画について",
+        "組織運営について"
+      ],
+      "answer_summary": "みのかも子ども家庭センターは総勢14名体制で、令和7年度の児童相談は290件（うち児童虐待103件）。対応件数の増加と問題の複雑化から社会福祉士等の専門職配置が必要だと答えました（議会だよりNo.206）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21205.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-2",
+      "member_name": "柘植宏一",
+      "faction": null,
+      "topics": [
+        "市民協働について",
+        "夜間中学校について",
+        "議会改革と議員定数について"
+      ],
+      "answer_summary": "行政・市民・議会が自ら考え役割を持ち主体的に行動する環境が整った時に住民自治基本条例は真価を発揮し、市民の機運が高まりつつある今が礎を築くために動き始める時期だと答えました（議会だよりNo.206）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21205.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-2",
+      "member_name": "金井文敏",
+      "faction": null,
+      "topics": [
+        "母乳バンクおよびドナーミルクの普及促進について",
+        "自治会50％割れに伴う住民負担と行政の責任について"
+      ],
+      "answer_summary": "自治会加入率低下の要因は役員の負担・会費等の負担・行事の多さで、座談会や自治会長から不公平感を伺っており、このままでは自治会が存続できなくなる危機感を抱いていると答えました（議会だよりNo.206）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21205.pdf",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-2",
+      "member_name": "山田栄",
+      "faction": "結いの会・みのかも農供",
+      "topics": [
+        "市議会議員定数についての見解について",
+        "新庁舎建設について",
+        "観光について"
+      ],
+      "answer_summary": "多様な背景を持つ人が議員を志しやすい環境づくりが本質的解決につながり、議員活動だけでは生活が成り立たない報酬水準が子育て世代や働き盛りの女性の立候補の現実的な障壁になっていると答えました（議会だよりNo.206）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21205.pdf",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "田口智子",
+      "faction": "結いの会・みのかも農供",
+      "topics": [
+        "令和7年度決算について",
+        "危険木や放置林の対策について",
+        "夏場の避難所対策について",
+        "18歳までの医療費無償化について",
+        "新庁舎整備事業関連について"
+      ],
+      "answer_summary": "実質単年度収支の赤字と財政調整基金取り崩し増加について、庁舎建設基金等への積み立てや民間保育所施設整備補助金の増加が要因で、取り崩しが続けば税収減や災害時に十分備えられなくなるリスクがあると答えました（議会だよりNo.207）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21954.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "森厚夫",
+      "faction": "新生会",
+      "topics": [
+        "令和7年度決算について",
+        "新年度予算について",
+        "自治会について",
+        "木曽川右岸用水について"
+      ],
+      "answer_summary": "自治会未加入者の減少は大きな課題と認識し、行事・会費・役員等を記載した「自治会カルテ」を作成して活動を「見える化」し、情報発信を強化して理解と加入に努めると答えました（議会だよりNo.207）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21954.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "渡辺孝男",
+      "faction": null,
+      "topics": [
+        "地域で活躍されている防犯ボランティア団体について",
+        "市内にある民間井戸水利用について"
+      ],
+      "answer_summary": "災害時の生活用水確保のため令和2年度から「災害時協力井戸登録制度」を施行し、個人5件・事業所11件の計16件が登録され、地域における「共助」の活動に有効だと答えました（議会だよりNo.207）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21954.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "亀井滋昭",
+      "faction": null,
+      "topics": [
+        "プラスチック製品の分別回収について",
+        "まちづくりにおける都市公園の役割について"
+      ],
+      "answer_summary": "プラスチック資源の分別回収は準備期間として既存のペットボトルや発泡トレイの回収と合わせまず2か月に1回の頻度で実施し、来年度は予算確保や自治会との調整のうえ月1回を目指すと答えました（議会だよりNo.207）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21954.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "山田栄",
+      "faction": "結いの会・みのかも農供",
+      "topics": [
+        "新庁舎建設について",
+        "教育費について",
+        "坪内逍遙博士について",
+        "観光事業について"
+      ],
+      "answer_summary": "小・中学校体育館と特別教室等の空調は、小学校体育館8校で6億円、中学校体育館2施設・格技場2施設で約3億円、特別教室等で約4億円、合計13億円を見込み、施工時期は契約後に調整して決めると答えました（議会だよりNo.207）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21954.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "柘植宏一",
+      "faction": null,
+      "topics": [
+        "新体育館整備について",
+        "自治基本条例の制定について"
+      ],
+      "answer_summary": "まちづくり協議会設置要綱との整合性を図るべきとの指摘に同感で、自治基本条例の策定では協議会・自治会・行政・議会それぞれの関係と役割を明確に整理していくことが重要だと答えました（議会だよりNo.207）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21954.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "髙井実枝",
+      "faction": "結いの会・みのかも農供",
+      "topics": [
+        "妊産婦および乳幼児の健康診査について",
+        "採用及び働き方について",
+        "広報について"
+      ],
+      "answer_summary": "今年度から開始の5歳児健診はアンケートの1次健診と気がかりな場合の2次健診に分ける「二段階方式」で、保健師・保育士・教諭・小児科医・臨床心理士など計19名の専門職で確認・診察したと答えました（議会だよりNo.207）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21954.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "出口峻佑",
+      "faction": null,
+      "topics": [
+        "中山道太田宿の活用について"
+      ],
+      "answer_summary": "景観計画は議論から20年ほど経ち古くなっているため新たな議論をしていきたいとし、要綱も当初の想定にない事態に合わせて見直し、法改正に沿って全庁をあげて取り組むと約束しました（議会だよりNo.207）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21954.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "岸一夫",
+      "faction": "結いの会・みのかも農供",
+      "topics": [
+        "敬老会について",
+        "プラスチックごみの出し方変更について",
+        "交通安全について"
+      ],
+      "answer_summary": "敬老事業補助金は参加人数×500円または補助対象経費から収入を控除した額のいずれか低い金額で、会場賃借料やアトラクション費用等が対象、飲食等の経費は対象外としていると答えました（議会だよりNo.207）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21954.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "金井文敏",
+      "faction": null,
+      "topics": [
+        "高校生世代の通院医療費助成の実現に向けた課題と展望について",
+        "「あい愛バス」のリフト車導入および障がい者の移動支援の実現について"
+      ],
+      "answer_summary": "障がいのある方の移動支援は、停留所まで移動する公共交通が適しているのかドア・ツー・ドアの支援が必要なのか、利用者ニーズを踏まえ福祉部署と連携しながら検討していきたいと答えました（議会だよりNo.207）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21954.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "谷本梓",
+      "faction": null,
+      "topics": [
+        "子どもの権利を保障するまちづくりについて",
+        "子育て支援施策の成果について",
+        "これからに向けた市長のビジョンについて",
+        "藤井市長のアメリカ視察について"
+      ],
+      "answer_summary": "子どもの権利条例は子どもの権利条約の理念を自治体で具体化する重要な取り組みであり、子どもの意見を受け止め関係機関と連携しながら早期制定を目指して取り組んでいくと答えました（議会だよりNo.207）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21954.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "森弓子",
+      "faction": "結いの会・みのかも農供",
+      "topics": [
+        "中央図書館の存続について",
+        "東図書館の今後について",
+        "多文化共生について",
+        "市の花紫陽花について",
+        "福祉会館について"
+      ],
+      "answer_summary": "中央図書館は公共施設等総合管理計画で東図書館との統合を計画し新庁舎建設に合わせてプラザちゅうたいと一緒に解体予定だが、耐用年数があと10年ある中で存続のメリットも考慮し選択肢の一つとして検討したいと答えました（議会だよりNo.207）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21954.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "纐纈源太",
+      "faction": null,
+      "topics": [
+        "新庁舎関連について",
+        "美濃太田駅南地区再開発事業について",
+        "子育て支援について",
+        "議員定数削減について"
+      ],
+      "answer_summary": "駅南再開発で公費負担する設計費用は国・県補助金を含め約2億3,200万円で、マンションやテナント部分を含めた建物全体が構造面で絡み合うため共有部分と個人資産部分を分離した設計は不可能だと答えました（議会だよりNo.207）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21954.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "渡邉一子",
+      "faction": null,
+      "topics": [
+        "小規模特認校・里山特認校について",
+        "空き家対策について",
+        "鳥獣被害対策について"
+      ],
+      "answer_summary": "里山特認校は山之上の里山環境や地域資源を生かした特色ある教育活動に魅力を感じる山之上こども園の児童・保護者に対し、条件のもと通学区域外から山之上小学校への就学を認める制度だと答えました（議会だよりNo.207）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21954.pdf",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "坂井文好",
+      "faction": "結いの会・みのかも農供",
+      "topics": [
+        "みのかも農業ビジョンアクションプランについて",
+        "新体育館建設場所について"
+      ],
+      "answer_summary": "松虫は岐阜県のレッドデータブックに掲載されていないが、新体育館整備の基本計画策定の際には絶滅危惧種を含め計画地周辺の生息・生育状況の必要な調査を実施し、保護が必要な場合は専門家の意見を伺い対応すると答えました（議会だよりNo.207）。",
+      "notice_only": false,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/21954.pdf",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "福地芳郎",
+      "faction": null,
+      "topics": [
+        "新体育館整備について",
+        "新体育館や新庁舎建設に対する財政的な問題について",
+        "新庁舎及び新体育館の建設について",
+        "中央図書館の解体について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23025.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "田口智子",
+      "faction": "結いの会",
+      "topics": [
+        "18歳までの医療費無償化について",
+        "新庁舎建設について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23025.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "出口峻佑",
+      "faction": "共創みのかも",
+      "topics": [
+        "長良川鉄道に関する鉄道事業再構築事業等への対応について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23025.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "渡邉一子",
+      "faction": null,
+      "topics": [
+        "ごみのポイ捨て対策について",
+        "集合住宅のごみ問題について",
+        "不法投棄対策について",
+        "ごみ問題について市長の考えについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23025.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "髙井実枝",
+      "faction": "結いの会",
+      "topics": [
+        "市議会議員選挙について",
+        "物価高騰対応電子商品券について",
+        "除草について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23025.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "纐纈源太",
+      "faction": null,
+      "topics": [
+        "18歳以下の医療費無料化について",
+        "新庁舎建設について",
+        "美濃太田駅南地区再開発事業について",
+        "電子投票について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23025.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "井戸真希",
+      "faction": null,
+      "topics": [
+        "子どもたちの放課後の現状と課題について",
+        "体験・運動機会を地域で支える仕組みについて",
+        "美濃加茂市農業ビジョンの進捗状況について",
+        "農業経営の持続可能性と農業従事者への支援について",
+        "子育て世帯への経済的支援について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23025.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "髙井強",
+      "faction": null,
+      "topics": [
+        "モスク建設について",
+        "金属収集業者のバックヤードについて",
+        "美濃加茂市の治安について",
+        "美濃加茂市と出入国在留管理局との関係について",
+        "外国人比率について",
+        "学校教育について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23025.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "渡辺孝男",
+      "faction": "共創みのかも",
+      "topics": [
+        "美濃加茂クリーンパートナー制度の取組について",
+        "9月末に行われる市内一斉の防災訓練について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23025.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "森弓子",
+      "faction": "結いの会",
+      "topics": [
+        "市営住宅について",
+        "障がい者プランについて",
+        "美濃太田駅周辺の空間・公園についての考えについて",
+        "こども家庭庁「はじめの100カ月の育ちビジョン」の取組みについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23025.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "堀部芳章",
+      "faction": null,
+      "topics": [
+        "新庁舎整備に伴う図書館のあり方と子どもたちの読書環境について",
+        "大規模災害（地震）被災時における避難所の運営及び帰宅困難者の避難について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23025.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "堀部益男",
+      "faction": null,
+      "topics": [
+        "中央図書館の解体・存続について",
+        "新体育館建設に伴う開発と調整池・排水路対策、周辺道路整備等の費用について",
+        "空き家対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23025.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "柘植宏一",
+      "faction": null,
+      "topics": [
+        "新体育館整備について",
+        "社会教育の所管について",
+        "市民協働部間の再編について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23025.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "尾関雅宣",
+      "faction": "結いの会",
+      "topics": [
+        "農業分野における地場産業成長プランについて",
+        "今後の水稲政策の動向について",
+        "教員の労務環境の状況等について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23025.pdf",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "田井良信",
+      "faction": null,
+      "topics": [
+        "高校生年代の通院医療費助成の拡充について",
+        "車いす利用者等の移動支援の充実について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/23025.pdf",
+      "sort_order": 15
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "各務美穂",
+      "name": "尾関雅宣",
       "role": null,
-      "faction": "無所属",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+      "faction": "結いの会",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
     },
     {
       "seat_number": 2,
-      "name": "高橋隼人",
-      "role": "総務文教副委員長",
-      "faction": "新政会",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+      "name": "福地芳郎",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
     },
     {
       "seat_number": 3,
-      "name": "千賀丈史",
+      "name": "堀部芳章",
       "role": null,
-      "faction": "無所属",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+      "faction": null,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
     },
     {
       "seat_number": 4,
-      "name": "渡辺武彦",
-      "role": "市民福祉副委員長",
-      "faction": "新政会",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+      "name": "髙井強",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
     },
     {
       "seat_number": 5,
-      "name": "林貴光",
-      "role": "監査委員",
-      "faction": "新政会",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+      "name": "井戸真希",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
     },
     {
       "seat_number": 6,
-      "name": "太田敦之",
-      "role": "総務文教委員長・議会運営副委員長",
-      "faction": "新政会",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+      "name": "田井良信",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
     },
     {
       "seat_number": 7,
-      "name": "秋山佳寛",
+      "name": "堀部益男",
       "role": null,
-      "faction": "無所属",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+      "faction": null,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
     },
     {
       "seat_number": 8,
-      "name": "服部紀史",
-      "role": "副議長",
-      "faction": "新政会",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+      "name": "出口峻佑",
+      "role": null,
+      "faction": "共創みのかも",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
     },
     {
       "seat_number": 9,
-      "name": "伊藤勝彦",
-      "role": "市民福祉委員長",
-      "faction": "新政会",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+      "name": "髙井実枝",
+      "role": null,
+      "faction": "結いの会",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
     },
     {
       "seat_number": 10,
-      "name": "平林多津子",
+      "name": "渡邉一子",
       "role": null,
-      "faction": "日本共産党",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+      "faction": null,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
     },
     {
       "seat_number": 11,
-      "name": "猿渡南江",
+      "name": "纐纈源太",
       "role": null,
-      "faction": "日本共産党",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+      "faction": null,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
     },
     {
       "seat_number": 12,
-      "name": "佐々木透",
-      "role": null,
-      "faction": "無所属（リベラルえな）",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+      "name": "田口智子",
+      "role": "副議長",
+      "faction": "結いの会",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
     },
     {
       "seat_number": 13,
-      "name": "柘植孝彦",
-      "role": "議長",
-      "faction": "新政会",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+      "name": "渡辺孝男",
+      "role": null,
+      "faction": "共創みのかも",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
     },
     {
       "seat_number": 14,
-      "name": "西尾努",
-      "role": "経済建設委員長",
-      "faction": "新政会",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+      "name": "柘植宏一",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
     },
     {
       "seat_number": 15,
-      "name": "千藤安雄",
-      "role": "議会運営委員長",
-      "faction": "新政会",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+      "name": "森弓子",
+      "role": null,
+      "faction": "結いの会",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
     },
     {
       "seat_number": 16,
-      "name": "鵜飼伸幸",
-      "role": "経済建設副委員長",
-      "faction": "新政会",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
-    },
-    {
-      "seat_number": 17,
-      "name": "後藤康司",
-      "role": null,
-      "faction": "新政会",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
-    },
-    {
-      "seat_number": 18,
-      "name": "町野道明",
-      "role": null,
-      "faction": "無所属（公明党）",
-      "source_url": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+      "name": "山田栄",
+      "role": "議長",
+      "faction": "結いの会",
+      "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
     }
   ]
 }
