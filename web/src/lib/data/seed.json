@@ -2,47 +2,47 @@
  "sessions": [
   {
    "id": "r8-may-extra",
-   "name": "令和8年第3回中津川市議会（5月臨時会）",
+   "name": "令和8年第3回美濃市議会（5月臨時会）",
    "kind": "臨時会",
-   "starts_on": "2026-05-18",
-   "ends_on": "2026-05-18",
+   "starts_on": "2026-05-08",
+   "ends_on": "2026-05-08",
    "status": "held",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518honnkaigishinnsakekka.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/4/4/0/3/5/_/R0805-1jouteiichiran.pdf",
    "sort_order": 1,
-   "summary": "5月18日に開催。議案6件・報告1件の計7件を収録し、同意・承認・原案可決となりました。議長・副議長等の役職が決まりました。"
+   "summary": "令和8年度の流れ：5月臨時会で議会人事（議長・副議長等）を決め、6月定例会、9月定例会（決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。5月8日に1日限りで開催。専決処分2件・議案2件の計4件を収録し、承認・可決となりました。議長に古田秀文議員、副議長に井川竜徳議員が就任しました。議員別賛否は公式サイトで公表されていません。"
   },
   {
    "id": "r8-june",
-   "name": "令和8年第4回中津川市議会（6月定例会）",
+   "name": "令和8年第4回美濃市議会（6月定例会）",
    "kind": "定例会",
-   "starts_on": "2026-06-05",
-   "ends_on": "2026-06-30",
+   "starts_on": "2026-06-01",
+   "ends_on": "2026-06-23",
    "status": "held",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
    "sort_order": 2,
-   "summary": "6月5日から6月30日まで開催。議案30件・報告3件・陳情1件の計34件を収録。一般質問は11人が通告しています。答弁要旨は未転記です。"
+   "summary": "6月1日から6月23日まで開催。議案21件（補正予算3件・条例改正7件・人事案件11件）を収録し、可決・同意となりました。一般質問は6人が通告しています。議会だよりNo.25（令和8年8月発行）には質問通告のみ掲載され答弁要旨はないため、通告段階として掲載しています。議員別賛否は公式サイトで公表されていません。"
   },
   {
    "id": "r8-september",
-   "name": "令和8年第5回中津川市議会（9月定例会）",
+   "name": "令和8年第5回美濃市議会（9月定例会）",
    "kind": "定例会",
-   "starts_on": "2026-08-28",
-   "ends_on": "2026-09-25",
+   "starts_on": "2026-09-02",
+   "ends_on": "2026-09-29",
    "status": "held",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "sort_order": 3,
-   "summary": "8月28日から9月25日まで開催（決算認定は10月2日議決と公式資料に記載）。議案38件・認定8件・報告3件・請願1件・陳情1件の計51件を収録。一般質問は11人が通告しています。答弁要旨は未転記です。"
+   "summary": "9月2日から9月29日まで開催。専決処分1件・決算認定7件・議案13件の計21件を収録し、承認・認定・可決・同意となりました。代表質問2人・一般質問7人の計9人が通告しています。議会だよりNo.26（令和8年11月発行）には質問通告のみ掲載され答弁要旨はないため、通告段階として掲載しています。議員別賛否は公式サイトで公表されていません。"
   },
   {
    "id": "r8-december",
-   "name": "令和8年第6回中津川市議会（12月定例会）",
+   "name": "令和8年第6回美濃市議会（12月定例会）",
    "kind": "定例会",
-   "starts_on": null,
-   "ends_on": "2026-12-21",
+   "starts_on": "2026-11-30",
+   "ends_on": "2026-12-18",
    "status": "held",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf",
    "sort_order": 4,
-   "summary": "12月21日が最終日。最終日議事日程に掲載の議案26件・報告1件の計27件を収録し、審議結果は公式サイトで未公表です。議第112号の件名は公式資料で未確認のため未収録です。一般質問は10人が通告しています。"
+   "summary": "11月30日から12月18日まで開催。専決処分1件・議案13件・議員提出議案2件の計16件を収録し、承認・可決となりました。一般質問は10人が通告し、質疑は後藤研也議員1人が通告しています。12月定例会分を載せた議会だよりは未発行（最新はNo.26、令和8年11月発行）のため、質問は通告段階として掲載しています。議員別賛否は公式サイトで公表されていません。"
   },
   {
    "id": "r9-march",
@@ -51,2701 +51,1553 @@
    "starts_on": null,
    "ends_on": null,
    "status": "scheduled",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/",
+   "source_url": "https://www.city.mino.gifu.jp/docs/1512.html",
    "sort_order": 5,
-   "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
+   "summary": "開催予定です。公式サイトの会期日程ページでは次回日程は決まり次第お知らせするとされており、日程・議案・質問者は未公表です。"
   }
  ],
  "bills": [
   {
-   "id": "nakatsugawa-r8-may-extra-01",
+   "id": "mino-r8-may-extra-01",
    "session_id": "r8-may-extra",
-   "number_label": "報第4号",
-   "kind": "報告",
-   "title": "専決処分の承認を求めることについて",
+   "number_label": "承第3号",
+   "kind": "専決処分",
+   "title": "専決処分の承認について 美濃市税条例の一部を改正する条例について",
    "result": "承認",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518honnkaigishinnsakekka.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/4/4/0/3/5/_/R0805-1jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 1
   },
   {
-   "id": "nakatsugawa-r8-may-extra-02",
+   "id": "mino-r8-may-extra-02",
    "session_id": "r8-may-extra",
-   "number_label": "議第38号",
-   "kind": "議案",
-   "title": "中津川市固定資産評価員の選任につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518honnkaigishinnsakekka.pdf",
+   "number_label": "承第4号",
+   "kind": "専決処分",
+   "title": "専決処分の承認について 美濃市国民健康保険税条例の一部を改正する条例について",
+   "result": "承認",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/4/4/0/3/5/_/R0805-1jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 2
   },
   {
-   "id": "nakatsugawa-r8-may-extra-03",
+   "id": "mino-r8-may-extra-03",
    "session_id": "r8-may-extra",
-   "number_label": "議第39号",
+   "number_label": "議第34号",
    "kind": "議案",
-   "title": "財産の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518honnkaigishinnsakekka.pdf",
+   "title": "令和８年度美濃市一般会計補正予算（第１号）",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/4/4/0/3/5/_/R0805-1jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 3
   },
   {
-   "id": "nakatsugawa-r8-may-extra-04",
+   "id": "mino-r8-may-extra-04",
    "session_id": "r8-may-extra",
-   "number_label": "議第40号",
+   "number_label": "議第35号",
    "kind": "議案",
-   "title": "財産の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518honnkaigishinnsakekka.pdf",
+   "title": "美濃市行政手続条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/4/4/0/3/5/_/R0805-1jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 4
   },
   {
-   "id": "nakatsugawa-r8-may-extra-05",
-   "session_id": "r8-may-extra",
-   "number_label": "議第41号",
+   "id": "mino-r8-june-01",
+   "session_id": "r8-june",
+   "number_label": "議第36号",
    "kind": "議案",
-   "title": "財産の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518honnkaigishinnsakekka.pdf",
+   "title": "令和８年度美濃市一般会計補正予算（第２号）",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "mino-r8-june-02",
+   "session_id": "r8-june",
+   "number_label": "議第37号",
+   "kind": "議案",
+   "title": "令和８年度美濃市介護保険特別会計補正予算（第１号）",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "mino-r8-june-03",
+   "session_id": "r8-june",
+   "number_label": "議第38号",
+   "kind": "議案",
+   "title": "令和８年度美濃市病院事業会計補正予算（第１号）",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "mino-r8-june-04",
+   "session_id": "r8-june",
+   "number_label": "議第39号",
+   "kind": "議案",
+   "title": "中有知地域ふれあいセンターの設置及び管理に関する条例及び美濃市保健センター条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "mino-r8-june-05",
+   "session_id": "r8-june",
+   "number_label": "議第40号",
+   "kind": "議案",
+   "title": "美濃市印鑑条例及び美濃市情報通信技術を活用した行政の推進に関する条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 5
   },
   {
-   "id": "nakatsugawa-r8-may-extra-06",
-   "session_id": "r8-may-extra",
-   "number_label": "議第42号",
+   "id": "mino-r8-june-06",
+   "session_id": "r8-june",
+   "number_label": "議第41号",
    "kind": "議案",
-   "title": "財産の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518honnkaigishinnsakekka.pdf",
+   "title": "美濃市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び美濃市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 6
   },
   {
-   "id": "nakatsugawa-r8-may-extra-07",
-   "session_id": "r8-may-extra",
-   "number_label": "議第43号",
+   "id": "mino-r8-june-07",
+   "session_id": "r8-june",
+   "number_label": "議第42号",
    "kind": "議案",
-   "title": "財産の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518honnkaigishinnsakekka.pdf",
+   "title": "美濃市火入れに関する条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 7
   },
   {
-   "id": "nakatsugawa-r8-june-01",
+   "id": "mino-r8-june-08",
+   "session_id": "r8-june",
+   "number_label": "議第43号",
+   "kind": "議案",
+   "title": "美濃市小規模企業設備資金利子補給条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "mino-r8-june-09",
    "session_id": "r8-june",
    "number_label": "議第44号",
    "kind": "議案",
-   "title": "令和8年度中津川市一般会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
+   "title": "美濃市上水道事業及び下水道事業の設置等に関する条例等の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 1
+   "sort_order": 9
   },
   {
-   "id": "nakatsugawa-r8-june-02",
+   "id": "mino-r8-june-10",
    "session_id": "r8-june",
    "number_label": "議第45号",
    "kind": "議案",
-   "title": "令和8年度中津川市一般会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
+   "title": "美濃市消防団員等公務災害補償条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 2
+   "sort_order": 10
   },
   {
-   "id": "nakatsugawa-r8-june-03",
+   "id": "mino-r8-june-11",
    "session_id": "r8-june",
    "number_label": "議第46号",
    "kind": "議案",
-   "title": "令和8年度中津川市水道事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
+   "title": "美濃市農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 3
+   "sort_order": 11
   },
   {
-   "id": "nakatsugawa-r8-june-04",
+   "id": "mino-r8-june-12",
    "session_id": "r8-june",
    "number_label": "議第47号",
    "kind": "議案",
-   "title": "令和8年度中津川市下水道事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
+   "title": "美濃市農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 4
+   "sort_order": 12
   },
   {
-   "id": "nakatsugawa-r8-june-05",
+   "id": "mino-r8-june-13",
    "session_id": "r8-june",
    "number_label": "議第48号",
    "kind": "議案",
-   "title": "中津川市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
+   "title": "美濃市農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 5
+   "sort_order": 13
   },
   {
-   "id": "nakatsugawa-r8-june-06",
+   "id": "mino-r8-june-14",
    "session_id": "r8-june",
    "number_label": "議第49号",
    "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
+   "title": "美濃市農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 6
+   "sort_order": 14
   },
   {
-   "id": "nakatsugawa-r8-june-07",
+   "id": "mino-r8-june-15",
    "session_id": "r8-june",
    "number_label": "議第50号",
    "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
+   "title": "美濃市農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 7
+   "sort_order": 15
   },
   {
-   "id": "nakatsugawa-r8-june-08",
+   "id": "mino-r8-june-16",
    "session_id": "r8-june",
    "number_label": "議第51号",
    "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
+   "title": "美濃市農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 8
+   "sort_order": 16
   },
   {
-   "id": "nakatsugawa-r8-june-09",
+   "id": "mino-r8-june-17",
    "session_id": "r8-june",
    "number_label": "議第52号",
    "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
+   "title": "美濃市農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 9
+   "sort_order": 17
   },
   {
-   "id": "nakatsugawa-r8-june-10",
+   "id": "mino-r8-june-18",
    "session_id": "r8-june",
    "number_label": "議第53号",
    "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
+   "title": "美濃市農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 10
+   "sort_order": 18
   },
   {
-   "id": "nakatsugawa-r8-june-11",
+   "id": "mino-r8-june-19",
    "session_id": "r8-june",
    "number_label": "議第54号",
    "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
+   "title": "美濃市農業委員会委員の任命について",
    "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 11
+   "sort_order": 19
   },
   {
-   "id": "nakatsugawa-r8-june-12",
+   "id": "mino-r8-june-20",
    "session_id": "r8-june",
    "number_label": "議第55号",
    "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
+   "title": "美濃市固定資産評価審査委員会委員の選任について",
    "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 12
+   "sort_order": 20
   },
   {
-   "id": "nakatsugawa-r8-june-13",
+   "id": "mino-r8-june-21",
    "session_id": "r8-june",
    "number_label": "議第56号",
    "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
+   "title": "美濃市固定資産評価審査委員会委員の選任について",
    "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "nakatsugawa-r8-june-14",
-   "session_id": "r8-june",
-   "number_label": "議第57号",
-   "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "nakatsugawa-r8-june-15",
-   "session_id": "r8-june",
-   "number_label": "議第58号",
-   "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "nakatsugawa-r8-june-16",
-   "session_id": "r8-june",
-   "number_label": "議第59号",
-   "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "nakatsugawa-r8-june-17",
-   "session_id": "r8-june",
-   "number_label": "議第60号",
-   "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "nakatsugawa-r8-june-18",
-   "session_id": "r8-june",
-   "number_label": "議第61号",
-   "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "nakatsugawa-r8-june-19",
-   "session_id": "r8-june",
-   "number_label": "議第62号",
-   "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "nakatsugawa-r8-june-20",
-   "session_id": "r8-june",
-   "number_label": "議第63号",
-   "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "nakatsugawa-r8-june-21",
-   "session_id": "r8-june",
-   "number_label": "議第64号",
-   "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 21
   },
   {
-   "id": "nakatsugawa-r8-june-22",
-   "session_id": "r8-june",
-   "number_label": "議第65号",
-   "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "nakatsugawa-r8-june-23",
-   "session_id": "r8-june",
-   "number_label": "議第66号",
-   "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "nakatsugawa-r8-june-24",
-   "session_id": "r8-june",
-   "number_label": "議第67号",
-   "kind": "議案",
-   "title": "中津川市農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "nakatsugawa-r8-june-25",
-   "session_id": "r8-june",
-   "number_label": "議第68号",
-   "kind": "議案",
-   "title": "工事請負契約の変更について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "nakatsugawa-r8-june-26",
-   "session_id": "r8-june",
-   "number_label": "議第69号",
-   "kind": "議案",
-   "title": "工事請負契約の変更について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "nakatsugawa-r8-june-27",
-   "session_id": "r8-june",
-   "number_label": "議第70号",
-   "kind": "議案",
-   "title": "工事請負契約の変更について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "nakatsugawa-r8-june-28",
-   "session_id": "r8-june",
-   "number_label": "議第71号",
-   "kind": "議案",
-   "title": "工事請負契約の変更について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "nakatsugawa-r8-june-29",
-   "session_id": "r8-june",
-   "number_label": "議第72号",
-   "kind": "議案",
-   "title": "財産の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "nakatsugawa-r8-june-30",
-   "session_id": "r8-june",
-   "number_label": "議第73号",
-   "kind": "議案",
-   "title": "令和8年度中津川市一般会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "nakatsugawa-r8-june-31",
-   "session_id": "r8-june",
-   "number_label": "報第5号",
-   "kind": "報告",
-   "title": "繰越明許費繰越計算書の報告について",
-   "result": "報告",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 31
-  },
-  {
-   "id": "nakatsugawa-r8-june-32",
-   "session_id": "r8-june",
-   "number_label": "報第6号",
-   "kind": "報告",
-   "title": "繰越計算書の報告について",
-   "result": "報告",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 32
-  },
-  {
-   "id": "nakatsugawa-r8-june-33",
-   "session_id": "r8-june",
-   "number_label": "報第7号",
-   "kind": "報告",
-   "title": "繰越計算書の報告について",
-   "result": "報告",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 33
-  },
-  {
-   "id": "nakatsugawa-r8-june-34",
-   "session_id": "r8-june",
-   "number_label": "陳情第9号",
-   "kind": "陳情",
-   "title": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 34
-  },
-  {
-   "id": "nakatsugawa-r8-september-01",
+   "id": "mino-r8-september-01",
    "session_id": "r8-september",
-   "number_label": "議第74号",
-   "kind": "議案",
-   "title": "令和8年度中津川市一般会計補正予算（第4号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
+   "number_label": "承第5号",
+   "kind": "専決処分",
+   "title": "専決処分の承認について 令和８年度美濃市一般会計補正予算（第３号）",
+   "result": "承認",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 1
   },
   {
-   "id": "nakatsugawa-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "議第75号",
-   "kind": "議案",
-   "title": "令和8年度中津川市一般会計補正予算（第5号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "nakatsugawa-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "議第76号",
-   "kind": "議案",
-   "title": "令和8年度中津川市介護保険事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "nakatsugawa-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "議第77号",
-   "kind": "議案",
-   "title": "令和8年度中津川市下水道事業会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "nakatsugawa-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "議第78号",
-   "kind": "議案",
-   "title": "令和8年度中津川市病院事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "nakatsugawa-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "議第79号",
-   "kind": "議案",
-   "title": "中津川市印鑑条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "nakatsugawa-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "議第80号",
-   "kind": "議案",
-   "title": "中津川市認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "nakatsugawa-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "議第81号",
-   "kind": "議案",
-   "title": "中津川市税条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "nakatsugawa-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "議第82号",
-   "kind": "議案",
-   "title": "中津川市手数料条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "nakatsugawa-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "議第83号",
-   "kind": "議案",
-   "title": "中津川市病院事業及び国民健康保険診療所等使用料及び手数料徴収条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "nakatsugawa-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "議第84号",
-   "kind": "議案",
-   "title": "中津川市廃棄物の処理及び清掃に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "nakatsugawa-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "議第85号",
-   "kind": "議案",
-   "title": "中津川市特定公共賃貸住宅及び地域優良賃貸住宅管理条例及び中津川市若者定住促進住宅管理条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "nakatsugawa-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "議第86号",
-   "kind": "議案",
-   "title": "中津川市固定資産評価審査委員会委員の選任につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "nakatsugawa-r8-september-14",
-   "session_id": "r8-september",
-   "number_label": "議第87号",
-   "kind": "議案",
-   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "nakatsugawa-r8-september-15",
-   "session_id": "r8-september",
-   "number_label": "議第88号",
-   "kind": "議案",
-   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "nakatsugawa-r8-september-16",
-   "session_id": "r8-september",
-   "number_label": "議第89号",
-   "kind": "議案",
-   "title": "事務の委託に関する規約の廃止に関する協議について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "nakatsugawa-r8-september-17",
-   "session_id": "r8-september",
-   "number_label": "議第90号",
-   "kind": "議案",
-   "title": "事務の委託に関する規約の廃止に関する協議について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "nakatsugawa-r8-september-18",
-   "session_id": "r8-september",
-   "number_label": "議第91号",
-   "kind": "議案",
-   "title": "事務の委託に関する規約の廃止に関する協議について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "nakatsugawa-r8-september-19",
-   "session_id": "r8-september",
-   "number_label": "議第92号",
-   "kind": "議案",
-   "title": "事務の委託に関する規約の廃止に関する協議について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "nakatsugawa-r8-september-20",
-   "session_id": "r8-september",
-   "number_label": "議第93号",
-   "kind": "議案",
-   "title": "中津川市の特定の事務を取り扱う郵便局の指定の変更について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "nakatsugawa-r8-september-21",
-   "session_id": "r8-september",
-   "number_label": "議第94号",
-   "kind": "議案",
-   "title": "訴えの提起について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "nakatsugawa-r8-september-22",
-   "session_id": "r8-september",
-   "number_label": "議第95号",
-   "kind": "議案",
-   "title": "市道路線の認定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "nakatsugawa-r8-september-23",
-   "session_id": "r8-september",
-   "number_label": "議第96号",
-   "kind": "議案",
-   "title": "市道路線の変更について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "nakatsugawa-r8-september-24",
-   "session_id": "r8-september",
-   "number_label": "議第97号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "nakatsugawa-r8-september-25",
-   "session_id": "r8-september",
-   "number_label": "議第98号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "nakatsugawa-r8-september-26",
-   "session_id": "r8-september",
-   "number_label": "議第99号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "nakatsugawa-r8-september-27",
-   "session_id": "r8-september",
-   "number_label": "議第100号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "nakatsugawa-r8-september-28",
-   "session_id": "r8-september",
-   "number_label": "議第101号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "nakatsugawa-r8-september-29",
-   "session_id": "r8-september",
-   "number_label": "議第102号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "nakatsugawa-r8-september-30",
-   "session_id": "r8-september",
-   "number_label": "議第103号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "nakatsugawa-r8-september-31",
-   "session_id": "r8-september",
-   "number_label": "議第104号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 31
-  },
-  {
-   "id": "nakatsugawa-r8-september-32",
-   "session_id": "r8-september",
-   "number_label": "議第105号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 32
-  },
-  {
-   "id": "nakatsugawa-r8-september-33",
-   "session_id": "r8-september",
-   "number_label": "議第106号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 33
-  },
-  {
-   "id": "nakatsugawa-r8-september-34",
-   "session_id": "r8-september",
-   "number_label": "議第107号",
-   "kind": "議案",
-   "title": "中津川市過疎地域持続的発展計画の変更について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 34
-  },
-  {
-   "id": "nakatsugawa-r8-september-35",
-   "session_id": "r8-september",
-   "number_label": "議第108号",
-   "kind": "議案",
-   "title": "中津川市地方活力向上地域における固定資産税の課税免除及び不均一課税に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 35
-  },
-  {
-   "id": "nakatsugawa-r8-september-36",
-   "session_id": "r8-september",
-   "number_label": "議第109号",
-   "kind": "議案",
-   "title": "地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律に係る中津川市固定資産税の特例に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 36
-  },
-  {
-   "id": "nakatsugawa-r8-september-37",
-   "session_id": "r8-september",
-   "number_label": "議第110号",
-   "kind": "議案",
-   "title": "中津川市景観条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 37
-  },
-  {
-   "id": "nakatsugawa-r8-september-38",
-   "session_id": "r8-september",
-   "number_label": "議第111号",
-   "kind": "議案",
-   "title": "財産の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 38
-  },
-  {
-   "id": "nakatsugawa-r8-september-39",
+   "id": "mino-r8-september-02",
    "session_id": "r8-september",
    "number_label": "認第1号",
    "kind": "認定",
-   "title": "令和7年度中津川市一般会計決算の認定について",
+   "title": "令和７年度美濃市一般会計歳入歳出決算の認定について",
    "result": "認定",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 39
-  },
-  {
-   "id": "nakatsugawa-r8-september-40",
-   "session_id": "r8-september",
-   "number_label": "認第2号",
-   "kind": "認定",
-   "title": "令和7年度中津川市国民健康保険事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 40
-  },
-  {
-   "id": "nakatsugawa-r8-september-41",
-   "session_id": "r8-september",
-   "number_label": "認第3号",
-   "kind": "認定",
-   "title": "令和7年度中津川市駅前駐車場事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 41
-  },
-  {
-   "id": "nakatsugawa-r8-september-42",
-   "session_id": "r8-september",
-   "number_label": "認第4号",
-   "kind": "認定",
-   "title": "令和7年度中津川市介護保険事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 42
-  },
-  {
-   "id": "nakatsugawa-r8-september-43",
-   "session_id": "r8-september",
-   "number_label": "認第5号",
-   "kind": "認定",
-   "title": "令和7年度中津川市後期高齢者医療事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 43
-  },
-  {
-   "id": "nakatsugawa-r8-september-44",
-   "session_id": "r8-september",
-   "number_label": "認第6号",
-   "kind": "認定",
-   "title": "令和7年度中津川市水道事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 44
-  },
-  {
-   "id": "nakatsugawa-r8-september-45",
-   "session_id": "r8-september",
-   "number_label": "認第7号",
-   "kind": "認定",
-   "title": "令和7年度中津川市下水道事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 45
-  },
-  {
-   "id": "nakatsugawa-r8-september-46",
-   "session_id": "r8-september",
-   "number_label": "認第8号",
-   "kind": "認定",
-   "title": "令和7年度中津川市病院事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 46
-  },
-  {
-   "id": "nakatsugawa-r8-september-47",
-   "session_id": "r8-september",
-   "number_label": "報第8号",
-   "kind": "報告",
-   "title": "市長の専決処分事項の報告について",
-   "result": "報告",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 47
-  },
-  {
-   "id": "nakatsugawa-r8-september-48",
-   "session_id": "r8-september",
-   "number_label": "報第9号",
-   "kind": "報告",
-   "title": "健全化判断比率の報告について",
-   "result": "報告",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 48
-  },
-  {
-   "id": "nakatsugawa-r8-september-49",
-   "session_id": "r8-september",
-   "number_label": "報第10号",
-   "kind": "報告",
-   "title": "資金不足比率の報告について",
-   "result": "報告",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 49
-  },
-  {
-   "id": "nakatsugawa-r8-september-50",
-   "session_id": "r8-september",
-   "number_label": "請願第5号",
-   "kind": "請願",
-   "title": "請願書「中津川市における系統用蓄電池設備のガイドライン制定を求める請願」",
-   "result": "採択",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 50
-  },
-  {
-   "id": "nakatsugawa-r8-september-51",
-   "session_id": "r8-september",
-   "number_label": "陳情第10号",
-   "kind": "陳情",
-   "title": "日本政府に非核三原則の厳守と実行を求める意見書の提出を求める陳情",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
-   "source_is_pdf": true,
-   "sort_order": 51
-  },
-  {
-   "id": "nakatsugawa-r8-december-01",
-   "session_id": "r8-december",
-   "number_label": "議第113号",
-   "kind": "議案",
-   "title": "令和8年度中津川市一般会計補正予算（第7号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "nakatsugawa-r8-december-02",
-   "session_id": "r8-december",
-   "number_label": "議第114号",
-   "kind": "議案",
-   "title": "令和8年度中津川市国民健康保険事業会計補正予算（第1号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 2
   },
   {
-   "id": "nakatsugawa-r8-december-03",
-   "session_id": "r8-december",
-   "number_label": "議第115号",
-   "kind": "議案",
-   "title": "令和8年度中津川市介護保険事業会計補正予算（第2号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "id": "mino-r8-september-03",
+   "session_id": "r8-september",
+   "number_label": "認第2号",
+   "kind": "認定",
+   "title": "令和７年度美濃市国民健康保険特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 3
   },
   {
-   "id": "nakatsugawa-r8-december-04",
-   "session_id": "r8-december",
-   "number_label": "議第116号",
-   "kind": "議案",
-   "title": "令和8年度中津川市後期高齢者医療事業会計補正予算（第1号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "id": "mino-r8-september-04",
+   "session_id": "r8-september",
+   "number_label": "認第3号",
+   "kind": "認定",
+   "title": "令和７年度美濃市介護保険特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 4
   },
   {
-   "id": "nakatsugawa-r8-december-05",
-   "session_id": "r8-december",
-   "number_label": "議第117号",
-   "kind": "議案",
-   "title": "令和8年度中津川市水道事業会計補正予算（第2号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "id": "mino-r8-september-05",
+   "session_id": "r8-september",
+   "number_label": "認第4号",
+   "kind": "認定",
+   "title": "令和７年度美濃市後期高齢者医療特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 5
   },
   {
-   "id": "nakatsugawa-r8-december-06",
-   "session_id": "r8-december",
-   "number_label": "議第118号",
-   "kind": "議案",
-   "title": "令和8年度中津川市下水道事業会計補正予算（第3号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "id": "mino-r8-september-06",
+   "session_id": "r8-september",
+   "number_label": "認第5号",
+   "kind": "認定",
+   "title": "令和７年度美濃市病院事業会計決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 6
   },
   {
-   "id": "nakatsugawa-r8-december-07",
-   "session_id": "r8-december",
-   "number_label": "議第119号",
-   "kind": "議案",
-   "title": "令和8年度中津川市病院事業会計補正予算（第2号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "id": "mino-r8-september-07",
+   "session_id": "r8-september",
+   "number_label": "認第6号",
+   "kind": "認定",
+   "title": "令和７年度美濃市上水道事業会計決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 7
   },
   {
-   "id": "nakatsugawa-r8-december-08",
-   "session_id": "r8-december",
-   "number_label": "議第120号",
-   "kind": "議案",
-   "title": "中津川市各種委員等給与条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "id": "mino-r8-september-08",
+   "session_id": "r8-september",
+   "number_label": "認第7号",
+   "kind": "認定",
+   "title": "令和７年度美濃市下水道事業会計決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 8
   },
   {
-   "id": "nakatsugawa-r8-december-09",
-   "session_id": "r8-december",
-   "number_label": "議第121号",
+   "id": "mino-r8-september-09",
+   "session_id": "r8-september",
+   "number_label": "議第57号",
    "kind": "議案",
-   "title": "中津川市職員の給与に関する条例等の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "title": "令和８年度美濃市一般会計補正予算（第４号）",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 9
   },
   {
-   "id": "nakatsugawa-r8-december-10",
-   "session_id": "r8-december",
-   "number_label": "議第122号",
+   "id": "mino-r8-september-10",
+   "session_id": "r8-september",
+   "number_label": "議第58号",
    "kind": "議案",
-   "title": "中津川市文化スポーツ施設等使用料等徴収条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "title": "令和８年度美濃市国民健康保険特別会計補正予算（第１号）",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 10
   },
   {
-   "id": "nakatsugawa-r8-december-11",
-   "session_id": "r8-december",
-   "number_label": "議第123号",
+   "id": "mino-r8-september-11",
+   "session_id": "r8-september",
+   "number_label": "議第59号",
    "kind": "議案",
-   "title": "中津川市小学校及び中学校の設置等に関する条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "title": "令和８年度美濃市介護保険特別会計補正予算（第２号）",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 11
   },
   {
-   "id": "nakatsugawa-r8-december-12",
-   "session_id": "r8-december",
-   "number_label": "議第124号",
+   "id": "mino-r8-september-12",
+   "session_id": "r8-september",
+   "number_label": "議第60号",
    "kind": "議案",
-   "title": "中津川市舞台峠ドームの設置等に関する条例の廃止について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "title": "令和８年度美濃市下水道事業会計補正予算（第１号）",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 12
   },
   {
-   "id": "nakatsugawa-r8-december-13",
-   "session_id": "r8-december",
-   "number_label": "議第125号",
+   "id": "mino-r8-september-13",
+   "session_id": "r8-september",
+   "number_label": "議第61号",
    "kind": "議案",
-   "title": "中津川市福祉医療費助成に関する条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "title": "美濃市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 13
   },
   {
-   "id": "nakatsugawa-r8-december-14",
-   "session_id": "r8-december",
-   "number_label": "議第126号",
+   "id": "mino-r8-september-14",
+   "session_id": "r8-september",
+   "number_label": "議第62号",
    "kind": "議案",
-   "title": "中津川市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "title": "美濃市税条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 14
   },
   {
-   "id": "nakatsugawa-r8-december-15",
-   "session_id": "r8-december",
-   "number_label": "議第127号",
+   "id": "mino-r8-september-15",
+   "session_id": "r8-september",
+   "number_label": "議第63号",
    "kind": "議案",
-   "title": "中津川市保育所の設置等に関する条例及び中津川市認定こども園の設置等に関する条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "title": "美濃市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 15
   },
   {
-   "id": "nakatsugawa-r8-december-16",
-   "session_id": "r8-december",
-   "number_label": "議第128号",
+   "id": "mino-r8-september-16",
+   "session_id": "r8-september",
+   "number_label": "議第64号",
    "kind": "議案",
-   "title": "中津川市消防本部消防手数料条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係条例の整理に関する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 16
   },
   {
-   "id": "nakatsugawa-r8-december-17",
-   "session_id": "r8-december",
-   "number_label": "議第129号",
+   "id": "mino-r8-september-17",
+   "session_id": "r8-september",
+   "number_label": "議第65号",
    "kind": "議案",
-   "title": "中津川市火災予防条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "title": "市道路線の認定について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 17
   },
   {
-   "id": "nakatsugawa-r8-december-18",
-   "session_id": "r8-december",
-   "number_label": "議第130号",
+   "id": "mino-r8-september-18",
+   "session_id": "r8-september",
+   "number_label": "議第66号",
    "kind": "議案",
-   "title": "市有墓地の区域の変更について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "title": "令和７年度美濃市上水道事業会計未処分利益剰余金の処分について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 18
   },
   {
-   "id": "nakatsugawa-r8-december-19",
-   "session_id": "r8-december",
-   "number_label": "議第131号",
+   "id": "mino-r8-september-19",
+   "session_id": "r8-september",
+   "number_label": "議第67号",
    "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "title": "令和７年度美濃市下水道事業会計未処分利益剰余金の処分について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 19
   },
   {
-   "id": "nakatsugawa-r8-december-20",
-   "session_id": "r8-december",
-   "number_label": "議第132号",
+   "id": "mino-r8-september-20",
+   "session_id": "r8-september",
+   "number_label": "議第68号",
    "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "title": "工事請負契約の締結について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 20
   },
   {
-   "id": "nakatsugawa-r8-december-21",
-   "session_id": "r8-december",
-   "number_label": "議第133号",
+   "id": "mino-r8-september-21",
+   "session_id": "r8-september",
+   "number_label": "議第69号",
    "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "title": "美濃市教育委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf",
    "source_is_pdf": true,
    "sort_order": 21
   },
   {
-   "id": "nakatsugawa-r8-december-22",
+   "id": "mino-r8-december-01",
    "session_id": "r8-december",
-   "number_label": "議第134号",
-   "kind": "議案",
-   "title": "財産の譲渡について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "number_label": "承第6号",
+   "kind": "専決処分",
+   "title": "専決処分の承認について 令和８年度美濃市一般会計補正予算（第５号）",
+   "result": "承認",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 22
+   "sort_order": 1
   },
   {
-   "id": "nakatsugawa-r8-december-23",
+   "id": "mino-r8-december-02",
    "session_id": "r8-december",
-   "number_label": "議第135号",
+   "number_label": "議第70号",
    "kind": "議案",
-   "title": "財産の取得について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "title": "令和８年度美濃市一般会計補正予算（第６号）",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 23
+   "sort_order": 2
   },
   {
-   "id": "nakatsugawa-r8-december-24",
+   "id": "mino-r8-december-03",
    "session_id": "r8-december",
-   "number_label": "議第136号",
+   "number_label": "議第71号",
    "kind": "議案",
-   "title": "地方自治法第180条第1項の規定による市長の専決処分事項の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "title": "令和８年度美濃市国民健康保険特別会計補正予算（第２号）",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 24
+   "sort_order": 3
   },
   {
-   "id": "nakatsugawa-r8-december-25",
+   "id": "mino-r8-december-04",
    "session_id": "r8-december",
-   "number_label": "議第137号",
+   "number_label": "議第72号",
    "kind": "議案",
-   "title": "中津川市議会議員の議員報酬、費用弁償等に関する条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "title": "令和８年度美濃市介護保険特別会計補正予算（第３号）",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 25
+   "sort_order": 4
   },
   {
-   "id": "nakatsugawa-r8-december-26",
+   "id": "mino-r8-december-05",
    "session_id": "r8-december",
-   "number_label": "議第138号",
+   "number_label": "議第73号",
    "kind": "議案",
-   "title": "中津川市議会の個人情報の保護に関する条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "title": "令和８年度美濃市後期高齢者医療特別会計補正予算（第１号）",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 26
+   "sort_order": 5
   },
   {
-   "id": "nakatsugawa-r8-december-27",
+   "id": "mino-r8-december-06",
    "session_id": "r8-december",
-   "number_label": "報第12号",
-   "kind": "報告",
-   "title": "市長の専決処分事項の報告について",
-   "result": "報告",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf",
+   "number_label": "議第74号",
+   "kind": "議案",
+   "title": "令和８年度美濃市病院事業会計補正予算（第２号）",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf",
    "source_is_pdf": true,
-   "sort_order": 27
+   "sort_order": 6
+  },
+  {
+   "id": "mino-r8-december-07",
+   "session_id": "r8-december",
+   "number_label": "議第75号",
+   "kind": "議案",
+   "title": "令和８年度美濃市上水道事業会計補正予算（第１号）",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "mino-r8-december-08",
+   "session_id": "r8-december",
+   "number_label": "議第76号",
+   "kind": "議案",
+   "title": "令和８年度美濃市下水道事業会計補正予算（第２号）",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "mino-r8-december-09",
+   "session_id": "r8-december",
+   "number_label": "議第77号",
+   "kind": "議案",
+   "title": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "mino-r8-december-10",
+   "session_id": "r8-december",
+   "number_label": "議第78号",
+   "kind": "議案",
+   "title": "美濃市特別職の職員の給与に関する条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "mino-r8-december-11",
+   "session_id": "r8-december",
+   "number_label": "議第79号",
+   "kind": "議案",
+   "title": "美濃市職員の給与に関する条例等の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "mino-r8-december-12",
+   "session_id": "r8-december",
+   "number_label": "議第80号",
+   "kind": "議案",
+   "title": "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の施行に伴う関係条例の整備に関する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "mino-r8-december-13",
+   "session_id": "r8-december",
+   "number_label": "議第81号",
+   "kind": "議案",
+   "title": "公共施設使用料等の見直しに伴う関係条例の整備に関する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "mino-r8-december-14",
+   "session_id": "r8-december",
+   "number_label": "議第82号",
+   "kind": "議案",
+   "title": "令和８年美濃市一般会計補正予算（第７号）",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "mino-r8-december-15",
+   "session_id": "r8-december",
+   "number_label": "市議第3号",
+   "kind": "議案",
+   "title": "美濃市議会の個人情報の保護に関する条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "mino-r8-december-16",
+   "session_id": "r8-december",
+   "number_label": "市議第4号",
+   "kind": "意見書",
+   "title": "米国産生食用ジャガイモの輸入解禁を行わないことを求める意見書",
+   "result": "可決",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
   }
  ],
  "bill_contents": [
   {
-   "bill_id": "nakatsugawa-r8-may-extra-01",
+   "bill_id": "mino-r8-may-extra-01",
    "level": "normal",
-   "summary": "「専決処分の承認を求めることについて」は、令和8年第3回中津川市議会（5月臨時会）の公式資料に報第4号として掲載されています。結果は「承認」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「専決処分の承認を求めることについて」は、令和8年第3回中津川市議会（5月臨時会）の公式資料に報第4号として掲載されています。結果は「承認」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518honnkaigishinnsakekka.pdf"
+   "summary": "「専決処分の承認について 美濃市税条例の一部を改正する条例について」は、令和8年第3回美濃市議会（5月臨時会）の公式資料に承第3号として掲載されています。結果は「承認」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「専決処分の承認について 美濃市税条例の一部を改正する条例について」は、令和8年第3回美濃市議会（5月臨時会）の公式資料に承第3号として掲載されています。結果は「承認」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/4/4/0/3/5/_/R0805-1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-may-extra-02",
+   "bill_id": "mino-r8-may-extra-02",
    "level": "normal",
-   "summary": "「中津川市固定資産評価員の選任につき同意を求めることについて」は、令和8年第3回中津川市議会（5月臨時会）の公式資料に議第38号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市固定資産評価員の選任につき同意を求めることについて」は、令和8年第3回中津川市議会（5月臨時会）の公式資料に議第38号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518honnkaigishinnsakekka.pdf"
+   "summary": "「専決処分の承認について 美濃市国民健康保険税条例の一部を改正する条例について」は、令和8年第3回美濃市議会（5月臨時会）の公式資料に承第4号として掲載されています。結果は「承認」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「専決処分の承認について 美濃市国民健康保険税条例の一部を改正する条例について」は、令和8年第3回美濃市議会（5月臨時会）の公式資料に承第4号として掲載されています。結果は「承認」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/4/4/0/3/5/_/R0805-1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-may-extra-03",
+   "bill_id": "mino-r8-may-extra-03",
    "level": "normal",
-   "summary": "「財産の取得について」は、令和8年第3回中津川市議会（5月臨時会）の公式資料に議第39号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「財産の取得について」は、令和8年第3回中津川市議会（5月臨時会）の公式資料に議第39号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518honnkaigishinnsakekka.pdf"
+   "summary": "「令和８年度美濃市一般会計補正予算（第１号）」は、令和8年第3回美濃市議会（5月臨時会）の公式資料に議第34号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度美濃市一般会計補正予算（第１号）」は、令和8年第3回美濃市議会（5月臨時会）の公式資料に議第34号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/4/4/0/3/5/_/R0805-1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-may-extra-04",
+   "bill_id": "mino-r8-may-extra-04",
    "level": "normal",
-   "summary": "「財産の取得について」は、令和8年第3回中津川市議会（5月臨時会）の公式資料に議第40号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「財産の取得について」は、令和8年第3回中津川市議会（5月臨時会）の公式資料に議第40号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518honnkaigishinnsakekka.pdf"
+   "summary": "「美濃市行政手続条例の一部を改正する条例について」は、令和8年第3回美濃市議会（5月臨時会）の公式資料に議第35号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市行政手続条例の一部を改正する条例について」は、令和8年第3回美濃市議会（5月臨時会）の公式資料に議第35号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/4/4/0/3/5/_/R0805-1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-may-extra-05",
+   "bill_id": "mino-r8-june-01",
    "level": "normal",
-   "summary": "「財産の取得について」は、令和8年第3回中津川市議会（5月臨時会）の公式資料に議第41号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「財産の取得について」は、令和8年第3回中津川市議会（5月臨時会）の公式資料に議第41号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518honnkaigishinnsakekka.pdf"
+   "summary": "「令和８年度美濃市一般会計補正予算（第２号）」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第36号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度美濃市一般会計補正予算（第２号）」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第36号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-may-extra-06",
+   "bill_id": "mino-r8-june-02",
    "level": "normal",
-   "summary": "「財産の取得について」は、令和8年第3回中津川市議会（5月臨時会）の公式資料に議第42号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「財産の取得について」は、令和8年第3回中津川市議会（5月臨時会）の公式資料に議第42号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518honnkaigishinnsakekka.pdf"
+   "summary": "「令和８年度美濃市介護保険特別会計補正予算（第１号）」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第37号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度美濃市介護保険特別会計補正予算（第１号）」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第37号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-may-extra-07",
+   "bill_id": "mino-r8-june-03",
    "level": "normal",
-   "summary": "「財産の取得について」は、令和8年第3回中津川市議会（5月臨時会）の公式資料に議第43号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「財産の取得について」は、令和8年第3回中津川市議会（5月臨時会）の公式資料に議第43号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518honnkaigishinnsakekka.pdf"
+   "summary": "「令和８年度美濃市病院事業会計補正予算（第１号）」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第38号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度美濃市病院事業会計補正予算（第１号）」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第38号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-01",
+   "bill_id": "mino-r8-june-04",
    "level": "normal",
-   "summary": "「令和8年度中津川市一般会計補正予算（第1号）」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第44号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度中津川市一般会計補正予算（第1号）」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第44号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「中有知地域ふれあいセンターの設置及び管理に関する条例及び美濃市保健センター条例の一部を改正する条例について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第39号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「中有知地域ふれあいセンターの設置及び管理に関する条例及び美濃市保健センター条例の一部を改正する条例について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第39号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-02",
+   "bill_id": "mino-r8-june-05",
    "level": "normal",
-   "summary": "「令和8年度中津川市一般会計補正予算（第2号）」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第45号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度中津川市一般会計補正予算（第2号）」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第45号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市印鑑条例及び美濃市情報通信技術を活用した行政の推進に関する条例の一部を改正する条例について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第40号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市印鑑条例及び美濃市情報通信技術を活用した行政の推進に関する条例の一部を改正する条例について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第40号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-03",
+   "bill_id": "mino-r8-june-06",
    "level": "normal",
-   "summary": "「令和8年度中津川市水道事業会計補正予算（第1号）」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第46号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度中津川市水道事業会計補正予算（第1号）」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第46号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び美濃市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第41号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び美濃市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第41号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-04",
+   "bill_id": "mino-r8-june-07",
    "level": "normal",
-   "summary": "「令和8年度中津川市下水道事業会計補正予算（第1号）」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第47号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度中津川市下水道事業会計補正予算（第1号）」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第47号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市火入れに関する条例の一部を改正する条例について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第42号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市火入れに関する条例の一部を改正する条例について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第42号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-05",
+   "bill_id": "mino-r8-june-08",
    "level": "normal",
-   "summary": "「中津川市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第48号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第48号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市小規模企業設備資金利子補給条例の一部を改正する条例について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第43号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市小規模企業設備資金利子補給条例の一部を改正する条例について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第43号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-06",
+   "bill_id": "mino-r8-june-09",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第49号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第49号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市上水道事業及び下水道事業の設置等に関する条例等の一部を改正する条例について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第44号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市上水道事業及び下水道事業の設置等に関する条例等の一部を改正する条例について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第44号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-07",
+   "bill_id": "mino-r8-june-10",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第50号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第50号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第45号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第45号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-08",
+   "bill_id": "mino-r8-june-11",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第51号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第51号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第46号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第46号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-09",
+   "bill_id": "mino-r8-june-12",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第52号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第52号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第47号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第47号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-10",
+   "bill_id": "mino-r8-june-13",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第53号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第53号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第48号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第48号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-11",
+   "bill_id": "mino-r8-june-14",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第54号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第54号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第49号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第49号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-12",
+   "bill_id": "mino-r8-june-15",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第55号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第55号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第50号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第50号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-13",
+   "bill_id": "mino-r8-june-16",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第56号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第56号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第51号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第51号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-14",
+   "bill_id": "mino-r8-june-17",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第57号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第57号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第52号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第52号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-15",
+   "bill_id": "mino-r8-june-18",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第58号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第58号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第53号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第53号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-16",
+   "bill_id": "mino-r8-june-19",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第59号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第59号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第54号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市農業委員会委員の任命について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第54号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-17",
+   "bill_id": "mino-r8-june-20",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第60号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第60号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市固定資産評価審査委員会委員の選任について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第55号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市固定資産評価審査委員会委員の選任について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第55号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-18",
+   "bill_id": "mino-r8-june-21",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第61号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第61号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市固定資産評価審査委員会委員の選任について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第56号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市固定資産評価審査委員会委員の選任について」は、令和8年第4回美濃市議会（6月定例会）の公式資料に議第56号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/7/1/3/5/_/R0806-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-19",
+   "bill_id": "mino-r8-september-01",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第62号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第62号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「専決処分の承認について 令和８年度美濃市一般会計補正予算（第３号）」は、令和8年第5回美濃市議会（9月定例会）の公式資料に承第5号として掲載されています。結果は「承認」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「専決処分の承認について 令和８年度美濃市一般会計補正予算（第３号）」は、令和8年第5回美濃市議会（9月定例会）の公式資料に承第5号として掲載されています。結果は「承認」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-20",
+   "bill_id": "mino-r8-september-02",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第63号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第63号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「令和７年度美濃市一般会計歳入歳出決算の認定について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に認第1号として掲載されています。結果は「認定」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和７年度美濃市一般会計歳入歳出決算の認定について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に認第1号として掲載されています。結果は「認定」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-21",
+   "bill_id": "mino-r8-september-03",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第64号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第64号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「令和７年度美濃市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に認第2号として掲載されています。結果は「認定」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和７年度美濃市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に認第2号として掲載されています。結果は「認定」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-22",
+   "bill_id": "mino-r8-september-04",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第65号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第65号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「令和７年度美濃市介護保険特別会計歳入歳出決算の認定について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に認第3号として掲載されています。結果は「認定」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和７年度美濃市介護保険特別会計歳入歳出決算の認定について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に認第3号として掲載されています。結果は「認定」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-23",
+   "bill_id": "mino-r8-september-05",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第66号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第66号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「令和７年度美濃市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に認第4号として掲載されています。結果は「認定」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和７年度美濃市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に認第4号として掲載されています。結果は「認定」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-24",
+   "bill_id": "mino-r8-september-06",
    "level": "normal",
-   "summary": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第67号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市農業委員会委員の任命につき同意を求めることについて」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第67号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「令和７年度美濃市病院事業会計決算の認定について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に認第5号として掲載されています。結果は「認定」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和７年度美濃市病院事業会計決算の認定について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に認第5号として掲載されています。結果は「認定」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-25",
+   "bill_id": "mino-r8-september-07",
    "level": "normal",
-   "summary": "「工事請負契約の変更について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第68号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「工事請負契約の変更について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第68号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「令和７年度美濃市上水道事業会計決算の認定について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に認第6号として掲載されています。結果は「認定」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和７年度美濃市上水道事業会計決算の認定について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に認第6号として掲載されています。結果は「認定」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-26",
+   "bill_id": "mino-r8-september-08",
    "level": "normal",
-   "summary": "「工事請負契約の変更について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第69号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「工事請負契約の変更について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第69号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「令和７年度美濃市下水道事業会計決算の認定について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に認第7号として掲載されています。結果は「認定」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和７年度美濃市下水道事業会計決算の認定について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に認第7号として掲載されています。結果は「認定」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-27",
+   "bill_id": "mino-r8-september-09",
    "level": "normal",
-   "summary": "「工事請負契約の変更について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第70号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「工事請負契約の変更について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第70号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「令和８年度美濃市一般会計補正予算（第４号）」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第57号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度美濃市一般会計補正予算（第４号）」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第57号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-28",
+   "bill_id": "mino-r8-september-10",
    "level": "normal",
-   "summary": "「工事請負契約の変更について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第71号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「工事請負契約の変更について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第71号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「令和８年度美濃市国民健康保険特別会計補正予算（第１号）」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第58号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度美濃市国民健康保険特別会計補正予算（第１号）」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第58号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-29",
+   "bill_id": "mino-r8-september-11",
    "level": "normal",
-   "summary": "「財産の取得について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第72号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「財産の取得について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第72号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「令和８年度美濃市介護保険特別会計補正予算（第２号）」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第59号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度美濃市介護保険特別会計補正予算（第２号）」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第59号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-30",
+   "bill_id": "mino-r8-september-12",
    "level": "normal",
-   "summary": "「令和8年度中津川市一般会計補正予算（第3号）」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第73号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度中津川市一般会計補正予算（第3号）」は、令和8年第4回中津川市議会（6月定例会）の公式資料に議第73号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「令和８年度美濃市下水道事業会計補正予算（第１号）」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第60号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度美濃市下水道事業会計補正予算（第１号）」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第60号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-31",
+   "bill_id": "mino-r8-september-13",
    "level": "normal",
-   "summary": "「繰越明許費繰越計算書の報告について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に報第5号として掲載されています。結果は「報告」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「繰越明許費繰越計算書の報告について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に報第5号として掲載されています。結果は「報告」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第61号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第61号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-32",
+   "bill_id": "mino-r8-september-14",
    "level": "normal",
-   "summary": "「繰越計算書の報告について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に報第6号として掲載されています。結果は「報告」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「繰越計算書の報告について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に報第6号として掲載されています。結果は「報告」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市税条例の一部を改正する条例について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第62号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市税条例の一部を改正する条例について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第62号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-33",
+   "bill_id": "mino-r8-september-15",
    "level": "normal",
-   "summary": "「繰越計算書の報告について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に報第7号として掲載されています。結果は「報告」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「繰越計算書の報告について」は、令和8年第4回中津川市議会（6月定例会）の公式資料に報第7号として掲載されています。結果は「報告」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「美濃市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第63号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第63号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-june-34",
+   "bill_id": "mino-r8-september-16",
    "level": "normal",
-   "summary": "「公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情」は、令和8年第4回中津川市議会（6月定例会）の公式資料に陳情第9号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情」は、令和8年第4回中津川市議会（6月定例会）の公式資料に陳情第9号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0806.pdf"
+   "summary": "「学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係条例の整理に関する条例について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第64号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係条例の整理に関する条例について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第64号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-01",
+   "bill_id": "mino-r8-september-17",
    "level": "normal",
-   "summary": "「令和8年度中津川市一般会計補正予算（第4号）」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第74号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度中津川市一般会計補正予算（第4号）」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第74号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「市道路線の認定について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第65号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「市道路線の認定について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第65号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-02",
+   "bill_id": "mino-r8-september-18",
    "level": "normal",
-   "summary": "「令和8年度中津川市一般会計補正予算（第5号）」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第75号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度中津川市一般会計補正予算（第5号）」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第75号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「令和７年度美濃市上水道事業会計未処分利益剰余金の処分について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第66号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和７年度美濃市上水道事業会計未処分利益剰余金の処分について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第66号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-03",
+   "bill_id": "mino-r8-september-19",
    "level": "normal",
-   "summary": "「令和8年度中津川市介護保険事業会計補正予算（第1号）」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第76号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度中津川市介護保険事業会計補正予算（第1号）」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第76号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「令和７年度美濃市下水道事業会計未処分利益剰余金の処分について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第67号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和７年度美濃市下水道事業会計未処分利益剰余金の処分について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第67号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-04",
+   "bill_id": "mino-r8-september-20",
    "level": "normal",
-   "summary": "「令和8年度中津川市下水道事業会計補正予算（第2号）」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第77号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度中津川市下水道事業会計補正予算（第2号）」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第77号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「工事請負契約の締結について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第68号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「工事請負契約の締結について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第68号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-05",
+   "bill_id": "mino-r8-september-21",
    "level": "normal",
-   "summary": "「令和8年度中津川市病院事業会計補正予算（第1号）」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第78号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度中津川市病院事業会計補正予算（第1号）」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第78号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「美濃市教育委員会委員の任命について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第69号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市教育委員会委員の任命について」は、令和8年第5回美濃市議会（9月定例会）の公式資料に議第69号として掲載されています。結果は「同意」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/6/9/4/3/6/_/R0809-2jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-06",
+   "bill_id": "mino-r8-december-01",
    "level": "normal",
-   "summary": "「中津川市印鑑条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第79号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市印鑑条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第79号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「専決処分の承認について 令和８年度美濃市一般会計補正予算（第５号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に承第6号として掲載されています。結果は「承認」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「専決処分の承認について 令和８年度美濃市一般会計補正予算（第５号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に承第6号として掲載されています。結果は「承認」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-07",
+   "bill_id": "mino-r8-december-02",
    "level": "normal",
-   "summary": "「中津川市認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第80号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第80号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「令和８年度美濃市一般会計補正予算（第６号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第70号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度美濃市一般会計補正予算（第６号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第70号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-08",
+   "bill_id": "mino-r8-december-03",
    "level": "normal",
-   "summary": "「中津川市税条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第81号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市税条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第81号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「令和８年度美濃市国民健康保険特別会計補正予算（第２号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第71号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度美濃市国民健康保険特別会計補正予算（第２号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第71号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-09",
+   "bill_id": "mino-r8-december-04",
    "level": "normal",
-   "summary": "「中津川市手数料条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第82号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市手数料条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第82号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「令和８年度美濃市介護保険特別会計補正予算（第３号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第72号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度美濃市介護保険特別会計補正予算（第３号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第72号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-10",
+   "bill_id": "mino-r8-december-05",
    "level": "normal",
-   "summary": "「中津川市病院事業及び国民健康保険診療所等使用料及び手数料徴収条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第83号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市病院事業及び国民健康保険診療所等使用料及び手数料徴収条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第83号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「令和８年度美濃市後期高齢者医療特別会計補正予算（第１号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第73号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度美濃市後期高齢者医療特別会計補正予算（第１号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第73号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-11",
+   "bill_id": "mino-r8-december-06",
    "level": "normal",
-   "summary": "「中津川市廃棄物の処理及び清掃に関する条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第84号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市廃棄物の処理及び清掃に関する条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第84号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「令和８年度美濃市病院事業会計補正予算（第２号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第74号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度美濃市病院事業会計補正予算（第２号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第74号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-12",
+   "bill_id": "mino-r8-december-07",
    "level": "normal",
-   "summary": "「中津川市特定公共賃貸住宅及び地域優良賃貸住宅管理条例及び中津川市若者定住促進住宅管理条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第85号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市特定公共賃貸住宅及び地域優良賃貸住宅管理条例及び中津川市若者定住促進住宅管理条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第85号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「令和８年度美濃市上水道事業会計補正予算（第１号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第75号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度美濃市上水道事業会計補正予算（第１号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第75号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-13",
+   "bill_id": "mino-r8-december-08",
    "level": "normal",
-   "summary": "「中津川市固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第86号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第86号として掲載されています。結果は「同意」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「令和８年度美濃市下水道事業会計補正予算（第２号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第76号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度美濃市下水道事業会計補正予算（第２号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第76号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-14",
+   "bill_id": "mino-r8-december-09",
    "level": "normal",
-   "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第87号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第87号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第77号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第77号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-15",
+   "bill_id": "mino-r8-december-10",
    "level": "normal",
-   "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第88号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第88号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「美濃市特別職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第78号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市特別職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第78号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-16",
+   "bill_id": "mino-r8-december-11",
    "level": "normal",
-   "summary": "「事務の委託に関する規約の廃止に関する協議について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第89号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「事務の委託に関する規約の廃止に関する協議について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第89号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「美濃市職員の給与に関する条例等の一部を改正する条例について」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第79号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市職員の給与に関する条例等の一部を改正する条例について」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第79号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-17",
+   "bill_id": "mino-r8-december-12",
    "level": "normal",
-   "summary": "「事務の委託に関する規約の廃止に関する協議について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第90号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「事務の委託に関する規約の廃止に関する協議について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第90号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の施行に伴う関係条例の整備に関する条例について」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第80号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の施行に伴う関係条例の整備に関する条例について」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第80号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-18",
+   "bill_id": "mino-r8-december-13",
    "level": "normal",
-   "summary": "「事務の委託に関する規約の廃止に関する協議について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第91号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「事務の委託に関する規約の廃止に関する協議について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第91号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「公共施設使用料等の見直しに伴う関係条例の整備に関する条例について」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第81号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「公共施設使用料等の見直しに伴う関係条例の整備に関する条例について」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第81号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-19",
+   "bill_id": "mino-r8-december-14",
    "level": "normal",
-   "summary": "「事務の委託に関する規約の廃止に関する協議について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第92号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「事務の委託に関する規約の廃止に関する協議について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第92号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「令和８年美濃市一般会計補正予算（第７号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第82号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年美濃市一般会計補正予算（第７号）」は、令和8年第6回美濃市議会（12月定例会）の公式資料に議第82号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-20",
+   "bill_id": "mino-r8-december-15",
    "level": "normal",
-   "summary": "「中津川市の特定の事務を取り扱う郵便局の指定の変更について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第93号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市の特定の事務を取り扱う郵便局の指定の変更について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第93号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
+   "summary": "「美濃市議会の個人情報の保護に関する条例の一部を改正する条例について」は、令和8年第6回美濃市議会（12月定例会）の公式資料に市議第3号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「美濃市議会の個人情報の保護に関する条例の一部を改正する条例について」は、令和8年第6回美濃市議会（12月定例会）の公式資料に市議第3号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf"
   },
   {
-   "bill_id": "nakatsugawa-r8-september-21",
+   "bill_id": "mino-r8-december-16",
    "level": "normal",
-   "summary": "「訴えの提起について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第94号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「訴えの提起について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第94号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-22",
-   "level": "normal",
-   "summary": "「市道路線の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第95号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「市道路線の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第95号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-23",
-   "level": "normal",
-   "summary": "「市道路線の変更について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第96号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「市道路線の変更について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第96号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-24",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第97号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第97号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-25",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第98号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第98号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-26",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第99号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第99号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-27",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第100号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第100号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-28",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第101号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第101号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-29",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第102号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第102号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-30",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第103号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第103号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-31",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第104号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第104号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-32",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第105号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第105号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-33",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第106号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「指定管理者の指定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第106号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-34",
-   "level": "normal",
-   "summary": "「中津川市過疎地域持続的発展計画の変更について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第107号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市過疎地域持続的発展計画の変更について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第107号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-35",
-   "level": "normal",
-   "summary": "「中津川市地方活力向上地域における固定資産税の課税免除及び不均一課税に関する条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第108号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市地方活力向上地域における固定資産税の課税免除及び不均一課税に関する条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第108号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-36",
-   "level": "normal",
-   "summary": "「地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律に係る中津川市固定資産税の特例に関する条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第109号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律に係る中津川市固定資産税の特例に関する条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第109号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-37",
-   "level": "normal",
-   "summary": "「中津川市景観条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第110号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市景観条例の一部改正について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第110号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-38",
-   "level": "normal",
-   "summary": "「財産の取得について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第111号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「財産の取得について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に議第111号として掲載されています。結果は「原案可決」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-39",
-   "level": "normal",
-   "summary": "「令和7年度中津川市一般会計決算の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に認第1号として掲載されています。結果は「認定」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度中津川市一般会計決算の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に認第1号として掲載されています。結果は「認定」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-40",
-   "level": "normal",
-   "summary": "「令和7年度中津川市国民健康保険事業会計決算の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に認第2号として掲載されています。結果は「認定」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度中津川市国民健康保険事業会計決算の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に認第2号として掲載されています。結果は「認定」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-41",
-   "level": "normal",
-   "summary": "「令和7年度中津川市駅前駐車場事業会計決算の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に認第3号として掲載されています。結果は「認定」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度中津川市駅前駐車場事業会計決算の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に認第3号として掲載されています。結果は「認定」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-42",
-   "level": "normal",
-   "summary": "「令和7年度中津川市介護保険事業会計決算の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に認第4号として掲載されています。結果は「認定」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度中津川市介護保険事業会計決算の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に認第4号として掲載されています。結果は「認定」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-43",
-   "level": "normal",
-   "summary": "「令和7年度中津川市後期高齢者医療事業会計決算の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に認第5号として掲載されています。結果は「認定」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度中津川市後期高齢者医療事業会計決算の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に認第5号として掲載されています。結果は「認定」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-44",
-   "level": "normal",
-   "summary": "「令和7年度中津川市水道事業会計決算の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に認第6号として掲載されています。結果は「認定」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度中津川市水道事業会計決算の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に認第6号として掲載されています。結果は「認定」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-45",
-   "level": "normal",
-   "summary": "「令和7年度中津川市下水道事業会計決算の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に認第7号として掲載されています。結果は「認定」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度中津川市下水道事業会計決算の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に認第7号として掲載されています。結果は「認定」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-46",
-   "level": "normal",
-   "summary": "「令和7年度中津川市病院事業会計決算の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度中津川市病院事業会計決算の認定について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-47",
-   "level": "normal",
-   "summary": "「市長の専決処分事項の報告について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に報第8号として掲載されています。結果は「報告」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「市長の専決処分事項の報告について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に報第8号として掲載されています。結果は「報告」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-48",
-   "level": "normal",
-   "summary": "「健全化判断比率の報告について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に報第9号として掲載されています。結果は「報告」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「健全化判断比率の報告について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に報第9号として掲載されています。結果は「報告」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-49",
-   "level": "normal",
-   "summary": "「資金不足比率の報告について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に報第10号として掲載されています。結果は「報告」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「資金不足比率の報告について」は、令和8年第5回中津川市議会（9月定例会）の公式資料に報第10号として掲載されています。結果は「報告」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-50",
-   "level": "normal",
-   "summary": "「請願書「中津川市における系統用蓄電池設備のガイドライン制定を求める請願」」は、令和8年第5回中津川市議会（9月定例会）の公式資料に請願第5号として掲載されています。結果は「採択」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「請願書「中津川市における系統用蓄電池設備のガイドライン制定を求める請願」」は、令和8年第5回中津川市議会（9月定例会）の公式資料に請願第5号として掲載されています。結果は「採択」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-september-51",
-   "level": "normal",
-   "summary": "「日本政府に非核三原則の厳守と実行を求める意見書の提出を求める陳情」は、令和8年第5回中津川市議会（9月定例会）の公式資料に陳情第10号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「日本政府に非核三原則の厳守と実行を求める意見書の提出を求める陳情」は、令和8年第5回中津川市議会（9月定例会）の公式資料に陳情第10号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-01",
-   "level": "normal",
-   "summary": "「令和8年度中津川市一般会計補正予算（第7号）」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第113号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度中津川市一般会計補正予算（第7号）」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第113号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-02",
-   "level": "normal",
-   "summary": "「令和8年度中津川市国民健康保険事業会計補正予算（第1号）」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第114号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度中津川市国民健康保険事業会計補正予算（第1号）」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第114号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-03",
-   "level": "normal",
-   "summary": "「令和8年度中津川市介護保険事業会計補正予算（第2号）」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第115号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度中津川市介護保険事業会計補正予算（第2号）」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第115号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-04",
-   "level": "normal",
-   "summary": "「令和8年度中津川市後期高齢者医療事業会計補正予算（第1号）」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第116号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度中津川市後期高齢者医療事業会計補正予算（第1号）」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第116号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-05",
-   "level": "normal",
-   "summary": "「令和8年度中津川市水道事業会計補正予算（第2号）」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第117号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度中津川市水道事業会計補正予算（第2号）」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第117号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-06",
-   "level": "normal",
-   "summary": "「令和8年度中津川市下水道事業会計補正予算（第3号）」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第118号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度中津川市下水道事業会計補正予算（第3号）」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第118号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-07",
-   "level": "normal",
-   "summary": "「令和8年度中津川市病院事業会計補正予算（第2号）」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第119号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度中津川市病院事業会計補正予算（第2号）」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第119号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-08",
-   "level": "normal",
-   "summary": "「中津川市各種委員等給与条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第120号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市各種委員等給与条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第120号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-09",
-   "level": "normal",
-   "summary": "「中津川市職員の給与に関する条例等の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第121号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市職員の給与に関する条例等の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第121号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-10",
-   "level": "normal",
-   "summary": "「中津川市文化スポーツ施設等使用料等徴収条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第122号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市文化スポーツ施設等使用料等徴収条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第122号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-11",
-   "level": "normal",
-   "summary": "「中津川市小学校及び中学校の設置等に関する条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第123号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市小学校及び中学校の設置等に関する条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第123号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-12",
-   "level": "normal",
-   "summary": "「中津川市舞台峠ドームの設置等に関する条例の廃止について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第124号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市舞台峠ドームの設置等に関する条例の廃止について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第124号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-13",
-   "level": "normal",
-   "summary": "「中津川市福祉医療費助成に関する条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第125号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市福祉医療費助成に関する条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第125号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-14",
-   "level": "normal",
-   "summary": "「中津川市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第126号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第126号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-15",
-   "level": "normal",
-   "summary": "「中津川市保育所の設置等に関する条例及び中津川市認定こども園の設置等に関する条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第127号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市保育所の設置等に関する条例及び中津川市認定こども園の設置等に関する条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第127号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-16",
-   "level": "normal",
-   "summary": "「中津川市消防本部消防手数料条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第128号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市消防本部消防手数料条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第128号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-17",
-   "level": "normal",
-   "summary": "「中津川市火災予防条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第129号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市火災予防条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第129号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-18",
-   "level": "normal",
-   "summary": "「市有墓地の区域の変更について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第130号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「市有墓地の区域の変更について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第130号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-19",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第131号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「指定管理者の指定について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第131号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-20",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第132号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「指定管理者の指定について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第132号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-21",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第133号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「指定管理者の指定について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第133号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-22",
-   "level": "normal",
-   "summary": "「財産の譲渡について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第134号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「財産の譲渡について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第134号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-23",
-   "level": "normal",
-   "summary": "「財産の取得について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第135号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「財産の取得について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第135号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-24",
-   "level": "normal",
-   "summary": "「地方自治法第180条第1項の規定による市長の専決処分事項の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第136号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「地方自治法第180条第1項の規定による市長の専決処分事項の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第136号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-25",
-   "level": "normal",
-   "summary": "「中津川市議会議員の議員報酬、費用弁償等に関する条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第137号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市議会議員の議員報酬、費用弁償等に関する条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第137号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-26",
-   "level": "normal",
-   "summary": "「中津川市議会の個人情報の保護に関する条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第138号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「中津川市議会の個人情報の保護に関する条例の一部改正について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に議第138号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
-  },
-  {
-   "bill_id": "nakatsugawa-r8-december-27",
-   "level": "normal",
-   "summary": "「市長の専決処分事項の報告について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に報第12号として掲載されています。結果は「報告」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "body": "「市長の専決処分事項の報告について」は、令和8年第6回中津川市議会（12月定例会）の公式資料に報第12号として掲載されています。結果は「報告」です。公式資料（中津川市公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261217PR_gikai_12teireinittei.pdf"
+   "summary": "「米国産生食用ジャガイモの輸入解禁を行わないことを求める意見書」は、令和8年第6回美濃市議会（12月定例会）の公式資料に市議第4号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「米国産生食用ジャガイモの輸入解禁を行わないことを求める意見書」は、令和8年第6回美濃市議会（12月定例会）の公式資料に市議第4号として掲載されています。結果は「可決」です。公式資料（美濃市公式ウェブサイト）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/3/7/1/5/_/R0812_1jouteiichiran.pdf"
   }
  ],
  "general_questions": [
   {
    "session_id": "r8-june",
-   "member_name": "宮嶋寿明",
-   "faction": "中津川自民クラブ",
+   "member_name": "辻文男",
+   "faction": "しんし",
    "topics": [
-    "空き家対策について"
+    "長良川鉄道の今後について",
+    "補助事業について",
+    "市民に必要な交通手段について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260608PR_gikai_ippann.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/8/3/3/1/_/R8.6hatugentuukokuichiran2.pdf",
    "sort_order": 1
   },
   {
    "session_id": "r8-june",
-   "member_name": "田口文数",
-   "faction": "市議会公明党",
+   "member_name": "後藤研也",
+   "faction": "日本共産党美濃市議員団",
    "topics": [
-    "特殊詐欺から市民を守るために"
+    "「子どもの権利条約」をどのように受け止め、実現に向けて取り組むのか",
+    "「第10期介護保険事業計画」策定に向けて",
+    "「のり愛くん」の中濃厚生病院への運行について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260608PR_gikai_ippann.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/8/3/3/1/_/R8.6hatugentuukokuichiran2.pdf",
    "sort_order": 2
   },
   {
    "session_id": "r8-june",
-   "member_name": "松﨑誠",
-   "faction": "市民クラブ",
+   "member_name": "古田伸享",
+   "faction": "新しい風",
    "topics": [
-    "若者の流出と雇用対策について",
-    "中京学院大学の移転に伴う課題と対応について"
+    "消防団員の準中型免許取得促進支援制度について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260608PR_gikai_ippann.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/8/3/3/1/_/R8.6hatugentuukokuichiran2.pdf",
    "sort_order": 3
   },
   {
    "session_id": "r8-june",
-   "member_name": "田中愛子",
-   "faction": "日本共産党",
+   "member_name": "池村周二",
+   "faction": "しんし",
    "topics": [
-    "給食の食物アレルギー等の対応について",
-    "障がい者家族の「18歳の壁」について",
-    "自衛官募集対象者情報からの除外申請について"
+    "令和８年度からの新たな観光戦略における観光誘客施策について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260608PR_gikai_ippann.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/8/3/3/1/_/R8.6hatugentuukokuichiran2.pdf",
    "sort_order": 4
   },
   {
    "session_id": "r8-june",
-   "member_name": "鷹見信義",
-   "faction": "中津川9の会",
+   "member_name": "小椋唯",
+   "faction": "まちづくり政策ラボ",
    "topics": [
-    "インクルーシブ社会について"
+    "防災情報伝達体制の在り方について",
+    "河川利用に対する市の考え方について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260608PR_gikai_ippann.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/8/3/3/1/_/R8.6hatugentuukokuichiran2.pdf",
    "sort_order": 5
   },
   {
    "session_id": "r8-june",
-   "member_name": "林友義",
-   "faction": "中津川自民クラブ",
+   "member_name": "鈴木美智子",
+   "faction": "まちづくり政策ラボ",
    "topics": [
-    "脱炭素ゼロカーボンシティの達成に向けて"
+    "命を守るための住宅耐震化について",
+    "学校給食の残食について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260608PR_gikai_ippann.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/5/8/3/3/1/_/R8.6hatugentuukokuichiran2.pdf",
    "sort_order": 6
   },
   {
-   "session_id": "r8-june",
-   "member_name": "糸魚川伸一",
-   "faction": "市議会公明党",
-   "topics": [
-    "女性に選ばれ女性が活躍できるまちづくりについて",
-    "地震発生時の電気による火災防止について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260608PR_gikai_ippann.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "木下律子",
-   "faction": "日本共産党",
-   "topics": [
-    "空地対策の条例化について",
-    "ふるさと愛を育む「木育」について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260608PR_gikai_ippann.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "牛田敬一",
-   "faction": "地域コネクト",
-   "topics": [
-    "中津川市の観光振興及び工業振興について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260608PR_gikai_ippann.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "小池菜摘",
-   "faction": "なかつがわ無派閥の会",
-   "topics": [
-    "現行総合計画における坂本小学校建設事業について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260608PR_gikai_ippann.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "黒田ところ",
-   "faction": "市民ネット",
-   "topics": [
-    "統廃合等した教育施設のその後の利用状況について",
-    "道路整備に関連する数字について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260608PR_gikai_ippann.pdf",
-   "sort_order": 11
-  },
-  {
    "session_id": "r8-september",
-   "member_name": "田口文数",
-   "faction": "市議会公明党",
+   "member_name": "豊澤正信",
+   "faction": "新しい風",
    "topics": [
-    "高齢者の生活困窮と孤立を防ぐ支援について"
+    "代表質問：美濃西南部地区における産業導入と市道改良について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260831PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/8/_/R8.9hatugentuukokuichiran.pdf",
    "sort_order": 1
   },
   {
    "session_id": "r8-september",
-   "member_name": "松﨑誠",
-   "faction": "市民クラブ",
+   "member_name": "辻文男",
+   "faction": "しんし",
    "topics": [
-    "対話と提案による政策形成の推進について"
+    "代表質問：市長就任約10ヵ月をふまえた現状認識と市政の方向性について",
+    "代表質問：人口減少・少子化に立ち向かう「選ばれる美濃市」について",
+    "代表質問：限られた財源と人材の中での「選択と集中」について",
+    "代表質問：市民と共に創る市政の実現について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260831PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/8/_/R8.9hatugentuukokuichiran.pdf",
    "sort_order": 2
   },
   {
    "session_id": "r8-september",
-   "member_name": "木下律子",
-   "faction": "日本共産党",
+   "member_name": "古田優",
+   "faction": "新しい風",
    "topics": [
-    "要配慮者の避難について",
-    "安心できる介護保険の実現を求めます"
+    "学校における火災避難対策について",
+    "地域クラブにおけるスクールバスの活用について",
+    "職員の熱中症予防と安全対策について",
+    "カスタマーハラスメント対策の義務化について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260831PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/8/_/R8.9hatugentuukokuichiran.pdf",
    "sort_order": 3
   },
   {
    "session_id": "r8-september",
-   "member_name": "島﨑保人",
-   "faction": "中津川自民クラブ",
+   "member_name": "古田伸享",
+   "faction": "新しい風",
    "topics": [
-    "小中学校等の体育館への空調設備整備について"
+    "地域防災計画の実効性向上に向けた地域情報の収集及び共有について",
+    "太陽光発電事業に対する周辺住民の不安への対応について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260831PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/8/_/R8.9hatugentuukokuichiran.pdf",
    "sort_order": 4
   },
   {
    "session_id": "r8-september",
-   "member_name": "鷹見信義",
-   "faction": "中津川9の会",
+   "member_name": "後藤研也",
+   "faction": "日本共産党美濃市議員団",
    "topics": [
-    "インクルーシブ教育について"
+    "第10期美濃市介護保険事業計画について",
+    "第10期の介護保険料について",
+    "河川増水時の避難について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260831PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/8/_/R8.9hatugentuukokuichiran.pdf",
    "sort_order": 5
   },
   {
    "session_id": "r8-september",
-   "member_name": "糸魚川伸一",
-   "faction": "市議会公明党",
+   "member_name": "池村周二",
+   "faction": "しんし",
    "topics": [
-    "官民連携による攻めの空き家予防について"
+    "複合災害から市民の命を守るための地域特性を踏まえた防災体制の強化について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260831PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/8/_/R8.9hatugentuukokuichiran.pdf",
    "sort_order": 6
   },
   {
    "session_id": "r8-september",
-   "member_name": "田中愛子",
-   "faction": "日本共産党",
+   "member_name": "井川竜徳",
+   "faction": "公明党美濃市議員",
    "topics": [
-    "リニア工事の住民説明について",
-    "子どもの権利保障について",
-    "学用品費の負担軽減について"
+    "自治会の活性化に向けた取り組みについて",
+    "帯状疱疹ワクチン接種について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260831PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/8/_/R8.9hatugentuukokuichiran.pdf",
    "sort_order": 7
   },
   {
    "session_id": "r8-september",
-   "member_name": "吉村浩平",
-   "faction": "中津川自民クラブ",
+   "member_name": "小椋唯",
+   "faction": "まちづくり政策ラボ",
    "topics": [
-    "公共交通の課題と今後について"
+    "小倉公園の再生と今後の活用について",
+    "既存体育館の充実と今後の体育施設の在り方について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260831PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/8/_/R8.9hatugentuukokuichiran.pdf",
    "sort_order": 8
   },
   {
    "session_id": "r8-september",
-   "member_name": "小池菜摘",
-   "faction": "なかつがわ無派閥の会",
+   "member_name": "鈴木美智子",
+   "faction": "まちづくり政策ラボ",
    "topics": [
-    "生活保護制度における適正な保護の実施について",
-    "カスタマーハラスメント等への対応について"
+    "福祉避難所について",
+    "地域クラブの現状と問題点について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260831PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/8/_/R8.9hatugentuukokuichiran.pdf",
    "sort_order": 9
   },
   {
-   "session_id": "r8-september",
-   "member_name": "吉村俊廣",
-   "faction": "中津川自民クラブ",
-   "topics": [
-    "神坂スマートICについて",
-    "緊急銃猟について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260831PR_gikai_junjo.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "黒田ところ",
-   "faction": "市民ネット",
-   "topics": [
-    "中津川市公式SNSとそのLINEの活用について",
-    "防災について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260831PR_gikai_junjo.pdf",
-   "sort_order": 11
-  },
-  {
    "session_id": "r8-december",
-   "member_name": "松﨑誠",
-   "faction": "市民クラブ",
+   "member_name": "山口育男",
+   "faction": "新しい風",
    "topics": [
-    "公用車の管理と運用について",
-    "安全な道路環境の維持管理について"
+    "市長就任１年を経過して、これまでの成果と今後の取組（展望）について",
+    "土地開発公社の今後について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261127PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/3/_/R8.12hatugentuukokuichiran.pdf",
    "sort_order": 1
   },
   {
    "session_id": "r8-december",
-   "member_name": "田中愛子",
-   "faction": "日本共産党",
+   "member_name": "須田盛也",
+   "faction": "しんし",
    "topics": [
-    "開業時期未定のリニア事業について",
-    "放課後児童クラブの職員不足について",
-    "不登校家庭の負担軽減について"
+    "市民税５％減税の実施及び食料品の消費税減税について",
+    "美濃中学校へのアクセス道路新設の必要性について",
+    "選挙における電子投票の導入（DXの推進）について",
+    "長寿お祝い事業について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261127PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/3/_/R8.12hatugentuukokuichiran.pdf",
    "sort_order": 2
   },
   {
    "session_id": "r8-december",
-   "member_name": "長谷川透",
-   "faction": "中津川自民クラブ",
+   "member_name": "小椋唯",
+   "faction": "まちづくり政策ラボ",
    "topics": [
-    "飛騨牛ブランド等更なる畜産振興について"
+    "市役所における働き方改革と市民サービスの充実について",
+    "地域おこし協力隊の活用と任期終了後の定着支援について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261127PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/3/_/R8.12hatugentuukokuichiran.pdf",
    "sort_order": 3
   },
   {
    "session_id": "r8-december",
-   "member_name": "田口文数",
-   "faction": "市議会公明党",
+   "member_name": "後藤研也",
+   "faction": "日本共産党美濃市議員団",
    "topics": [
-    "新総合防災情報システムについて",
-    "災害時の物資搬入・分配体制について"
+    "第１０期介護保険事業計画策定について",
+    "子どもの権利条約にかかわって",
+    "みの防災アプリの普及について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261127PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/3/_/R8.12hatugentuukokuichiran.pdf",
    "sort_order": 4
   },
   {
    "session_id": "r8-december",
-   "member_name": "牛田敬一",
-   "faction": "地域コネクト",
+   "member_name": "辻文男",
+   "faction": "しんし",
    "topics": [
-    "防災の取組みについて"
+    "防災行政無線廃止への対応について",
+    "上水道事業における有収率について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261127PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/3/_/R8.12hatugentuukokuichiran.pdf",
    "sort_order": 5
   },
   {
    "session_id": "r8-december",
-   "member_name": "木下律子",
-   "faction": "日本共産党",
+   "member_name": "古田伸享",
+   "faction": "新しい風",
    "topics": [
-    "民生委員の現状と課題について",
-    "運転免許証返納について"
+    "市内公共交通の利用促進と広域交通ネットワークについて"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261127PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/3/_/R8.12hatugentuukokuichiran.pdf",
    "sort_order": 6
   },
   {
    "session_id": "r8-december",
-   "member_name": "吉村浩平",
-   "faction": "中津川自民クラブ",
+   "member_name": "池村周二",
+   "faction": "しんし",
    "topics": [
-    "道路行政の課題と今後について"
+    "外部人材の活用と成果の検証について",
+    "市長就任１年を踏まえた庁内改革の進捗と今後の方向性について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261127PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/3/_/R8.12hatugentuukokuichiran.pdf",
    "sort_order": 7
   },
   {
    "session_id": "r8-december",
-   "member_name": "糸魚川伸一",
-   "faction": "市議会公明党",
+   "member_name": "井川竜徳",
+   "faction": "公明党美濃市議員",
    "topics": [
-    "イノシシなどの野生鳥獣対策について",
-    "AEDの適正な配置と整備基準について"
+    "第９期高齢者福祉計画の検証と第１０期計画策定について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261127PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/3/_/R8.12hatugentuukokuichiran.pdf",
    "sort_order": 8
   },
   {
    "session_id": "r8-december",
-   "member_name": "鷹見信義",
-   "faction": "中津川9の会",
+   "member_name": "鈴木美智子",
+   "faction": "まちづくり政策ラボ",
    "topics": [
-    "発達特性の障壁をなくすために"
+    "地域の価値を高める景観まちづくりの推進について",
+    "全国和紙画展と美濃和紙について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261127PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/3/_/R8.12hatugentuukokuichiran.pdf",
    "sort_order": 9
   },
   {
    "session_id": "r8-december",
-   "member_name": "黒田ところ",
-   "faction": "市民ネット",
+   "member_name": "土本英典",
+   "faction": null,
    "topics": [
-    "「人生会議（ACP）」について"
+    "姉妹都市・士幌町との小学生交流事業について",
+    "学校給食の安定供給に向けた危機管理体制について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20261127PR_gikai_junjo.pdf",
+   "source_url": "https://www.city.mino.gifu.jp/fs/3/7/1/7/0/3/_/R8.12hatugentuukokuichiran.pdf",
    "sort_order": 10
   }
  ],
  "councilors": [
   {
    "seat_number": 1,
-   "name": "小池菜摘",
+   "name": "土本英典",
    "role": null,
-   "faction": "なかつがわ無派閥の会",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
+   "faction": null,
+   "source_url": "https://www.city.mino.gifu.jp/docs/1715.html"
   },
   {
    "seat_number": 2,
-   "name": "田中愛子",
+   "name": "小椋唯",
    "role": null,
-   "faction": "日本共産党",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
+   "faction": "まちづくり政策ラボ",
+   "source_url": "https://www.city.mino.gifu.jp/docs/1715.html"
+  },
+  {
+   "seat_number": 3,
+   "name": "鈴木美智子",
+   "role": null,
+   "faction": "まちづくり政策ラボ",
+   "source_url": "https://www.city.mino.gifu.jp/docs/1715.html"
   },
   {
    "seat_number": 4,
-   "name": "松﨑誠",
+   "name": "古田伸享",
    "role": null,
-   "faction": "市民クラブ",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
+   "faction": "新しい風",
+   "source_url": "https://www.city.mino.gifu.jp/docs/1715.html"
   },
   {
    "seat_number": 5,
-   "name": "林友義",
-   "role": null,
-   "faction": "中津川自民クラブ",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
+   "name": "井川竜徳",
+   "role": "副議長",
+   "faction": "公明党美濃市議員",
+   "source_url": "https://www.city.mino.gifu.jp/docs/1715.html"
   },
   {
    "seat_number": 6,
-   "name": "糸魚川伸一",
+   "name": "古田優",
    "role": null,
-   "faction": "市議会公明党",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
+   "faction": "新しい風",
+   "source_url": "https://www.city.mino.gifu.jp/docs/1715.html"
   },
   {
    "seat_number": 7,
-   "name": "宮嶋寿明",
+   "name": "池村周二",
    "role": null,
-   "faction": "中津川自民クラブ",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
+   "faction": "しんし",
+   "source_url": "https://www.city.mino.gifu.jp/docs/1715.html"
   },
   {
    "seat_number": 8,
-   "name": "長谷川透",
+   "name": "後藤研也",
    "role": null,
-   "faction": "中津川自民クラブ",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
+   "faction": "日本共産党美濃市議員団",
+   "source_url": "https://www.city.mino.gifu.jp/docs/1715.html"
   },
   {
    "seat_number": 9,
-   "name": "吉村孝志",
-   "role": "議長",
-   "faction": "中津川自民クラブ",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
+   "name": "須田盛也",
+   "role": null,
+   "faction": "しんし",
+   "source_url": "https://www.city.mino.gifu.jp/docs/1715.html"
   },
   {
    "seat_number": 10,
-   "name": "黒田ところ",
+   "name": "豊澤正信",
    "role": null,
-   "faction": "市民ネット",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
+   "faction": "新しい風",
+   "source_url": "https://www.city.mino.gifu.jp/docs/1715.html"
   },
   {
    "seat_number": 11,
-   "name": "島﨑保人",
-   "role": null,
-   "faction": "中津川自民クラブ",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
+   "name": "古田秀文",
+   "role": "議長",
+   "faction": "まちづくり政策ラボ",
+   "source_url": "https://www.city.mino.gifu.jp/docs/1715.html"
   },
   {
    "seat_number": 12,
-   "name": "木下律子",
+   "name": "辻文男",
    "role": null,
-   "faction": "日本共産党",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
+   "faction": "しんし",
+   "source_url": "https://www.city.mino.gifu.jp/docs/1715.html"
   },
   {
    "seat_number": 13,
-   "name": "吉村俊廣",
+   "name": "山口育男",
    "role": null,
-   "faction": "中津川自民クラブ",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
-  },
-  {
-   "seat_number": 14,
-   "name": "牛田敬一",
-   "role": null,
-   "faction": "地域コネクト",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
-  },
-  {
-   "seat_number": 15,
-   "name": "吉村浩平",
-   "role": null,
-   "faction": "中津川自民クラブ",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
-  },
-  {
-   "seat_number": 16,
-   "name": "岡﨑隆彦",
-   "role": null,
-   "faction": "中津川自民クラブ",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
-  },
-  {
-   "seat_number": 17,
-   "name": "勝彰",
-   "role": null,
-   "faction": "中津川自民クラブ",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
-  },
-  {
-   "seat_number": 18,
-   "name": "田口文数",
-   "role": null,
-   "faction": "市議会公明党",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
-  },
-  {
-   "seat_number": 19,
-   "name": "櫛松直子",
-   "role": "副議長",
-   "faction": "市民クラブ",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
-  },
-  {
-   "seat_number": 20,
-   "name": "鷹見憲三",
-   "role": null,
-   "faction": "中津川自民クラブ",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
-  },
-  {
-   "seat_number": 21,
-   "name": "鷹見信義",
-   "role": null,
-   "faction": "中津川9の会",
-   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20250515_giinmeibo.pdf"
+   "faction": "新しい風",
+   "source_url": "https://www.city.mino.gifu.jp/docs/1715.html"
   }
  ]
 }
