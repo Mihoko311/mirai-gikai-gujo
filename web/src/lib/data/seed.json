@@ -1,37 +1,48 @@
 {
   "sessions": [
     {
-      "id": "r8-june",
-      "name": "令和8年第2回本巣市議会定例会（6月定例会）",
-      "kind": "定例会",
-      "starts_on": "2026-06-04",
-      "ends_on": "2026-06-26",
+      "id": "r8-april-extra",
+      "name": "令和8年第3回郡上市議会臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-04-16",
+      "ends_on": "2026-04-16",
       "status": "held",
-      "source_url": "https://www.city.motosu.lg.jp/0000003114.html",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf",
       "sort_order": 1,
-      "summary": "令和8年度の流れ：6月定例会（第2回）、9月定例会（第3回、令和7年度決算認定）、12月定例会（第4回）と続き、令和9年3月定例会が開催予定です。6月定例会は6月4日から26日までの23日間で、一般質問は6月16日・17日に12人が行いました。報告3件・議案5件・議員派遣1件の計9件を収録し、承認・報告・同意・原案可決となりました。答弁要旨は議会だより（8月1日発行号）に掲載されていますが転記待ちです。議員別賛否は議会だよりに掲載される形式で、転記待ちです。"
+      "summary": "令和8年度の流れ：4月臨時会（議長・副議長選挙と委員会構成）、6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。 4月16日の臨時会では議長・副議長の選挙、各委員会委員の選任が行われ、田中義久議員が議長、長岡文男議員が副議長に選任されました。専決処分の承認、監査委員の選任同意、意見書など16件を収録しています。議員別採決結果一覧表が公式サイトで公表されています。"
     },
     {
-      "id": "r8-sept",
-      "name": "令和8年第3回本巣市議会定例会（9月定例会）",
+      "id": "r8-june",
+      "name": "令和8年第4回郡上市議会定例会（6月）",
       "kind": "定例会",
-      "starts_on": "2026-08-27",
+      "starts_on": "2026-06-11",
+      "ends_on": "2026-06-30",
+      "status": "held",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "sort_order": 2,
+      "summary": "令和8年度の流れ：4月臨時会（議長・副議長選挙と委員会構成）、6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。 6月定例会は6月11日から6月30日まで開かれ、条例改正、補正予算、工事請負・物品売買契約など39件を収録しています。ぐじょう木遊館条例は賛成多数で可決され、健康保険法等改定に関する請願は不採択となりました。一般質問の一覧・答弁要旨は公式資料で確認できていないため未収録です。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。"
+    },
+    {
+      "id": "r8-september",
+      "name": "令和8年第5回郡上市議会定例会（9月）",
+      "kind": "定例会",
+      "starts_on": "2026-09-03",
       "ends_on": "2026-09-25",
       "status": "held",
-      "source_url": "https://www.city.motosu.lg.jp/0000003177.html",
-      "sort_order": 2,
-      "summary": "令和8年度の流れ：6月定例会（第2回）、9月定例会（第3回、令和7年度決算認定）、12月定例会（第4回）と続き、令和9年3月定例会が開催予定です。9月定例会は8月27日から9月25日までの30日間で、一般質問は9月8日・9日に11人が行いました。報告2件・議案9件・認定6件・議員派遣1件・発議1件（髙橋勇樹議員に対する議員辞職勧告決議（動議））の計19件を提出案件として収録しています。発議第2号（髙橋勇樹議員に対する議員辞職勧告決議（動議））は否決、認定6件は認定、その他は報告・原案可決・同意となりました。9月25日に正副議長が交代し、議長は臼井悦子議員、副議長は髙橋時男議員となりました（議会構成、令和8年9月25日現在）。答弁要旨・議員別賛否は議会だより（11月1日発行号）に掲載されていますが転記待ちです。"
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "sort_order": 3,
+      "summary": "令和8年度の流れ：4月臨時会（議長・副議長選挙と委員会構成）、6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。 9月定例会は9月3日から9月25日まで開かれ、令和7年度各会計決算認定13件を含む45件を収録しています。非核三原則の堅持を求める請願は不採択となりました。一般質問は14人が行い、質問項目は公式一覧に基づきます。答弁要旨は公式資料で確認できていないため通告のみの収録です。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。"
     },
     {
-      "id": "r8-dec",
-      "name": "令和8年第4回本巣市議会定例会（12月定例会）",
+      "id": "r8-december",
+      "name": "令和8年第6回郡上市議会定例会（12月）",
       "kind": "定例会",
-      "starts_on": "2026-11-19",
-      "ends_on": "2026-12-15",
+      "starts_on": null,
+      "ends_on": null,
       "status": "held",
-      "source_url": "https://www.city.motosu.lg.jp/0000003257.html",
-      "sort_order": 3,
-      "summary": "令和8年度の流れ：6月定例会（第2回）、9月定例会（第3回、令和7年度決算認定）、12月定例会（第4回）と続き、令和9年3月定例会が開催予定です。12月定例会は11月19日から12月15日までの27日間で、一般質問は12月3日・4日に11人が行いました。報告1件・議案8件・議員派遣1件・発議1件の計11件を提出案件として収録しています。報告1件のほかは全て原案可決となりました。答弁要旨・議員別賛否を載せる議会だより12月定例会号は未発行です。"
+      "source_url": "https://www.city.gujo.gifu.jp/",
+      "sort_order": 4,
+      "summary": "令和8年度の流れ：4月臨時会（議長・副議長選挙と委員会構成）、6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。 12月定例会は開催されましたが、提出議案一覧・議決結果・一般質問一覧の公式資料を確認できていないため、議案・質問は未収録です。公式資料の公表・確認後に追加します。"
     },
     {
       "id": "r9-march",
@@ -40,1308 +51,2120 @@
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.city.motosu.lg.jp/category/6-2-3-0-0-0-0-0-0-0.html",
-      "sort_order": 4,
-      "summary": "令和8年度の流れ：6月定例会（第2回）、9月定例会（第3回）、12月定例会（第4回）と続き、令和9年3月定例会が開催予定です。日程・議案・質問者は公式サイトで未公表のため、予定としてのみ掲載します。"
+      "source_url": "https://www.city.gujo.gifu.jp/",
+      "sort_order": 5,
+      "summary": "令和8年度の流れ：4月臨時会（議長・副議長選挙と委員会構成）、6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。 令和9年3月定例会は開催予定です。会期・議案・質問者は未公表のため、資料は入れていません。"
     }
   ],
   "bills": [
     {
-      "id": "motosu-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "専決処分の承認を求めることについて（本巣市税条例の一部を改正する条例）",
-      "result": "承認",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf",
+      "id": "gujo-r8-april-extra-01",
+      "session_id": "r8-april-extra",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "専決処分した事件の承認について（郡上市国民健康保険税条例の一部を改正する条例）",
+      "result": "原案承認・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "motosu-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "報告第6号",
-      "kind": "報告",
-      "title": "専決処分の承認を求めることについて（本巣市国民健康保険税条例の一部を改正する条例）",
-      "result": "承認",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf",
+      "id": "gujo-r8-april-extra-02",
+      "session_id": "r8-april-extra",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "郡上市監査委員の選任同意について",
+      "result": "原案同意・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "motosu-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "報告第7号",
-      "kind": "報告",
-      "title": "令和7年度本巣市一般会計繰越明許費繰越計算書について",
-      "result": "報告",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf",
+      "id": "gujo-r8-april-extra-03",
+      "session_id": "r8-april-extra",
+      "number_label": "議発第3号",
+      "kind": "議員提出議案",
+      "title": "中東情勢の平和的解決とエネルギーの安定供給を求める意見書について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "motosu-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "議案第30号",
-      "kind": "議案",
-      "title": "本巣市農業委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf",
+      "id": "gujo-r8-april-extra-04",
+      "session_id": "r8-april-extra",
+      "number_label": "議発第4号",
+      "kind": "議員提出議案",
+      "title": "閉会中の継続審査の申し出について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "motosu-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "議案第31号",
-      "kind": "議案",
-      "title": "令和8年度本巣市一般会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf",
+      "id": "gujo-r8-april-extra-05",
+      "session_id": "r8-april-extra",
+      "number_label": "議選挙第1号",
+      "kind": "選挙",
+      "title": "議長の選挙について",
+      "result": "選任",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "motosu-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議員派遣について",
-      "kind": "議員派遣",
-      "title": "議員派遣について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf",
+      "id": "gujo-r8-april-extra-06",
+      "session_id": "r8-april-extra",
+      "number_label": "議選挙第2号",
+      "kind": "選挙",
+      "title": "副議長の選挙について",
+      "result": "選任",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "motosu-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議案第32号",
-      "kind": "議案",
-      "title": "本巣市消防団員等公務災害補償条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf",
+      "id": "gujo-r8-april-extra-07",
+      "session_id": "r8-april-extra",
+      "number_label": "議選任第1号",
+      "kind": "選任",
+      "title": "常任委員会委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "motosu-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "議案第33号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（本巣市防災行政無線同報系システム設備子局更新工事）",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf",
+      "id": "gujo-r8-april-extra-08",
+      "session_id": "r8-april-extra",
+      "number_label": "議選任第2号",
+      "kind": "選任",
+      "title": "議会運営委員会委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "motosu-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "議案第34号",
-      "kind": "議案",
-      "title": "土地の取得について（北屋井地区企業用地）",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf",
+      "id": "gujo-r8-april-extra-09",
+      "session_id": "r8-april-extra",
+      "number_label": "議選任第3号",
+      "kind": "選任",
+      "title": "広報広聴特別委員会委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "motosu-r8-sept-01",
-      "session_id": "r8-sept",
-      "number_label": "報告第8号",
-      "kind": "報告",
-      "title": "令和7年度本巣市一般会計継続費精算報告書について",
-      "result": "報告",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "motosu-r8-sept-02",
-      "session_id": "r8-sept",
-      "number_label": "報告第9号",
-      "kind": "報告",
-      "title": "放棄した債権の報告について",
-      "result": "報告",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "motosu-r8-sept-03",
-      "session_id": "r8-sept",
-      "number_label": "議案第35号",
-      "kind": "議案",
-      "title": "本巣市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "motosu-r8-sept-04",
-      "session_id": "r8-sept",
-      "number_label": "議案第36号",
-      "kind": "議案",
-      "title": "本巣市印鑑条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "motosu-r8-sept-05",
-      "session_id": "r8-sept",
-      "number_label": "議案第37号",
-      "kind": "議案",
-      "title": "本巣市家庭的保育事業等の設備及び運営に関する基準を定める条例及び本巣市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "motosu-r8-sept-06",
-      "session_id": "r8-sept",
-      "number_label": "議案第38号",
-      "kind": "議案",
-      "title": "土地の処分について（浅木地区企業用地）",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "motosu-r8-sept-07",
-      "session_id": "r8-sept",
-      "number_label": "議案第39号",
-      "kind": "議案",
-      "title": "令和8年度本巣市一般会計補正予算（第2号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "motosu-r8-sept-08",
-      "session_id": "r8-sept",
-      "number_label": "議案第40号",
-      "kind": "議案",
-      "title": "令和8年度本巣市国民健康保険特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "motosu-r8-sept-09",
-      "session_id": "r8-sept",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度本巣市一般会計歳入歳出決算について",
-      "result": "認定",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "motosu-r8-sept-10",
-      "session_id": "r8-sept",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度本巣市国民健康保険特別会計歳入歳出決算について",
-      "result": "認定",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
+      "id": "gujo-r8-april-extra-10",
+      "session_id": "r8-april-extra",
+      "number_label": "議選任第4号",
+      "kind": "選任",
+      "title": "濃飛横断道整備促進特別委員会委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "motosu-r8-sept-11",
-      "session_id": "r8-sept",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度本巣市後期高齢者医療特別会計歳入歳出決算について",
-      "result": "認定",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
+      "id": "gujo-r8-april-extra-11",
+      "session_id": "r8-april-extra",
+      "number_label": "議選任第5号",
+      "kind": "選任",
+      "title": "予算特別委員会委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "motosu-r8-sept-12",
-      "session_id": "r8-sept",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度本巣市企業用地造成事業特別会計歳入歳出決算について",
-      "result": "認定",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
+      "id": "gujo-r8-april-extra-12",
+      "session_id": "r8-april-extra",
+      "number_label": "報告第2号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "motosu-r8-sept-13",
-      "session_id": "r8-sept",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度本巣市水道事業会計決算について",
-      "result": "認定",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
+      "id": "gujo-r8-april-extra-13",
+      "session_id": "r8-april-extra",
+      "number_label": "議報告第6号",
+      "kind": "議会報告",
+      "title": "議長の辞職について",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "motosu-r8-sept-14",
-      "session_id": "r8-sept",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "令和7年度本巣市水道事業会計剰余金の処分について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
+      "id": "gujo-r8-april-extra-14",
+      "session_id": "r8-april-extra",
+      "number_label": "議報告第7号",
+      "kind": "議会報告",
+      "title": "広報広聴特別委員会委員の辞任について",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "motosu-r8-sept-15",
-      "session_id": "r8-sept",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度本巣市下水道事業会計決算について",
-      "result": "認定",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
+      "id": "gujo-r8-april-extra-15",
+      "session_id": "r8-april-extra",
+      "number_label": "議報告第8号",
+      "kind": "議会報告",
+      "title": "濃飛横断道整備促進特別委員会委員の辞任について",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "motosu-r8-sept-16",
-      "session_id": "r8-sept",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "令和7年度本巣市下水道事業会計剰余金の処分について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
+      "id": "gujo-r8-april-extra-16",
+      "session_id": "r8-april-extra",
+      "number_label": "議報告第9号",
+      "kind": "議会報告",
+      "title": "予算特別委員会委員の辞任について",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "motosu-r8-sept-17",
-      "session_id": "r8-sept",
-      "number_label": "議員派遣について",
-      "kind": "議員派遣",
-      "title": "議員派遣について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
+      "id": "gujo-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "郡上市基金条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "gujo-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "郡上市行政手続条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "gujo-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "郡上市職員の特殊勤務手当に関する条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "gujo-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "郡上市役所庁舎使用料徴収条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "gujo-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "郡上市印鑑条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "gujo-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "郡上市税条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "gujo-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "郡上市消防団員等公務災害補償条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "gujo-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議案第61号",
+      "kind": "議案",
+      "title": "郡上市監査委員条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "gujo-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議案第62号",
+      "kind": "議案",
+      "title": "郡上市手数料条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "gujo-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議案第63号",
+      "kind": "議案",
+      "title": "郡上市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "gujo-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議案第64号",
+      "kind": "議案",
+      "title": "郡上市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "gujo-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議案第65号",
+      "kind": "議案",
+      "title": "郡上市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "gujo-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議案第66号",
+      "kind": "議案",
+      "title": "郡上市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "gujo-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議案第67号",
+      "kind": "議案",
+      "title": "郡上市介護保険条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "gujo-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "議案第68号",
+      "kind": "議案",
+      "title": "郡上市病院事業の設置等に関する条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "gujo-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "議案第69号",
+      "kind": "議案",
+      "title": "大和生涯学習センターの設置及び管理に関する条例を廃止する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "gujo-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "議案第70号",
+      "kind": "議案",
+      "title": "ぐじょう木遊館の設置及び管理に関する条例の制定について",
+      "result": "原案可決・賛成多数",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "motosu-r8-sept-18",
-      "session_id": "r8-sept",
-      "number_label": "発議第2号",
-      "kind": "発議",
-      "title": "髙橋勇樹議員に対する議員辞職勧告決議（動議）",
-      "result": "否決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
+      "id": "gujo-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "議案第71号",
+      "kind": "議案",
+      "title": "令和8年度郡上市一般会計補正予算（第1号）について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "motosu-r8-sept-19",
-      "session_id": "r8-sept",
-      "number_label": "議案第43号",
+      "id": "gujo-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "議案第72号",
       "kind": "議案",
-      "title": "本巣市監査委員の選任について",
-      "result": "同意",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf",
+      "title": "令和8年度郡上市国民健康保険特別会計補正予算（第1号）について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "motosu-r8-dec-01",
-      "session_id": "r8-dec",
-      "number_label": "報告第10号",
+      "id": "gujo-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "議案第73号",
+      "kind": "議案",
+      "title": "令和8年度郡上市病院事業会計補正予算（第1号）について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "gujo-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "議案第74号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（郡上偕楽園特別養護棟建設（電気設備）工事）",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "gujo-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "議案第75号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（郡上偕楽園特別養護棟建設（機械設備）工事）",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "gujo-r8-june-23",
+      "session_id": "r8-june",
+      "number_label": "議案第76号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（郡上偕楽園特別養護棟建設（建築）工事）",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "gujo-r8-june-24",
+      "session_id": "r8-june",
+      "number_label": "議案第77号",
+      "kind": "議案",
+      "title": "物品売買契約の締結について（高規格救急自動車購入）",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "gujo-r8-june-25",
+      "session_id": "r8-june",
+      "number_label": "議案第78号",
+      "kind": "議案",
+      "title": "物品売買契約の締結について（建設機械（雪寒機械）購入）",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "gujo-r8-june-26",
+      "session_id": "r8-june",
+      "number_label": "議案第79号",
+      "kind": "議案",
+      "title": "物品売買契約の締結について（学習者用タブレット端末機器購入）",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "gujo-r8-june-27",
+      "session_id": "r8-june",
+      "number_label": "議案第80号",
+      "kind": "議案",
+      "title": "市道路線の廃止について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "gujo-r8-june-28",
+      "session_id": "r8-june",
+      "number_label": "報告第3号",
       "kind": "報告",
-      "title": "専決処分の報告について（車両損傷事故に係る損害賠償）",
+      "title": "令和7年度郡上市一般会計繰越明許費繰越計算書の報告について",
       "result": "報告",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "gujo-r8-june-29",
+      "session_id": "r8-june",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "令和7年度郡上市水道事業会計予算繰越計算書の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "gujo-r8-june-30",
+      "session_id": "r8-june",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "令和7年度郡上市下水道事業会計予算繰越計算書の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "gujo-r8-june-31",
+      "session_id": "r8-june",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "gujo-r8-june-32",
+      "session_id": "r8-june",
+      "number_label": "議報告第10号",
+      "kind": "議会報告",
+      "title": "諸般の報告について（議員派遣の報告）",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
+    },
+    {
+      "id": "gujo-r8-june-33",
+      "session_id": "r8-june",
+      "number_label": "議報告第11号",
+      "kind": "議会報告",
+      "title": "諸般の報告について（例月出納検査の結果）",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 33
+    },
+    {
+      "id": "gujo-r8-june-34",
+      "session_id": "r8-june",
+      "number_label": "請願第2号",
+      "kind": "請願",
+      "title": "健康保険法等改定に係る過重な患者負担の軽減を求める意見書提出を求める請願書について",
+      "result": "原案不採択・賛成少数",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 34
+    },
+    {
+      "id": "gujo-r8-june-35",
+      "session_id": "r8-june",
+      "number_label": "議発第5号",
+      "kind": "議員提出議案",
+      "title": "議会活動を高めるための特別委員会の設置について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 35
+    },
+    {
+      "id": "gujo-r8-june-36",
+      "session_id": "r8-june",
+      "number_label": "議発第6号",
+      "kind": "議員提出議案",
+      "title": "議員派遣について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 36
+    },
+    {
+      "id": "gujo-r8-june-37",
+      "session_id": "r8-june",
+      "number_label": "議発第7号",
+      "kind": "議員提出議案",
+      "title": "閉会中の継続審査の申し出について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 37
+    },
+    {
+      "id": "gujo-r8-june-38",
+      "session_id": "r8-june",
+      "number_label": "議選任第6号",
+      "kind": "選任",
+      "title": "議会活動を高めるための特別委員会委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 38
+    },
+    {
+      "id": "gujo-r8-june-39",
+      "session_id": "r8-june",
+      "number_label": "議報告第12号",
+      "kind": "議会報告",
+      "title": "諸般の報告について（委員派遣の承認）",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 39
+    },
+    {
+      "id": "gujo-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "議案第81号",
+      "kind": "議案",
+      "title": "郡上市印鑑条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "motosu-r8-dec-02",
-      "session_id": "r8-dec",
-      "number_label": "議案第44号",
+      "id": "gujo-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "議案第82号",
       "kind": "議案",
-      "title": "施設使用料等の改定に伴う関係条例の整理に関する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf",
+      "title": "郡上市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "motosu-r8-dec-03",
-      "session_id": "r8-dec",
-      "number_label": "議案第45号",
+      "id": "gujo-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "議案第83号",
       "kind": "議案",
-      "title": "本巣市職員の給与に関する条例等の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf",
+      "title": "郡上市景観条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "motosu-r8-dec-04",
-      "session_id": "r8-dec",
-      "number_label": "議案第46号",
+      "id": "gujo-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "議案第84号",
       "kind": "議案",
-      "title": "本巣市福祉医療費助成に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf",
+      "title": "郡上市社会教育施設設置条例の一部を改正する条例について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "motosu-r8-dec-05",
-      "session_id": "r8-dec",
-      "number_label": "議案第47号",
+      "id": "gujo-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "議案第85号",
       "kind": "議案",
-      "title": "市道路線の廃止及び認定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf",
+      "title": "令和7年度郡上市一般会計歳入歳出決算認定について",
+      "result": "原案認定・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "motosu-r8-dec-06",
-      "session_id": "r8-dec",
-      "number_label": "議案第48号",
+      "id": "gujo-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "議案第86号",
       "kind": "議案",
-      "title": "令和8年度本巣市一般会計補正予算（第3号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf",
+      "title": "令和7年度郡上市国民健康保険特別会計歳入歳出決算認定について",
+      "result": "原案認定・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "motosu-r8-dec-07",
-      "session_id": "r8-dec",
-      "number_label": "議案第49号",
+      "id": "gujo-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議案第87号",
       "kind": "議案",
-      "title": "令和8年度本巣市国民健康保険特別会計補正予算（第2号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf",
+      "title": "令和7年度郡上市介護保険特別会計歳入歳出決算認定について",
+      "result": "原案認定・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "motosu-r8-dec-08",
-      "session_id": "r8-dec",
-      "number_label": "議案第50号",
+      "id": "gujo-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議案第88号",
       "kind": "議案",
-      "title": "令和8年度本巣市水道事業会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf",
+      "title": "令和7年度郡上市介護サービス事業特別会計歳入歳出決算認定について",
+      "result": "原案認定・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "motosu-r8-dec-09",
-      "session_id": "r8-dec",
-      "number_label": "議案第51号",
+      "id": "gujo-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議案第89号",
       "kind": "議案",
-      "title": "令和8年度本巣市下水道事業会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf",
+      "title": "令和7年度郡上市駐車場事業特別会計歳入歳出決算認定について",
+      "result": "原案認定・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "motosu-r8-dec-10",
-      "session_id": "r8-dec",
-      "number_label": "議員派遣について",
-      "kind": "議員派遣",
-      "title": "議員派遣について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf",
+      "id": "gujo-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議案第90号",
+      "kind": "議案",
+      "title": "令和7年度郡上市青少年育英奨学資金貸付特別会計歳入歳出決算認定について",
+      "result": "原案認定・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "motosu-r8-dec-11",
-      "session_id": "r8-dec",
-      "number_label": "発議第3号",
-      "kind": "発議",
-      "title": "本巣市議会の個人情報保護に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf",
+      "id": "gujo-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議案第91号",
+      "kind": "議案",
+      "title": "令和7年度郡上市鉄道経営対策事業基金特別会計歳入歳出決算認定について",
+      "result": "原案認定・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
       "source_is_pdf": true,
       "sort_order": 11
+    },
+    {
+      "id": "gujo-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議案第92号",
+      "kind": "議案",
+      "title": "令和7年度郡上市後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "原案認定・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "gujo-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議案第93号",
+      "kind": "議案",
+      "title": "令和7年度郡上市小水力発電事業特別会計歳入歳出決算認定について",
+      "result": "原案認定・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "gujo-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議案第94号",
+      "kind": "議案",
+      "title": "令和7年度郡上市財産区特別会計歳入歳出決算認定について",
+      "result": "原案認定・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "gujo-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議案第95号",
+      "kind": "議案",
+      "title": "令和7年度郡上市水道事業会計利益の処分及び決算の認定について",
+      "result": "原案認定・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "gujo-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議案第96号",
+      "kind": "議案",
+      "title": "令和7年度郡上市下水道事業会計利益の処分及び決算の認定について",
+      "result": "原案認定・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "gujo-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議案第97号",
+      "kind": "議案",
+      "title": "令和7年度郡上市病院事業会計決算認定について",
+      "result": "原案認定・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "gujo-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議案第98号",
+      "kind": "議案",
+      "title": "令和8年度郡上市一般会計補正予算（第2号）について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "gujo-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "議案第99号",
+      "kind": "議案",
+      "title": "令和8年度郡上市国民健康保険特別会計補正予算（第2号）について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "gujo-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "議案第100号",
+      "kind": "議案",
+      "title": "令和8年度郡上市介護保険特別会計補正予算（第1号）について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "gujo-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "議案第101号",
+      "kind": "議案",
+      "title": "令和8年度郡上市財産区特別会計補正予算（第1号）について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "gujo-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "議案第102号",
+      "kind": "議案",
+      "title": "令和8年度郡上市病院事業会計補正予算（第2号）について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "gujo-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "議案第103号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（郡上偕楽園養護棟建設（建築）工事）",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "gujo-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "議案第104号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（郡上偕楽園養護棟建設（機械設備）工事）",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "gujo-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "議案第105号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（美並地域統合小学校 校舎新築（建築）工事）",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "gujo-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "議案第106号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（美並地域統合小学校 校舎新築（電気設備）工事）",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "gujo-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "議案第107号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（美並地域統合小学校 校舎新築（機械設備）工事）",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "gujo-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "議案第108号",
+      "kind": "議案",
+      "title": "物品売買契約の締結について（指導者用タブレット端末購入）",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "gujo-r8-september-29",
+      "session_id": "r8-september",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "一般財団法人郡上八幡産業振興公社の経営状況の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "gujo-r8-september-30",
+      "session_id": "r8-september",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "郡上大和総合開発株式会社の経営状況の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "gujo-r8-september-31",
+      "session_id": "r8-september",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "株式会社伊野原の郷の経営状況の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "gujo-r8-september-32",
+      "session_id": "r8-september",
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "有限会社阿弥陀ヶ滝観光の経営状況の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
+    },
+    {
+      "id": "gujo-r8-september-33",
+      "session_id": "r8-september",
+      "number_label": "報告第11号",
+      "kind": "報告",
+      "title": "株式会社ネーブルみなみの経営状況の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 33
+    },
+    {
+      "id": "gujo-r8-september-34",
+      "session_id": "r8-september",
+      "number_label": "報告第12号",
+      "kind": "報告",
+      "title": "株式会社郡上エネルギーソリューションの経営状況の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 34
+    },
+    {
+      "id": "gujo-r8-september-35",
+      "session_id": "r8-september",
+      "number_label": "報告第13号",
+      "kind": "報告",
+      "title": "令和7年度郡上市の財政健全化判断比率等の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 35
+    },
+    {
+      "id": "gujo-r8-september-36",
+      "session_id": "r8-september",
+      "number_label": "報告第14号",
+      "kind": "報告",
+      "title": "放棄した債権の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 36
+    },
+    {
+      "id": "gujo-r8-september-37",
+      "session_id": "r8-september",
+      "number_label": "報告第15号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 37
+    },
+    {
+      "id": "gujo-r8-september-38",
+      "session_id": "r8-september",
+      "number_label": "議報告第13号",
+      "kind": "議会報告",
+      "title": "諸般の報告について（議員派遣の報告）",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 38
+    },
+    {
+      "id": "gujo-r8-september-39",
+      "session_id": "r8-september",
+      "number_label": "議報告第14号",
+      "kind": "議会報告",
+      "title": "諸般の報告について（例月出納検査の結果）",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 39
+    },
+    {
+      "id": "gujo-r8-september-40",
+      "session_id": "r8-september",
+      "number_label": "議報告第15号",
+      "kind": "議会報告",
+      "title": "中間報告について（産業建設常任委員会、文教民生常任委員会の行政視察報告）",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 40
+    },
+    {
+      "id": "gujo-r8-september-41",
+      "session_id": "r8-september",
+      "number_label": "議報告第16号",
+      "kind": "議会報告",
+      "title": "諸般の報告について（委員派遣の承認）",
+      "result": "報告",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 41
+    },
+    {
+      "id": "gujo-r8-september-42",
+      "session_id": "r8-september",
+      "number_label": "請願第3号",
+      "kind": "請願",
+      "title": "国に対し非核三原則の堅持を求める意見書提出に係る請願について",
+      "result": "原案不採択・賛成少数",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 42
+    },
+    {
+      "id": "gujo-r8-september-43",
+      "session_id": "r8-september",
+      "number_label": "議発第8号",
+      "kind": "議員提出議案",
+      "title": "観光客の冬季安全対策を求める意見書について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 43
+    },
+    {
+      "id": "gujo-r8-september-44",
+      "session_id": "r8-september",
+      "number_label": "議発第9号",
+      "kind": "議員提出議案",
+      "title": "議員派遣について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 44
+    },
+    {
+      "id": "gujo-r8-september-45",
+      "session_id": "r8-september",
+      "number_label": "議発第10号",
+      "kind": "議員提出議案",
+      "title": "閉会中の継続審査の申し出について",
+      "result": "原案可決・全会一致",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf",
+      "source_is_pdf": true,
+      "sort_order": 45
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "motosu-r8-june-01",
+      "bill_id": "gujo-r8-april-extra-01",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（本巣市税条例の一部を改正する条例）」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に報告第5号として掲載されています。結果は「承認」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「専決処分の承認を求めることについて（本巣市税条例の一部を改正する条例）」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に報告第5号として掲載されています。結果は「承認」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf"
+      "summary": "「専決処分した事件の承認について（郡上市国民健康保険税条例の一部を改正する条例）」は、令和8年第3回郡上市議会臨時会の公式資料に議案第52号として掲載されています。結果は「原案承認・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "body": "「専決処分した事件の承認について（郡上市国民健康保険税条例の一部を改正する条例）」は、令和8年第3回郡上市議会臨時会の公式資料に議案第52号として掲載されています。結果は「原案承認・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf"
     },
     {
-      "bill_id": "motosu-r8-june-02",
+      "bill_id": "gujo-r8-april-extra-02",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（本巣市国民健康保険税条例の一部を改正する条例）」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に報告第6号として掲載されています。結果は「承認」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「専決処分の承認を求めることについて（本巣市国民健康保険税条例の一部を改正する条例）」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に報告第6号として掲載されています。結果は「承認」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf"
+      "summary": "「郡上市監査委員の選任同意について」は、令和8年第3回郡上市議会臨時会の公式資料に議案第53号として掲載されています。結果は「原案同意・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "body": "「郡上市監査委員の選任同意について」は、令和8年第3回郡上市議会臨時会の公式資料に議案第53号として掲載されています。結果は「原案同意・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf"
     },
     {
-      "bill_id": "motosu-r8-june-03",
+      "bill_id": "gujo-r8-april-extra-03",
       "level": "normal",
-      "summary": "「令和7年度本巣市一般会計繰越明許費繰越計算書について」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に報告第7号として掲載されています。結果は「報告」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「令和7年度本巣市一般会計繰越明許費繰越計算書について」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に報告第7号として掲載されています。結果は「報告」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf"
+      "summary": "「中東情勢の平和的解決とエネルギーの安定供給を求める意見書について」は、令和8年第3回郡上市議会臨時会の公式資料に議発第3号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "body": "「中東情勢の平和的解決とエネルギーの安定供給を求める意見書について」は、令和8年第3回郡上市議会臨時会の公式資料に議発第3号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf"
     },
     {
-      "bill_id": "motosu-r8-june-04",
+      "bill_id": "gujo-r8-april-extra-04",
       "level": "normal",
-      "summary": "「本巣市農業委員会委員の任命について」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に議案第30号として掲載されています。結果は「同意」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「本巣市農業委員会委員の任命について」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に議案第30号として掲載されています。結果は「同意」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf"
+      "summary": "「閉会中の継続審査の申し出について」は、令和8年第3回郡上市議会臨時会の公式資料に議発第4号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "body": "「閉会中の継続審査の申し出について」は、令和8年第3回郡上市議会臨時会の公式資料に議発第4号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf"
     },
     {
-      "bill_id": "motosu-r8-june-05",
+      "bill_id": "gujo-r8-april-extra-05",
       "level": "normal",
-      "summary": "「令和8年度本巣市一般会計補正予算（第1号）について」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に議案第31号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「令和8年度本巣市一般会計補正予算（第1号）について」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に議案第31号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf"
+      "summary": "「議長の選挙について」は、令和8年第3回郡上市議会臨時会の公式資料に議選挙第1号として掲載されています。結果は「選任」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "body": "「議長の選挙について」は、令和8年第3回郡上市議会臨時会の公式資料に議選挙第1号として掲載されています。結果は「選任」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf"
     },
     {
-      "bill_id": "motosu-r8-june-06",
+      "bill_id": "gujo-r8-april-extra-06",
       "level": "normal",
-      "summary": "「議員派遣について」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に議員派遣についてとして掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「議員派遣について」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に議員派遣についてとして掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf"
+      "summary": "「副議長の選挙について」は、令和8年第3回郡上市議会臨時会の公式資料に議選挙第2号として掲載されています。結果は「選任」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "body": "「副議長の選挙について」は、令和8年第3回郡上市議会臨時会の公式資料に議選挙第2号として掲載されています。結果は「選任」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf"
     },
     {
-      "bill_id": "motosu-r8-june-07",
+      "bill_id": "gujo-r8-april-extra-07",
       "level": "normal",
-      "summary": "「本巣市消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に議案第32号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「本巣市消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に議案第32号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf"
+      "summary": "「常任委員会委員の選任について」は、令和8年第3回郡上市議会臨時会の公式資料に議選任第1号として掲載されています。結果は「選任」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "body": "「常任委員会委員の選任について」は、令和8年第3回郡上市議会臨時会の公式資料に議選任第1号として掲載されています。結果は「選任」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf"
     },
     {
-      "bill_id": "motosu-r8-june-08",
+      "bill_id": "gujo-r8-april-extra-08",
       "level": "normal",
-      "summary": "「工事請負契約の締結について（本巣市防災行政無線同報系システム設備子局更新工事）」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に議案第33号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「工事請負契約の締結について（本巣市防災行政無線同報系システム設備子局更新工事）」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に議案第33号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf"
+      "summary": "「議会運営委員会委員の選任について」は、令和8年第3回郡上市議会臨時会の公式資料に議選任第2号として掲載されています。結果は「選任」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "body": "「議会運営委員会委員の選任について」は、令和8年第3回郡上市議会臨時会の公式資料に議選任第2号として掲載されています。結果は「選任」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf"
     },
     {
-      "bill_id": "motosu-r8-june-09",
+      "bill_id": "gujo-r8-april-extra-09",
       "level": "normal",
-      "summary": "「土地の取得について（北屋井地区企業用地）」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に議案第34号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「土地の取得について（北屋井地区企業用地）」は、令和8年第2回本巣市議会定例会（6月定例会）の公式資料に議案第34号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（8月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3118/r8dai2_singikekka.pdf"
+      "summary": "「広報広聴特別委員会委員の選任について」は、令和8年第3回郡上市議会臨時会の公式資料に議選任第3号として掲載されています。結果は「選任」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "body": "「広報広聴特別委員会委員の選任について」は、令和8年第3回郡上市議会臨時会の公式資料に議選任第3号として掲載されています。結果は「選任」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-01",
+      "bill_id": "gujo-r8-april-extra-10",
       "level": "normal",
-      "summary": "「令和7年度本巣市一般会計継続費精算報告書について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に報告第8号として掲載されています。結果は「報告」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「令和7年度本巣市一般会計継続費精算報告書について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に報告第8号として掲載されています。結果は「報告」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「濃飛横断道整備促進特別委員会委員の選任について」は、令和8年第3回郡上市議会臨時会の公式資料に議選任第4号として掲載されています。結果は「選任」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "body": "「濃飛横断道整備促進特別委員会委員の選任について」は、令和8年第3回郡上市議会臨時会の公式資料に議選任第4号として掲載されています。結果は「選任」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-02",
+      "bill_id": "gujo-r8-april-extra-11",
       "level": "normal",
-      "summary": "「放棄した債権の報告について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に報告第9号として掲載されています。結果は「報告」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「放棄した債権の報告について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に報告第9号として掲載されています。結果は「報告」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「予算特別委員会委員の選任について」は、令和8年第3回郡上市議会臨時会の公式資料に議選任第5号として掲載されています。結果は「選任」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "body": "「予算特別委員会委員の選任について」は、令和8年第3回郡上市議会臨時会の公式資料に議選任第5号として掲載されています。結果は「選任」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-03",
+      "bill_id": "gujo-r8-april-extra-12",
       "level": "normal",
-      "summary": "「本巣市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第35号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「本巣市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第35号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「専決処分の報告について」は、令和8年第3回郡上市議会臨時会の公式資料に報告第2号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "body": "「専決処分の報告について」は、令和8年第3回郡上市議会臨時会の公式資料に報告第2号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-04",
+      "bill_id": "gujo-r8-april-extra-13",
       "level": "normal",
-      "summary": "「本巣市印鑑条例の一部を改正する条例について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第36号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「本巣市印鑑条例の一部を改正する条例について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第36号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「議長の辞職について」は、令和8年第3回郡上市議会臨時会の公式資料に議報告第6号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "body": "「議長の辞職について」は、令和8年第3回郡上市議会臨時会の公式資料に議報告第6号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-05",
+      "bill_id": "gujo-r8-april-extra-14",
       "level": "normal",
-      "summary": "「本巣市家庭的保育事業等の設備及び運営に関する基準を定める条例及び本巣市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第37号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「本巣市家庭的保育事業等の設備及び運営に関する基準を定める条例及び本巣市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第37号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「広報広聴特別委員会委員の辞任について」は、令和8年第3回郡上市議会臨時会の公式資料に議報告第7号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "body": "「広報広聴特別委員会委員の辞任について」は、令和8年第3回郡上市議会臨時会の公式資料に議報告第7号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-06",
+      "bill_id": "gujo-r8-april-extra-15",
       "level": "normal",
-      "summary": "「土地の処分について（浅木地区企業用地）」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第38号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「土地の処分について（浅木地区企業用地）」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第38号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「濃飛横断道整備促進特別委員会委員の辞任について」は、令和8年第3回郡上市議会臨時会の公式資料に議報告第8号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "body": "「濃飛横断道整備促進特別委員会委員の辞任について」は、令和8年第3回郡上市議会臨時会の公式資料に議報告第8号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-07",
+      "bill_id": "gujo-r8-april-extra-16",
       "level": "normal",
-      "summary": "「令和8年度本巣市一般会計補正予算（第2号）について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第39号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「令和8年度本巣市一般会計補正予算（第2号）について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第39号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「予算特別委員会委員の辞任について」は、令和8年第3回郡上市議会臨時会の公式資料に議報告第9号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "body": "「予算特別委員会委員の辞任について」は、令和8年第3回郡上市議会臨時会の公式資料に議報告第9号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。議員別採決結果一覧表が公式サイトで公表されています。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b1c6af5e4f14aab300eea7899fc70182746a74cd.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-08",
+      "bill_id": "gujo-r8-june-01",
       "level": "normal",
-      "summary": "「令和8年度本巣市国民健康保険特別会計補正予算（第1号）について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第40号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「令和8年度本巣市国民健康保険特別会計補正予算（第1号）について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第40号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「郡上市基金条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第54号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市基金条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第54号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-09",
+      "bill_id": "gujo-r8-june-02",
       "level": "normal",
-      "summary": "「令和7年度本巣市一般会計歳入歳出決算について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に認定第1号として掲載されています。結果は「認定」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「令和7年度本巣市一般会計歳入歳出決算について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に認定第1号として掲載されています。結果は「認定」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「郡上市行政手続条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第55号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市行政手続条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第55号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-10",
+      "bill_id": "gujo-r8-june-03",
       "level": "normal",
-      "summary": "「令和7年度本巣市国民健康保険特別会計歳入歳出決算について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に認定第2号として掲載されています。結果は「認定」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「令和7年度本巣市国民健康保険特別会計歳入歳出決算について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に認定第2号として掲載されています。結果は「認定」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「郡上市職員の特殊勤務手当に関する条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第56号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市職員の特殊勤務手当に関する条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第56号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-11",
+      "bill_id": "gujo-r8-june-04",
       "level": "normal",
-      "summary": "「令和7年度本巣市後期高齢者医療特別会計歳入歳出決算について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に認定第3号として掲載されています。結果は「認定」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「令和7年度本巣市後期高齢者医療特別会計歳入歳出決算について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に認定第3号として掲載されています。結果は「認定」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「郡上市役所庁舎使用料徴収条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第57号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市役所庁舎使用料徴収条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第57号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-12",
+      "bill_id": "gujo-r8-june-05",
       "level": "normal",
-      "summary": "「令和7年度本巣市企業用地造成事業特別会計歳入歳出決算について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に認定第4号として掲載されています。結果は「認定」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「令和7年度本巣市企業用地造成事業特別会計歳入歳出決算について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に認定第4号として掲載されています。結果は「認定」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「郡上市印鑑条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第58号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市印鑑条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第58号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-13",
+      "bill_id": "gujo-r8-june-06",
       "level": "normal",
-      "summary": "「令和7年度本巣市水道事業会計決算について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に認定第5号として掲載されています。結果は「認定」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「令和7年度本巣市水道事業会計決算について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に認定第5号として掲載されています。結果は「認定」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「郡上市税条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第59号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市税条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第59号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-14",
+      "bill_id": "gujo-r8-june-07",
       "level": "normal",
-      "summary": "「令和7年度本巣市水道事業会計剰余金の処分について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第41号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「令和7年度本巣市水道事業会計剰余金の処分について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第41号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「郡上市消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第60号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第60号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-15",
+      "bill_id": "gujo-r8-june-08",
       "level": "normal",
-      "summary": "「令和7年度本巣市下水道事業会計決算について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に認定第6号として掲載されています。結果は「認定」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「令和7年度本巣市下水道事業会計決算について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に認定第6号として掲載されています。結果は「認定」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「郡上市監査委員条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第61号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市監査委員条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第61号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-16",
+      "bill_id": "gujo-r8-june-09",
       "level": "normal",
-      "summary": "「令和7年度本巣市下水道事業会計剰余金の処分について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第42号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「令和7年度本巣市下水道事業会計剰余金の処分について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第42号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「郡上市手数料条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第62号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市手数料条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第62号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-17",
+      "bill_id": "gujo-r8-june-10",
       "level": "normal",
-      "summary": "「議員派遣について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議員派遣についてとして掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「議員派遣について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議員派遣についてとして掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「郡上市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第63号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第63号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-18",
+      "bill_id": "gujo-r8-june-11",
       "level": "normal",
-      "summary": "「髙橋勇樹議員に対する議員辞職勧告決議（動議）」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に発議第2号として掲載されています。結果は「否決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「髙橋勇樹議員に対する議員辞職勧告決議（動議）」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に発議第2号として掲載されています。結果は「否決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「郡上市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第64号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第64号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-sept-19",
+      "bill_id": "gujo-r8-june-12",
       "level": "normal",
-      "summary": "「本巣市監査委員の選任について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第43号として掲載されています。結果は「同意」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "body": "「本巣市監査委員の選任について」は、令和8年第3回本巣市議会定例会（9月定例会）の公式資料に議案第43号として掲載されています。結果は「同意」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否は議会だより（11月1日発行号）に掲載される形式で、転記待ちです。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3222/r8dai3_singikekka.pdf"
+      "summary": "「郡上市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第65号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第65号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-dec-01",
+      "bill_id": "gujo-r8-june-13",
       "level": "normal",
-      "summary": "「専決処分の報告について（車両損傷事故に係る損害賠償）」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に報告第10号として掲載されています。結果は「報告」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "body": "「専決処分の報告について（車両損傷事故に係る損害賠償）」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に報告第10号として掲載されています。結果は「報告」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf"
+      "summary": "「郡上市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第66号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第66号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-dec-02",
+      "bill_id": "gujo-r8-june-14",
       "level": "normal",
-      "summary": "「施設使用料等の改定に伴う関係条例の整理に関する条例について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議案第44号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "body": "「施設使用料等の改定に伴う関係条例の整理に関する条例について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議案第44号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf"
+      "summary": "「郡上市介護保険条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第67号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市介護保険条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第67号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-dec-03",
+      "bill_id": "gujo-r8-june-15",
       "level": "normal",
-      "summary": "「本巣市職員の給与に関する条例等の一部を改正する条例について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議案第45号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "body": "「本巣市職員の給与に関する条例等の一部を改正する条例について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議案第45号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf"
+      "summary": "「郡上市病院事業の設置等に関する条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第68号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市病院事業の設置等に関する条例の一部を改正する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第68号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-dec-04",
+      "bill_id": "gujo-r8-june-16",
       "level": "normal",
-      "summary": "「本巣市福祉医療費助成に関する条例の一部を改正する条例について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議案第46号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "body": "「本巣市福祉医療費助成に関する条例の一部を改正する条例について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議案第46号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf"
+      "summary": "「大和生涯学習センターの設置及び管理に関する条例を廃止する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第69号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「大和生涯学習センターの設置及び管理に関する条例を廃止する条例について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第69号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-dec-05",
+      "bill_id": "gujo-r8-june-17",
       "level": "normal",
-      "summary": "「市道路線の廃止及び認定について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議案第47号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "body": "「市道路線の廃止及び認定について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議案第47号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf"
+      "summary": "「ぐじょう木遊館の設置及び管理に関する条例の制定について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第70号として掲載されています。結果は「原案可決・賛成多数」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「ぐじょう木遊館の設置及び管理に関する条例の制定について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第70号として掲載されています。結果は「原案可決・賛成多数」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-dec-06",
+      "bill_id": "gujo-r8-june-18",
       "level": "normal",
-      "summary": "「令和8年度本巣市一般会計補正予算（第3号）について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議案第48号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "body": "「令和8年度本巣市一般会計補正予算（第3号）について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議案第48号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf"
+      "summary": "「令和8年度郡上市一般会計補正予算（第1号）について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第71号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和8年度郡上市一般会計補正予算（第1号）について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第71号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-dec-07",
+      "bill_id": "gujo-r8-june-19",
       "level": "normal",
-      "summary": "「令和8年度本巣市国民健康保険特別会計補正予算（第2号）について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議案第49号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "body": "「令和8年度本巣市国民健康保険特別会計補正予算（第2号）について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議案第49号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf"
+      "summary": "「令和8年度郡上市国民健康保険特別会計補正予算（第1号）について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第72号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和8年度郡上市国民健康保険特別会計補正予算（第1号）について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第72号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-dec-08",
+      "bill_id": "gujo-r8-june-20",
       "level": "normal",
-      "summary": "「令和8年度本巣市水道事業会計補正予算（第1号）について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議案第50号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "body": "「令和8年度本巣市水道事業会計補正予算（第1号）について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議案第50号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf"
+      "summary": "「令和8年度郡上市病院事業会計補正予算（第1号）について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第73号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和8年度郡上市病院事業会計補正予算（第1号）について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第73号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-dec-09",
+      "bill_id": "gujo-r8-june-21",
       "level": "normal",
-      "summary": "「令和8年度本巣市下水道事業会計補正予算（第1号）について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議案第51号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "body": "「令和8年度本巣市下水道事業会計補正予算（第1号）について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議案第51号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf"
+      "summary": "「工事請負契約の締結について（郡上偕楽園特別養護棟建設（電気設備）工事）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第74号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「工事請負契約の締結について（郡上偕楽園特別養護棟建設（電気設備）工事）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第74号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-dec-10",
+      "bill_id": "gujo-r8-june-22",
       "level": "normal",
-      "summary": "「議員派遣について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議員派遣についてとして掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "body": "「議員派遣について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に議員派遣についてとして掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf"
+      "summary": "「工事請負契約の締結について（郡上偕楽園特別養護棟建設（機械設備）工事）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第75号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「工事請負契約の締結について（郡上偕楽園特別養護棟建設（機械設備）工事）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第75号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
     },
     {
-      "bill_id": "motosu-r8-dec-11",
+      "bill_id": "gujo-r8-june-23",
       "level": "normal",
-      "summary": "「本巣市議会の個人情報保護に関する条例の一部を改正する条例について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に発議第3号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "body": "「本巣市議会の個人情報保護に関する条例の一部を改正する条例について」は、令和8年第4回本巣市議会定例会（12月定例会）の公式資料に発議第3号として掲載されています。結果は「原案可決」です。公式資料（本巣市公式ホームページ）に基づきます。議員別賛否を載せる議会だより12月定例会号は未発行です。",
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3287/r8.12_singikekka.pdf"
+      "summary": "「工事請負契約の締結について（郡上偕楽園特別養護棟建設（建築）工事）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第76号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「工事請負契約の締結について（郡上偕楽園特別養護棟建設（建築）工事）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第76号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-june-24",
+      "level": "normal",
+      "summary": "「物品売買契約の締結について（高規格救急自動車購入）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第77号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「物品売買契約の締結について（高規格救急自動車購入）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第77号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-june-25",
+      "level": "normal",
+      "summary": "「物品売買契約の締結について（建設機械（雪寒機械）購入）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第78号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「物品売買契約の締結について（建設機械（雪寒機械）購入）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第78号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-june-26",
+      "level": "normal",
+      "summary": "「物品売買契約の締結について（学習者用タブレット端末機器購入）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第79号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「物品売買契約の締結について（学習者用タブレット端末機器購入）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第79号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-june-27",
+      "level": "normal",
+      "summary": "「市道路線の廃止について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第80号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「市道路線の廃止について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議案第80号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-june-28",
+      "level": "normal",
+      "summary": "「令和7年度郡上市一般会計繰越明許費繰越計算書の報告について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に報告第3号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和7年度郡上市一般会計繰越明許費繰越計算書の報告について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に報告第3号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-june-29",
+      "level": "normal",
+      "summary": "「令和7年度郡上市水道事業会計予算繰越計算書の報告について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に報告第4号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和7年度郡上市水道事業会計予算繰越計算書の報告について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に報告第4号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-june-30",
+      "level": "normal",
+      "summary": "「令和7年度郡上市下水道事業会計予算繰越計算書の報告について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に報告第5号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和7年度郡上市下水道事業会計予算繰越計算書の報告について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に報告第5号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-june-31",
+      "level": "normal",
+      "summary": "「専決処分の報告について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に報告第6号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「専決処分の報告について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に報告第6号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-june-32",
+      "level": "normal",
+      "summary": "「諸般の報告について（議員派遣の報告）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議報告第10号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「諸般の報告について（議員派遣の報告）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議報告第10号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-june-33",
+      "level": "normal",
+      "summary": "「諸般の報告について（例月出納検査の結果）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議報告第11号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「諸般の報告について（例月出納検査の結果）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議報告第11号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-june-34",
+      "level": "normal",
+      "summary": "「健康保険法等改定に係る過重な患者負担の軽減を求める意見書提出を求める請願書について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に請願第2号として掲載されています。結果は「原案不採択・賛成少数」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「健康保険法等改定に係る過重な患者負担の軽減を求める意見書提出を求める請願書について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に請願第2号として掲載されています。結果は「原案不採択・賛成少数」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-june-35",
+      "level": "normal",
+      "summary": "「議会活動を高めるための特別委員会の設置について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議発第5号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「議会活動を高めるための特別委員会の設置について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議発第5号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-june-36",
+      "level": "normal",
+      "summary": "「議員派遣について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議発第6号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「議員派遣について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議発第6号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-june-37",
+      "level": "normal",
+      "summary": "「閉会中の継続審査の申し出について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議発第7号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「閉会中の継続審査の申し出について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議発第7号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-june-38",
+      "level": "normal",
+      "summary": "「議会活動を高めるための特別委員会委員の選任について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議選任第6号として掲載されています。結果は「選任」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「議会活動を高めるための特別委員会委員の選任について」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議選任第6号として掲載されています。結果は「選任」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-june-39",
+      "level": "normal",
+      "summary": "「諸般の報告について（委員派遣の承認）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議報告第12号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「諸般の報告について（委員派遣の承認）」は、令和8年第4回郡上市議会定例会（6月）の公式資料に議報告第12号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/20a48a74f95698ae88da5ee77e154560b46586b1.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-01",
+      "level": "normal",
+      "summary": "「郡上市印鑑条例の一部を改正する条例について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第81号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市印鑑条例の一部を改正する条例について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第81号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-02",
+      "level": "normal",
+      "summary": "「郡上市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第82号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第82号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-03",
+      "level": "normal",
+      "summary": "「郡上市景観条例の一部を改正する条例について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第83号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市景観条例の一部を改正する条例について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第83号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-04",
+      "level": "normal",
+      "summary": "「郡上市社会教育施設設置条例の一部を改正する条例について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第84号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上市社会教育施設設置条例の一部を改正する条例について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第84号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-05",
+      "level": "normal",
+      "summary": "「令和7年度郡上市一般会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第85号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和7年度郡上市一般会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第85号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-06",
+      "level": "normal",
+      "summary": "「令和7年度郡上市国民健康保険特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第86号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和7年度郡上市国民健康保険特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第86号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-07",
+      "level": "normal",
+      "summary": "「令和7年度郡上市介護保険特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第87号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和7年度郡上市介護保険特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第87号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-08",
+      "level": "normal",
+      "summary": "「令和7年度郡上市介護サービス事業特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第88号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和7年度郡上市介護サービス事業特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第88号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-09",
+      "level": "normal",
+      "summary": "「令和7年度郡上市駐車場事業特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第89号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和7年度郡上市駐車場事業特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第89号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-10",
+      "level": "normal",
+      "summary": "「令和7年度郡上市青少年育英奨学資金貸付特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第90号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和7年度郡上市青少年育英奨学資金貸付特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第90号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-11",
+      "level": "normal",
+      "summary": "「令和7年度郡上市鉄道経営対策事業基金特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第91号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和7年度郡上市鉄道経営対策事業基金特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第91号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-12",
+      "level": "normal",
+      "summary": "「令和7年度郡上市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第92号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和7年度郡上市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第92号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-13",
+      "level": "normal",
+      "summary": "「令和7年度郡上市小水力発電事業特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第93号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和7年度郡上市小水力発電事業特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第93号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-14",
+      "level": "normal",
+      "summary": "「令和7年度郡上市財産区特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第94号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和7年度郡上市財産区特別会計歳入歳出決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第94号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-15",
+      "level": "normal",
+      "summary": "「令和7年度郡上市水道事業会計利益の処分及び決算の認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第95号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和7年度郡上市水道事業会計利益の処分及び決算の認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第95号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-16",
+      "level": "normal",
+      "summary": "「令和7年度郡上市下水道事業会計利益の処分及び決算の認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第96号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和7年度郡上市下水道事業会計利益の処分及び決算の認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第96号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-17",
+      "level": "normal",
+      "summary": "「令和7年度郡上市病院事業会計決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第97号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和7年度郡上市病院事業会計決算認定について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第97号として掲載されています。結果は「原案認定・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-18",
+      "level": "normal",
+      "summary": "「令和8年度郡上市一般会計補正予算（第2号）について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第98号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和8年度郡上市一般会計補正予算（第2号）について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第98号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-19",
+      "level": "normal",
+      "summary": "「令和8年度郡上市国民健康保険特別会計補正予算（第2号）について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第99号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和8年度郡上市国民健康保険特別会計補正予算（第2号）について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第99号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-20",
+      "level": "normal",
+      "summary": "「令和8年度郡上市介護保険特別会計補正予算（第1号）について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第100号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和8年度郡上市介護保険特別会計補正予算（第1号）について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第100号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-21",
+      "level": "normal",
+      "summary": "「令和8年度郡上市財産区特別会計補正予算（第1号）について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第101号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和8年度郡上市財産区特別会計補正予算（第1号）について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第101号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-22",
+      "level": "normal",
+      "summary": "「令和8年度郡上市病院事業会計補正予算（第2号）について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第102号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和8年度郡上市病院事業会計補正予算（第2号）について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第102号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-23",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（郡上偕楽園養護棟建設（建築）工事）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第103号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「工事請負契約の締結について（郡上偕楽園養護棟建設（建築）工事）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第103号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-24",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（郡上偕楽園養護棟建設（機械設備）工事）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第104号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「工事請負契約の締結について（郡上偕楽園養護棟建設（機械設備）工事）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第104号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-25",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（美並地域統合小学校 校舎新築（建築）工事）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第105号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「工事請負契約の締結について（美並地域統合小学校 校舎新築（建築）工事）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第105号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-26",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（美並地域統合小学校 校舎新築（電気設備）工事）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第106号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「工事請負契約の締結について（美並地域統合小学校 校舎新築（電気設備）工事）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第106号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-27",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（美並地域統合小学校 校舎新築（機械設備）工事）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第107号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「工事請負契約の締結について（美並地域統合小学校 校舎新築（機械設備）工事）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第107号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-28",
+      "level": "normal",
+      "summary": "「物品売買契約の締結について（指導者用タブレット端末購入）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第108号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「物品売買契約の締結について（指導者用タブレット端末購入）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議案第108号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-29",
+      "level": "normal",
+      "summary": "「一般財団法人郡上八幡産業振興公社の経営状況の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第7号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「一般財団法人郡上八幡産業振興公社の経営状況の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第7号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-30",
+      "level": "normal",
+      "summary": "「郡上大和総合開発株式会社の経営状況の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第8号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「郡上大和総合開発株式会社の経営状況の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第8号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-31",
+      "level": "normal",
+      "summary": "「株式会社伊野原の郷の経営状況の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第9号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「株式会社伊野原の郷の経営状況の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第9号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-32",
+      "level": "normal",
+      "summary": "「有限会社阿弥陀ヶ滝観光の経営状況の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第10号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「有限会社阿弥陀ヶ滝観光の経営状況の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第10号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-33",
+      "level": "normal",
+      "summary": "「株式会社ネーブルみなみの経営状況の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第11号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「株式会社ネーブルみなみの経営状況の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第11号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-34",
+      "level": "normal",
+      "summary": "「株式会社郡上エネルギーソリューションの経営状況の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第12号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「株式会社郡上エネルギーソリューションの経営状況の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第12号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-35",
+      "level": "normal",
+      "summary": "「令和7年度郡上市の財政健全化判断比率等の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第13号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「令和7年度郡上市の財政健全化判断比率等の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第13号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-36",
+      "level": "normal",
+      "summary": "「放棄した債権の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第14号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「放棄した債権の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第14号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-37",
+      "level": "normal",
+      "summary": "「専決処分の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第15号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「専決処分の報告について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に報告第15号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-38",
+      "level": "normal",
+      "summary": "「諸般の報告について（議員派遣の報告）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議報告第13号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「諸般の報告について（議員派遣の報告）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議報告第13号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-39",
+      "level": "normal",
+      "summary": "「諸般の報告について（例月出納検査の結果）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議報告第14号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「諸般の報告について（例月出納検査の結果）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議報告第14号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-40",
+      "level": "normal",
+      "summary": "「中間報告について（産業建設常任委員会、文教民生常任委員会の行政視察報告）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議報告第15号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「中間報告について（産業建設常任委員会、文教民生常任委員会の行政視察報告）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議報告第15号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-41",
+      "level": "normal",
+      "summary": "「諸般の報告について（委員派遣の承認）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議報告第16号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「諸般の報告について（委員派遣の承認）」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議報告第16号として掲載されています。結果は「報告」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-42",
+      "level": "normal",
+      "summary": "「国に対し非核三原則の堅持を求める意見書提出に係る請願について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に請願第3号として掲載されています。結果は「原案不採択・賛成少数」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「国に対し非核三原則の堅持を求める意見書提出に係る請願について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に請願第3号として掲載されています。結果は「原案不採択・賛成少数」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-43",
+      "level": "normal",
+      "summary": "「観光客の冬季安全対策を求める意見書について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議発第8号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「観光客の冬季安全対策を求める意見書について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議発第8号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-44",
+      "level": "normal",
+      "summary": "「議員派遣について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議発第9号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「議員派遣について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議発第9号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
+    },
+    {
+      "bill_id": "gujo-r8-september-45",
+      "level": "normal",
+      "summary": "「閉会中の継続審査の申し出について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議発第10号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "body": "「閉会中の継続審査の申し出について」は、令和8年第5回郡上市議会定例会（9月）の公式資料に議発第10号として掲載されています。結果は「原案可決・全会一致」です。公式資料（郡上市公式ホームページ）に基づきます。郡上市議会は議員別採決結果一覧表を公表しています（4月臨時会で確認）。",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/57cbc02d9df3d2d3f132b6ff181e6bf08c8208aa.pdf"
     }
   ],
   "general_questions": [
     {
-      "session_id": "r8-june",
-      "member_name": "翠昭博",
-      "faction": "無所属",
+      "session_id": "r8-september",
+      "member_name": "原喜与美",
+      "faction": null,
       "topics": [
-        "将来の東海環状自動車道の全線開通を見越した企業誘致に伴う用地確保に向けた取り組みについて",
-        "自転車通行空間確保に向けた取り組みについて",
-        "令和7年度末財政事情の公表について",
-        "ふるさと住民登録制度の構築について",
-        "災害対策基本法等の一部改正について"
+        "地域消防団の今後のあり方は",
+        "地域計画の策定結果と実践状況は"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3122/r8_2kai_ippan.pdf",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/2e273b1bf1e0151d2399123e28df0dc1674c3aac.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-june",
-      "member_name": "髙橋知子",
-      "faction": "無所属",
+      "session_id": "r8-september",
+      "member_name": "みずのまり",
+      "faction": null,
       "topics": [
-        "今の子どもたちが求める学校について",
-        "もとまるパークの安全管理について",
-        "もとまるパークの指定管理料の透明性と還元について"
+        "ふるさと納税の現状と課題について",
+        "ふるさと住民登録制度と今後の展望について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3122/r8_2kai_ippan.pdf",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/2e273b1bf1e0151d2399123e28df0dc1674c3aac.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-june",
-      "member_name": "飯尾龍也",
-      "faction": "無所属",
+      "session_id": "r8-september",
+      "member_name": "長岡文男",
+      "faction": null,
       "topics": [
-        "下水道事業について",
-        "部活動の地域展開について",
-        "本市の農業について"
+        "地域公共交通の再構築について",
+        "人口減少時代の行政運営の転換について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3122/r8_2kai_ippan.pdf",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/2e273b1bf1e0151d2399123e28df0dc1674c3aac.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-june",
-      "member_name": "片岡孝一",
-      "faction": "無所属",
+      "session_id": "r8-september",
+      "member_name": "和田樹典",
+      "faction": null,
       "topics": [
-        "自治会の現状と自治会に対する支援について",
-        "人と人のつながりを大切にし、持続可能なまちづくりについて",
-        "市民の安全確保について"
+        "お城山一帯の整備について",
+        "郡上八幡城の入場料の適正化について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3122/r8_2kai_ippan.pdf",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/2e273b1bf1e0151d2399123e28df0dc1674c3aac.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-june",
-      "member_name": "髙橋時男",
-      "faction": "本巣自由の会",
+      "session_id": "r8-september",
+      "member_name": "本田教治",
+      "faction": null,
       "topics": [
-        "防災会議における女性委員について",
-        "インターンシップ（職場体験）型採用試験の導入について"
+        "避難所における障がい者への対応について",
+        "電子投票について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3122/r8_2kai_ippan.pdf",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/2e273b1bf1e0151d2399123e28df0dc1674c3aac.pdf",
       "sort_order": 5
     },
     {
-      "session_id": "r8-june",
-      "member_name": "澤村均",
-      "faction": "無所属",
+      "session_id": "r8-september",
+      "member_name": "有井弥生",
+      "faction": null,
       "topics": [
-        "市の遊休施設の財産処分について",
-        "観光資源について",
-        "もとまるパーク周辺の安全対策について",
-        "緊急通報体制支援事業について"
+        "地域での高校の存在意義と魅力化について",
+        "おひとりさまが安心して暮らせるまちへ"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3122/r8_2kai_ippan.pdf",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/2e273b1bf1e0151d2399123e28df0dc1674c3aac.pdf",
       "sort_order": 6
     },
     {
-      "session_id": "r8-june",
-      "member_name": "髙橋勇樹",
-      "faction": "無所属",
+      "session_id": "r8-september",
+      "member_name": "野田かつひこ",
+      "faction": null,
       "topics": [
-        "生成AIの活用について",
-        "教育環境の暑さ対策について"
+        "学校給食費の物価変動への対応は",
+        "個人情報保護と情報提供の整合性は"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3122/r8_2kai_ippan.pdf",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/2e273b1bf1e0151d2399123e28df0dc1674c3aac.pdf",
       "sort_order": 7
     },
     {
-      "session_id": "r8-june",
-      "member_name": "髙田浩視",
-      "faction": "本巣自由の会",
+      "session_id": "r8-september",
+      "member_name": "清水敏夫",
+      "faction": null,
       "topics": [
-        "重層的支援体制の現状について",
-        "SNSの活用による市政の活性化について",
-        "DX推進の進捗について"
+        "大規模面積自治体の連携で全国サミットを",
+        "R9年度予算編成の歳入について",
+        "廃業された観光宿泊施設に市の対応は"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3122/r8_2kai_ippan.pdf",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/2e273b1bf1e0151d2399123e28df0dc1674c3aac.pdf",
       "sort_order": 8
     },
     {
-      "session_id": "r8-june",
-      "member_name": "河村志信",
-      "faction": "無所属",
+      "session_id": "r8-september",
+      "member_name": "蓑島正人",
+      "faction": null,
       "topics": [
-        "本市における公共交通の今後のあり方について",
-        "本市におけるバス等による送迎の実態について",
-        "本市の新たな観光資源としての席田用水について",
-        "夏場の通学時における熱中症対策について"
+        "生活道路の自動車法定速度の引下げ注意点は",
+        "岐阜県の電子投票導入への条例制定について",
+        "夏休みに楽しみな夏のプールはどうなるか"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3122/r8_2kai_ippan.pdf",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/2e273b1bf1e0151d2399123e28df0dc1674c3aac.pdf",
       "sort_order": 9
     },
     {
-      "session_id": "r8-june",
-      "member_name": "鍔本規之",
+      "session_id": "r8-september",
+      "member_name": "田代まさよ",
       "faction": null,
       "topics": [
-        "10年後を見据えた持続可能なまちづくりについて"
+        "県北西部地域医療センターについて",
+        "災害関連死について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3122/r8_2kai_ippan.pdf",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/2e273b1bf1e0151d2399123e28df0dc1674c3aac.pdf",
       "sort_order": 10
     },
     {
-      "session_id": "r8-june",
-      "member_name": "坂下裕久",
-      "faction": "無所属",
+      "session_id": "r8-september",
+      "member_name": "森藤文男",
+      "faction": null,
       "topics": [
-        "本市における熊の出没対策について",
-        "所有者不明森林の森林管理について"
+        "中学生の自転車通学について",
+        "郡上市清流長良川等保全条例と鮎について",
+        "インフラツーリズムについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3122/r8_2kai_ippan.pdf",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/2e273b1bf1e0151d2399123e28df0dc1674c3aac.pdf",
       "sort_order": 11
     },
     {
-      "session_id": "r8-june",
-      "member_name": "堀田靖則",
-      "faction": "無所属",
+      "session_id": "r8-september",
+      "member_name": "大坪隆成",
+      "faction": null,
       "topics": [
-        "中東情勢の影響について",
-        "エネルギー関係について",
-        "令和8年度予算について",
-        "アーバンスポーツを核とした街づくりについて",
-        "PFASについて"
+        "人口減少下の福祉・医療提供体制",
+        "人口減少を前提とした市政運営"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3122/r8_2kai_ippan.pdf",
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/2e273b1bf1e0151d2399123e28df0dc1674c3aac.pdf",
       "sort_order": 12
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "髙橋知子",
-      "faction": "無所属",
-      "topics": [
-        "令和8年熊本地震について",
-        "空き家に関わる様々な問題について",
-        "遊休農地や道路わきの雑草について",
-        "デジタル教科書について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3199/r8_3kai_ippansitumon.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "飯尾龍也",
-      "faction": "無所属",
-      "topics": [
-        "市内墓地について",
-        "主体的なまちづくりの醸成について",
-        "投票率向上について",
-        "木曽川水系連絡導水路事業について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3199/r8_3kai_ippansitumon.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "片岡孝一",
-      "faction": "無所属",
-      "topics": [
-        "本巣市の農業の現状と支援について",
-        "障がい者就労支援と親亡き後の安心を支える体制について",
-        "消防団活動の今後の方向性について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3199/r8_3kai_ippansitumon.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "髙橋時男",
-      "faction": "本巣自由の会",
-      "topics": [
-        "遊休資産の有効活用について",
-        "市営住宅の現状と課題について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3199/r8_3kai_ippansitumon.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "澤村均",
-      "faction": "無所属",
-      "topics": [
-        "感震装置について",
-        "災害時の避難場所の備蓄について",
-        "市保有のソーラー発電と電気自動車について",
-        "政田川の拡幅及び浚渫工事について",
-        "犀川南部のオオカナダモの大繫茂について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3199/r8_3kai_ippansitumon.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "髙田浩視",
-      "faction": "本巣自由の会",
-      "topics": [
-        "データセンター等の戦略的企業誘致について",
-        "金利の上昇による財政への影響について",
-        "国の重要施策への職員派遣推進と人材育成について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3199/r8_3kai_ippansitumon.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "河村志信",
-      "faction": "無所属",
-      "topics": [
-        "災害時の避難のあり方について",
-        "子どもとSNSについて",
-        "若い世代、次の世代に選ばれる町へ"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3199/r8_3kai_ippansitumon.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "鍔本規之",
+      "session_id": "r8-september",
+      "member_name": "山田智志",
       "faction": null,
       "topics": [
-        "本巣市のまちづくりについて"
+        "地球温暖化対策推進法に基づいた取組状況",
+        "子供の居場所づくり支援事業について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3199/r8_3kai_ippansitumon.pdf",
-      "sort_order": 8
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/2e273b1bf1e0151d2399123e28df0dc1674c3aac.pdf",
+      "sort_order": 13
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "坂下裕久",
-      "faction": "無所属",
+      "session_id": "r8-september",
+      "member_name": "北山浩樹",
+      "faction": null,
       "topics": [
-        "使用されていない施設の営利団体への活用について",
-        "本巣市版フィルムコミッションの検討について",
-        "スポーツ振興事業の創出について"
+        "中部縦貫道開通と白鳥IC周辺整備・再編"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3199/r8_3kai_ippansitumon.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "堀田靖則",
-      "faction": "無所属",
-      "topics": [
-        "下水道の採算について",
-        "ゴミ処理について",
-        "根尾谷淡墨桜浪漫ウオーク事業について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3199/r8_3kai_ippansitumon.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "翠昭博",
-      "faction": "無所属",
-      "topics": [
-        "将来の道路管理のあり方について",
-        "本巣ICへのアクセス道路の整備について",
-        "樽見鉄道の存続について",
-        "市内にある施設を有効活用する事について",
-        "防災士会が今年6月に設立された事について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3199/r8_3kai_ippansitumon.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "飯尾龍也",
-      "faction": "無所属",
-      "topics": [
-        "下水道事業について",
-        "日本版DBSについて",
-        "中山間・人口減少地域の介護サービスについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3266/r8dai4ippansitumon.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "片岡孝一",
-      "faction": "無所属",
-      "topics": [
-        "農作物被害を防ぎ、本市の農業を活性化するための取り組みについて",
-        "本市を活性化するための子育て支援の取り組みについて",
-        "高齢者を元気にする取り組みについて",
-        "助け合いのできる地域や災害に強いまちづくりの本市の取り組みについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3266/r8dai4ippansitumon.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "澤村均",
-      "faction": "無所属",
-      "topics": [
-        "内水氾濫の対策について",
-        "防災庁発足に伴う市の対応について",
-        "本巣市の自然環境について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3266/r8dai4ippansitumon.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "髙橋勇樹",
-      "faction": "無所属",
-      "topics": [
-        "外山エリア（外山小学校区）の将来ビジョンについて",
-        "カスタマーハラスメントへの対応について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3266/r8dai4ippansitumon.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "今枝和子",
-      "faction": "無所属",
-      "topics": [
-        "「手話言語条例」制定後の取り組みについて",
-        "水害対策について",
-        "医療的ケア児支援法の改正を踏まえた地域支援体制について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3266/r8dai4ippansitumon.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "髙田浩視",
-      "faction": "本巣自由の会",
-      "topics": [
-        "増加する雨水被害の対策の現状認識と今後の対策について",
-        "人口流出対策について",
-        "行財政改革に向けた現場へのDX導入について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3266/r8dai4ippansitumon.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "河村志信",
-      "faction": "無所属",
-      "topics": [
-        "ふるさと住民登録制度について",
-        "本市への地域通貨導入について",
-        "「木曽川水系連絡導水路事業」計画について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3266/r8dai4ippansitumon.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "坂下裕久",
-      "faction": "無所属",
-      "topics": [
-        "クビアカツヤカミキリによる樹木被害への対策について",
-        "特定地域サービス制度を活用した中山間地域の介護サービスの確保について",
-        "本市の林業労働力の現状と今後の対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3266/r8dai4ippansitumon.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "堀田靖則",
-      "faction": "無所属",
-      "topics": [
-        "市内道路の愛称について",
-        "道の駅構想について",
-        "企業誘致について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3266/r8dai4ippansitumon.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "翠昭博",
-      "faction": "無所属",
-      "topics": [
-        "本巣市こどもの権利条例について",
-        "旧真正分庁舎の更なる活用について",
-        "健康寿命を伸ばす取組と効果について",
-        "児童など通学路の安全対策について",
-        "橋梁長寿命修繕計画について",
-        "企業版ふるさと納税制度の活用促進について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3266/r8dai4ippansitumon.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "髙橋知子",
-      "faction": "無所属",
-      "topics": [
-        "チャンスを生かす本巣市の広報活動について",
-        "性教育とプレコンセプションケアについて",
-        "産後ケアのユニバーサル化と女性活躍について",
-        "多面的機能支払交付金の使用用途について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3266/r8dai4ippansitumon.pdf",
-      "sort_order": 11
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/2e273b1bf1e0151d2399123e28df0dc1674c3aac.pdf",
+      "sort_order": 14
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "坂下裕久",
+      "name": "北山浩樹",
       "role": null,
-      "faction": "無所属",
-      "source_url": "https://www.city.motosu.lg.jp/0000000363.html"
+      "faction": null,
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf"
     },
     {
       "seat_number": 2,
-      "name": "堀田靖則",
+      "name": "大坪隆成",
       "role": null,
-      "faction": "無所属",
-      "source_url": "https://www.city.motosu.lg.jp/0000000363.html"
+      "faction": null,
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf"
     },
     {
       "seat_number": 3,
-      "name": "翠昭博",
+      "name": "有井弥生",
       "role": null,
-      "faction": "無所属",
-      "source_url": "https://www.city.motosu.lg.jp/0000000363.html"
+      "faction": null,
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf"
     },
     {
       "seat_number": 4,
-      "name": "髙橋知子",
+      "name": "和田樹典",
       "role": null,
-      "faction": "無所属",
-      "source_url": "https://www.city.motosu.lg.jp/0000000363.html"
+      "faction": null,
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf"
     },
     {
       "seat_number": 5,
-      "name": "瀬川照司",
+      "name": "みずのまり",
       "role": null,
-      "faction": "無所属",
-      "source_url": "https://www.city.motosu.lg.jp/0000000363.html"
+      "faction": null,
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf"
     },
     {
       "seat_number": 6,
-      "name": "飯尾龍也",
+      "name": "蓑島正人",
       "role": null,
-      "faction": "無所属",
-      "source_url": "https://www.city.motosu.lg.jp/0000000363.html"
+      "faction": null,
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf"
     },
     {
       "seat_number": 7,
-      "name": "片岡孝一",
+      "name": "池田源則",
       "role": null,
-      "faction": "無所属",
-      "source_url": "https://www.city.motosu.lg.jp/0000000363.html"
+      "faction": null,
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf"
     },
     {
       "seat_number": 8,
-      "name": "髙橋時男",
-      "role": "副議長",
-      "faction": "本巣自由の会",
-      "source_url": "https://www.city.motosu.lg.jp/0000000363.html"
+      "name": "池戸郁夫",
+      "role": "監査委員",
+      "faction": null,
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf"
     },
     {
       "seat_number": 9,
-      "name": "澤村均",
+      "name": "山田智志",
       "role": null,
-      "faction": "無所属",
-      "source_url": "https://www.city.motosu.lg.jp/0000000363.html"
+      "faction": null,
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf"
     },
     {
       "seat_number": 10,
-      "name": "髙橋勇樹",
+      "name": "本田教治",
       "role": null,
-      "faction": "無所属",
-      "source_url": "https://www.city.motosu.lg.jp/0000000363.html"
+      "faction": null,
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf"
     },
     {
       "seat_number": 11,
-      "name": "今枝和子",
-      "role": null,
-      "faction": "無所属",
-      "source_url": "https://www.city.motosu.lg.jp/0000000363.html"
+      "name": "長岡文男",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf"
     },
     {
       "seat_number": 12,
-      "name": "髙田浩視",
+      "name": "田代まさよ",
       "role": null,
-      "faction": "本巣自由の会",
-      "source_url": "https://www.city.motosu.lg.jp/0000000363.html"
+      "faction": null,
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf"
     },
     {
       "seat_number": 13,
-      "name": "河村志信",
-      "role": null,
-      "faction": "無所属",
-      "source_url": "https://www.city.motosu.lg.jp/0000000363.html"
+      "name": "田中義久",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf"
     },
     {
       "seat_number": 15,
-      "name": "臼井悦子",
-      "role": "議長",
-      "faction": "無所属",
-      "source_url": "https://www.city.motosu.lg.jp/0000000363.html"
+      "name": "森藤文男",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf"
     },
     {
       "seat_number": 16,
-      "name": "大西德三郎",
+      "name": "原喜与美",
       "role": null,
-      "faction": "本巣自由の会",
-      "source_url": "https://www.city.motosu.lg.jp/0000000363.html"
+      "faction": null,
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf"
+    },
+    {
+      "seat_number": 17,
+      "name": "野田かつひこ",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf"
+    },
+    {
+      "seat_number": 18,
+      "name": "清水敏夫",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf"
     }
   ]
 }
