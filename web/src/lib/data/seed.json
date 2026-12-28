@@ -1,2033 +1,1896 @@
 {
- "sessions": [
-  {
-   "id": "r8-june",
-   "name": "令和8年第3回瑞浪市議会（6月定例会）",
-   "kind": "定例会",
-   "starts_on": "2026-06-02",
-   "ends_on": "2026-06-30",
-   "status": "held",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "sort_order": 1,
-   "summary": "令和8年度の流れ：6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。6月定例会は6月2日に人事案件等を議決し、6月25日・26日に一般質問、6月30日に閉会しました。専決処分3件・議案32件の計35件を収録し、原案承認・原案同意・原案可決となりました。一般質問は11人が行い、答弁要旨は議会広報紙『みずなみ議会ちゃんねる。』No.76（令和8年8月1日号）に基づきます。議員別賛否は公式サイトで公表されていません。"
-  },
-  {
-   "id": "r8-september",
-   "name": "令和8年第4回瑞浪市議会（9月定例会）",
-   "kind": "定例会",
-   "starts_on": "2026-09-02",
-   "ends_on": "2026-10-02",
-   "status": "held",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "sort_order": 2,
-   "summary": "9月2日から10月2日まで開催。専決処分1件・議案23件・決算認定7件・請願1件の計32件を収録しました。令和7年度決算7件は原案認定、請願第1号「日本政府に非核三原則の堅持を求める意見書」の提出を求める請願書は賛成少数で不採択となりました。一般質問は8人が行い、答弁要旨は議会広報紙『みずなみ議会ちゃんねる。』No.77（令和8年11月1日号）に基づきます。議員別賛否は公式サイトで公表されていません。"
-  },
-  {
-   "id": "r8-december",
-   "name": "令和8年第5回瑞浪市議会（12月定例会）",
-   "kind": "定例会",
-   "starts_on": "2026-11-25",
-   "ends_on": "2026-12-18",
-   "status": "held",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf",
-   "sort_order": 3,
-   "summary": "11月25日から12月18日まで開催。公式の議案予定表に掲載された議案16件（条例5件・人事1件・その他6件・予算4件）を収録しています。議決結果一覧は2026年12月28日時点で公式サイトに未公表（議決結果ページの最新は9月定例会分、更新日令和8年10月5日）のため、各議案の結果は「結果は公式サイトで未公表」としています。一般質問は10人が通告し、12月定例会分を載せた議会広報紙は未発行（最新はNo.77、令和8年11月1日号）のため、通告段階として掲載しています。議員別賛否は公式サイトで公表されていません。"
-  },
-  {
-   "id": "r9-march",
-   "name": "令和9年3月定例会",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "source_url": "https://www.city.mizunami.lg.jp/shigikai/index.html",
-   "sort_order": 4,
-   "summary": "開催予定です。公式サイトの市議会ページには令和8年12月定例会までが掲載されており、令和9年3月定例会の日程・議案・質問者は未公表です。"
-  }
- ],
- "bills": [
-  {
-   "id": "mizunami-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "承第1号",
-   "kind": "専決処分",
-   "title": "専決処分の承認について（令和7年度専第8号　瑞浪市税条例の一部を改正する条例の制定について）",
-   "result": "原案承認",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "mizunami-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "承第2号",
-   "kind": "専決処分",
-   "title": "専決処分の承認について（令和7年度専第9号　瑞浪市都市計画税条例の一部を改正する条例の制定について）",
-   "result": "原案承認",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "mizunami-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "承第3号",
-   "kind": "専決処分",
-   "title": "専決処分の承認について（令和7年度専第10号　瑞浪市地方活力向上地域における瑞浪市固定資産税の課税免除及び不均一課税に関する条例の一部を改正する条例の制定について）",
-   "result": "原案承認",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "mizunami-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "議第37号",
-   "kind": "議案",
-   "title": "瑞浪市市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "mizunami-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "議第38号",
-   "kind": "議案",
-   "title": "瑞浪市税条例の一部を改正する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "mizunami-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "議第39号",
-   "kind": "議案",
-   "title": "瑞浪市手数料条例の一部を改正する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "mizunami-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "議第40号",
-   "kind": "議案",
-   "title": "瑞浪市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "mizunami-r8-june-08",
-   "session_id": "r8-june",
-   "number_label": "議第41号",
-   "kind": "議案",
-   "title": "瑞浪市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "mizunami-r8-june-09",
-   "session_id": "r8-june",
-   "number_label": "議第42号",
-   "kind": "議案",
-   "title": "瑞浪市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "mizunami-r8-june-10",
-   "session_id": "r8-june",
-   "number_label": "議第43号",
-   "kind": "議案",
-   "title": "瑞浪市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "mizunami-r8-june-11",
-   "session_id": "r8-june",
-   "number_label": "議第44号",
-   "kind": "議案",
-   "title": "瑞浪市消防団員等公務災害補償条例の一部を改正する条例の策定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "mizunami-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "議第45号",
-   "kind": "議案",
-   "title": "瑞浪市監査委員条例の一部を改正する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "mizunami-r8-june-13",
-   "session_id": "r8-june",
-   "number_label": "議第46号",
-   "kind": "議案",
-   "title": "瑞浪市農業委員会の委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "mizunami-r8-june-14",
-   "session_id": "r8-june",
-   "number_label": "議第47号",
-   "kind": "議案",
-   "title": "瑞浪市農業委員会の委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "mizunami-r8-june-15",
-   "session_id": "r8-june",
-   "number_label": "議第48号",
-   "kind": "議案",
-   "title": "瑞浪市農業委員会の委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "mizunami-r8-june-16",
-   "session_id": "r8-june",
-   "number_label": "議第49号",
-   "kind": "議案",
-   "title": "瑞浪市農業委員会の委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "mizunami-r8-june-17",
-   "session_id": "r8-june",
-   "number_label": "議第50号",
-   "kind": "議案",
-   "title": "瑞浪市農業委員会の委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "mizunami-r8-june-18",
-   "session_id": "r8-june",
-   "number_label": "議第51号",
-   "kind": "議案",
-   "title": "瑞浪市農業委員会の委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "mizunami-r8-june-19",
-   "session_id": "r8-june",
-   "number_label": "議第52号",
-   "kind": "議案",
-   "title": "瑞浪市農業委員会の委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "mizunami-r8-june-20",
-   "session_id": "r8-june",
-   "number_label": "議第53号",
-   "kind": "議案",
-   "title": "瑞浪市農業委員会の委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "mizunami-r8-june-21",
-   "session_id": "r8-june",
-   "number_label": "議第54号",
-   "kind": "議案",
-   "title": "瑞浪市農業委員会の委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "mizunami-r8-june-22",
-   "session_id": "r8-june",
-   "number_label": "議第55号",
-   "kind": "議案",
-   "title": "瑞浪市農業委員会の委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "mizunami-r8-june-23",
-   "session_id": "r8-june",
-   "number_label": "議第56号",
-   "kind": "議案",
-   "title": "瑞浪市農業委員会の委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "mizunami-r8-june-24",
-   "session_id": "r8-june",
-   "number_label": "議第57号",
-   "kind": "議案",
-   "title": "瑞浪市農業委員会の委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "mizunami-r8-june-25",
-   "session_id": "r8-june",
-   "number_label": "議第58号",
-   "kind": "議案",
-   "title": "瑞浪市農業委員会の委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "mizunami-r8-june-26",
-   "session_id": "r8-june",
-   "number_label": "議第59号",
-   "kind": "議案",
-   "title": "瑞浪市農業委員会の委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "mizunami-r8-june-27",
-   "session_id": "r8-june",
-   "number_label": "議第60号",
-   "kind": "議案",
-   "title": "市道路線の廃止について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "mizunami-r8-june-28",
-   "session_id": "r8-june",
-   "number_label": "議第61号",
-   "kind": "議案",
-   "title": "市道路線の廃止について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "mizunami-r8-june-29",
-   "session_id": "r8-june",
-   "number_label": "議第62号",
-   "kind": "議案",
-   "title": "市道路線の認定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "mizunami-r8-june-30",
-   "session_id": "r8-june",
-   "number_label": "議第63号",
-   "kind": "議案",
-   "title": "市道路線の認定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "mizunami-r8-june-31",
-   "session_id": "r8-june",
-   "number_label": "議第64号",
-   "kind": "議案",
-   "title": "市道路線の認定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 31
-  },
-  {
-   "id": "mizunami-r8-june-32",
-   "session_id": "r8-june",
-   "number_label": "議第65号",
-   "kind": "議案",
-   "title": "令和8年度瑞浪市一般会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 32
-  },
-  {
-   "id": "mizunami-r8-june-33",
-   "session_id": "r8-june",
-   "number_label": "議第66号",
-   "kind": "議案",
-   "title": "令和8年度瑞浪市一般会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 33
-  },
-  {
-   "id": "mizunami-r8-june-34",
-   "session_id": "r8-june",
-   "number_label": "議第67号",
-   "kind": "議案",
-   "title": "令和8年度瑞浪市一般会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 34
-  },
-  {
-   "id": "mizunami-r8-june-35",
-   "session_id": "r8-june",
-   "number_label": "議第68号",
-   "kind": "議案",
-   "title": "令和8年度瑞浪市介護保険事業特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 35
-  },
-  {
-   "id": "mizunami-r8-september-01",
-   "session_id": "r8-september",
-   "number_label": "承第4号",
-   "kind": "専決処分",
-   "title": "専決処分の承認について（令和8年度専第2号　令和8年度瑞浪市一般会計補正予算（第4号））",
-   "result": "原案承認",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "mizunami-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "議第69号",
-   "kind": "議案",
-   "title": "瑞浪市手数料条例の一部を改正する条例の一部を改正する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "mizunami-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "議第70号",
-   "kind": "議案",
-   "title": "地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律に係る瑞浪市固定資産税の特例に関する条例の一部を改正する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "mizunami-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "議第71号",
-   "kind": "議案",
-   "title": "瑞浪市地方活力向上地域における瑞浪市固定資産税の課税免除及び不均一課税に関する条例の一部を改正する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "mizunami-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "議第72号",
-   "kind": "議案",
-   "title": "瑞浪市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "mizunami-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "議第73号",
-   "kind": "議案",
-   "title": "瑞浪市分担金徴収条例の一部を改正する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "mizunami-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "議第74号",
-   "kind": "議案",
-   "title": "瑞浪市営住宅管理条例の一部を改正する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "mizunami-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "議第75号",
-   "kind": "議案",
-   "title": "瑞浪市景観条例の一部を改正する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "mizunami-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "議第76号",
-   "kind": "議案",
-   "title": "人権擁護委員の候補者の推薦につき意見を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "mizunami-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "議第77号",
-   "kind": "議案",
-   "title": "瑞浪市教育委員会委員の任命につき同意を求めることについて",
-   "result": "原案同意",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "mizunami-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "議第78号",
-   "kind": "議案",
-   "title": "多治見市と瑞浪市との間の証明書の交付等に係る事務委託の廃止に関する協議について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "mizunami-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "議第79号",
-   "kind": "議案",
-   "title": "中津川市と瑞浪市との間の証明書の交付等に係る事務委託の廃止に関する協議について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "mizunami-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "議第80号",
-   "kind": "議案",
-   "title": "瑞浪市と恵那市との間の証明書の交付等に係る事務委託の廃止に関する協議について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "mizunami-r8-september-14",
-   "session_id": "r8-september",
-   "number_label": "議第81号",
-   "kind": "議案",
-   "title": "瑞浪市と土岐市との間の証明書の交付等に係る事務委託の廃止に関する協議について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "mizunami-r8-september-15",
-   "session_id": "r8-september",
-   "number_label": "議第82号",
-   "kind": "議案",
-   "title": "東濃西部広域行政事務組合の共同処理する事務の変更及びこれに伴う規約の変更に関する協議について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "mizunami-r8-september-16",
-   "session_id": "r8-september",
-   "number_label": "議第83号",
-   "kind": "議案",
-   "title": "市道路線の認定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "mizunami-r8-september-17",
-   "session_id": "r8-september",
-   "number_label": "議第84号",
-   "kind": "議案",
-   "title": "令和8年度瑞浪市一般会計補正予算（第5号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "mizunami-r8-september-18",
-   "session_id": "r8-september",
-   "number_label": "議第85号",
-   "kind": "議案",
-   "title": "令和8年度瑞浪市一般会計補正予算（第6号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "mizunami-r8-september-19",
-   "session_id": "r8-september",
-   "number_label": "議第86号",
-   "kind": "議案",
-   "title": "令和8年度瑞浪市後期高齢者医療事業特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "mizunami-r8-september-20",
-   "session_id": "r8-september",
-   "number_label": "議第87号",
-   "kind": "議案",
-   "title": "令和8年度瑞浪市国民健康保険事業特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "mizunami-r8-september-21",
-   "session_id": "r8-september",
-   "number_label": "議第88号",
-   "kind": "議案",
-   "title": "令和8年度瑞浪市介護保険事業特別会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "mizunami-r8-september-22",
-   "session_id": "r8-september",
-   "number_label": "議第89号",
-   "kind": "議案",
-   "title": "令和8年度瑞浪市下水道事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "mizunami-r8-september-23",
-   "session_id": "r8-september",
-   "number_label": "議第90号",
-   "kind": "議案",
-   "title": "令和8年度瑞浪市一般会計補正予算（第7号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "mizunami-r8-september-24",
-   "session_id": "r8-september",
-   "number_label": "議第91号",
-   "kind": "議案",
-   "title": "令和8年度瑞浪市下水道事業会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "mizunami-r8-september-25",
-   "session_id": "r8-september",
-   "number_label": "認第1号",
-   "kind": "認定",
-   "title": "令和7年度瑞浪市一般会計決算の認定について",
-   "result": "原案認定",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "mizunami-r8-september-26",
-   "session_id": "r8-september",
-   "number_label": "認第2号",
-   "kind": "認定",
-   "title": "令和7年度瑞浪市後期高齢者医療事業特別会計決算の認定について",
-   "result": "原案認定",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "mizunami-r8-september-27",
-   "session_id": "r8-september",
-   "number_label": "認第3号",
-   "kind": "認定",
-   "title": "令和7年度瑞浪市国民健康保険事業特別会計決算の認定について",
-   "result": "原案認定",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "mizunami-r8-september-28",
-   "session_id": "r8-september",
-   "number_label": "認第4号",
-   "kind": "認定",
-   "title": "令和7年度瑞浪市介護保険事業特別会計決算の認定について",
-   "result": "原案認定",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "mizunami-r8-september-29",
-   "session_id": "r8-september",
-   "number_label": "認第5号",
-   "kind": "認定",
-   "title": "令和7年度瑞浪市駐車場事業特別会計決算の認定について",
-   "result": "原案認定",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "mizunami-r8-september-30",
-   "session_id": "r8-september",
-   "number_label": "認第6号",
-   "kind": "認定",
-   "title": "令和7年度瑞浪市水道事業会計決算の認定について",
-   "result": "原案認定",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "mizunami-r8-september-31",
-   "session_id": "r8-september",
-   "number_label": "認第7号",
-   "kind": "認定",
-   "title": "令和7年度瑞浪市下水道事業会計決算の認定について",
-   "result": "原案認定",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 31
-  },
-  {
-   "id": "mizunami-r8-september-32",
-   "session_id": "r8-september",
-   "number_label": "請願第1号",
-   "kind": "請願",
-   "title": "「日本政府に非核三原則の堅持を求める意見書」の提出を求める請願書",
-   "result": "不採択",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 32
-  },
-  {
-   "id": "mizunami-r8-december-01",
-   "session_id": "r8-december",
-   "number_label": "議第92号",
-   "kind": "議案",
-   "title": "瑞浪市職員特殊勤務手当支給条例の一部を改正する条例の制定について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "mizunami-r8-december-02",
-   "session_id": "r8-december",
-   "number_label": "議第93号",
-   "kind": "議案",
-   "title": "瑞浪市高額療養費貸付基金条例を廃止する条例の制定について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "mizunami-r8-december-03",
-   "session_id": "r8-december",
-   "number_label": "議第94号",
-   "kind": "議案",
-   "title": "瑞浪市公共下水道の構造の技術上の基準等に関する条例の一部を改正する条例の制定について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "mizunami-r8-december-04",
-   "session_id": "r8-december",
-   "number_label": "議第95号",
-   "kind": "議案",
-   "title": "瑞浪市火災予防条例の一部を改正する条例の制定について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "mizunami-r8-december-05",
-   "session_id": "r8-december",
-   "number_label": "議第96号",
-   "kind": "議案",
-   "title": "瑞浪市手数料条例の一部を改正する条例の制定について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "mizunami-r8-december-06",
-   "session_id": "r8-december",
-   "number_label": "議第97号",
-   "kind": "議案",
-   "title": "瑞浪市固定資産評価審査委員会委員の選任につき同意を求めることについて",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "mizunami-r8-december-07",
-   "session_id": "r8-december",
-   "number_label": "議第98号",
-   "kind": "議案",
-   "title": "東濃中部病院事務組合規約の変更に関する協議について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "mizunami-r8-december-08",
-   "session_id": "r8-december",
-   "number_label": "議第99号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "mizunami-r8-december-09",
-   "session_id": "r8-december",
-   "number_label": "議第100号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "mizunami-r8-december-10",
-   "session_id": "r8-december",
-   "number_label": "議第101号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "mizunami-r8-december-11",
-   "session_id": "r8-december",
-   "number_label": "議第102号",
-   "kind": "議案",
-   "title": "市道路線の認定について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "mizunami-r8-december-12",
-   "session_id": "r8-december",
-   "number_label": "議第103号",
-   "kind": "議案",
-   "title": "市道路線の認定について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "mizunami-r8-december-13",
-   "session_id": "r8-december",
-   "number_label": "議第104号",
-   "kind": "議案",
-   "title": "令和8年度瑞浪市一般会計補正予算（第8号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "mizunami-r8-december-14",
-   "session_id": "r8-december",
-   "number_label": "議第105号",
-   "kind": "議案",
-   "title": "令和8年度瑞浪市一般会計補正予算（第9号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "mizunami-r8-december-15",
-   "session_id": "r8-december",
-   "number_label": "議第106号",
-   "kind": "議案",
-   "title": "令和8年度瑞浪市後期高齢者医療事業特別会計補正予算（第2号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "mizunami-r8-december-16",
-   "session_id": "r8-december",
-   "number_label": "議第107号",
-   "kind": "議案",
-   "title": "令和8年度瑞浪市介護保険事業特別会計補正予算（第3号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "mizunami-r8-june-01",
-   "level": "normal",
-   "summary": "「専決処分の承認について（令和7年度専第8号　瑞浪市税条例の一部を改正する条例の制定について）」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に承第1号として掲載されています。結果は「原案承認」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分の承認について（令和7年度専第8号　瑞浪市税条例の一部を改正する条例の制定について）」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に承第1号として掲載されています。結果は「原案承認」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-02",
-   "level": "normal",
-   "summary": "「専決処分の承認について（令和7年度専第9号　瑞浪市都市計画税条例の一部を改正する条例の制定について）」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に承第2号として掲載されています。結果は「原案承認」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分の承認について（令和7年度専第9号　瑞浪市都市計画税条例の一部を改正する条例の制定について）」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に承第2号として掲載されています。結果は「原案承認」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-03",
-   "level": "normal",
-   "summary": "「専決処分の承認について（令和7年度専第10号　瑞浪市地方活力向上地域における瑞浪市固定資産税の課税免除及び不均一課税に関する条例の一部を改正する条例の制定について）」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に承第3号として掲載されています。結果は「原案承認」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分の承認について（令和7年度専第10号　瑞浪市地方活力向上地域における瑞浪市固定資産税の課税免除及び不均一課税に関する条例の一部を改正する条例の制定について）」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に承第3号として掲載されています。結果は「原案承認」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-04",
-   "level": "normal",
-   "summary": "「瑞浪市市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例の制定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第37号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例の制定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第37号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-05",
-   "level": "normal",
-   "summary": "「瑞浪市税条例の一部を改正する条例の制定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第38号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市税条例の一部を改正する条例の制定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第38号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-06",
-   "level": "normal",
-   "summary": "「瑞浪市手数料条例の一部を改正する条例の制定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第39号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市手数料条例の一部を改正する条例の制定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第39号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-07",
-   "level": "normal",
-   "summary": "「瑞浪市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第40号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第40号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-08",
-   "level": "normal",
-   "summary": "「瑞浪市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第41号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第41号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-09",
-   "level": "normal",
-   "summary": "「瑞浪市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第42号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第42号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-10",
-   "level": "normal",
-   "summary": "「瑞浪市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例の制定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第43号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例の制定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第43号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-11",
-   "level": "normal",
-   "summary": "「瑞浪市消防団員等公務災害補償条例の一部を改正する条例の策定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第44号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市消防団員等公務災害補償条例の一部を改正する条例の策定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第44号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-12",
-   "level": "normal",
-   "summary": "「瑞浪市監査委員条例の一部を改正する条例の制定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第45号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市監査委員条例の一部を改正する条例の制定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第45号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-13",
-   "level": "normal",
-   "summary": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第46号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第46号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-14",
-   "level": "normal",
-   "summary": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第47号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第47号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-15",
-   "level": "normal",
-   "summary": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第48号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第48号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-16",
-   "level": "normal",
-   "summary": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第49号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第49号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-17",
-   "level": "normal",
-   "summary": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第50号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第50号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-18",
-   "level": "normal",
-   "summary": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第51号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第51号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-19",
-   "level": "normal",
-   "summary": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第52号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第52号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-20",
-   "level": "normal",
-   "summary": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第53号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第53号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-21",
-   "level": "normal",
-   "summary": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第54号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第54号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-22",
-   "level": "normal",
-   "summary": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第55号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第55号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-23",
-   "level": "normal",
-   "summary": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第56号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第56号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-24",
-   "level": "normal",
-   "summary": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第57号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第57号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-25",
-   "level": "normal",
-   "summary": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第58号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第58号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-26",
-   "level": "normal",
-   "summary": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第59号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第59号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-27",
-   "level": "normal",
-   "summary": "「市道路線の廃止について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第60号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「市道路線の廃止について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第60号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-28",
-   "level": "normal",
-   "summary": "「市道路線の廃止について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第61号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「市道路線の廃止について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第61号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-29",
-   "level": "normal",
-   "summary": "「市道路線の認定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第62号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「市道路線の認定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第62号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-30",
-   "level": "normal",
-   "summary": "「市道路線の認定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第63号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「市道路線の認定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第63号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-31",
-   "level": "normal",
-   "summary": "「市道路線の認定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第64号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「市道路線の認定について」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第64号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-32",
-   "level": "normal",
-   "summary": "「令和8年度瑞浪市一般会計補正予算（第1号）」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第65号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度瑞浪市一般会計補正予算（第1号）」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第65号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-33",
-   "level": "normal",
-   "summary": "「令和8年度瑞浪市一般会計補正予算（第2号）」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第66号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度瑞浪市一般会計補正予算（第2号）」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第66号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-34",
-   "level": "normal",
-   "summary": "「令和8年度瑞浪市一般会計補正予算（第3号）」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第67号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度瑞浪市一般会計補正予算（第3号）」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第67号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-june-35",
-   "level": "normal",
-   "summary": "「令和8年度瑞浪市介護保険事業特別会計補正予算（第1号）」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第68号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度瑞浪市介護保険事業特別会計補正予算（第1号）」は、令和8年第3回瑞浪市議会（6月定例会）の公式資料に議第68号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.6kekka.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-01",
-   "level": "normal",
-   "summary": "「専決処分の承認について（令和8年度専第2号　令和8年度瑞浪市一般会計補正予算（第4号））」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に承第4号として掲載されています。結果は「原案承認」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「専決処分の承認について（令和8年度専第2号　令和8年度瑞浪市一般会計補正予算（第4号））」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に承第4号として掲載されています。結果は「原案承認」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-02",
-   "level": "normal",
-   "summary": "「瑞浪市手数料条例の一部を改正する条例の一部を改正する条例の制定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第69号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市手数料条例の一部を改正する条例の一部を改正する条例の制定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第69号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-03",
-   "level": "normal",
-   "summary": "「地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律に係る瑞浪市固定資産税の特例に関する条例の一部を改正する条例の制定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第70号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律に係る瑞浪市固定資産税の特例に関する条例の一部を改正する条例の制定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第70号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-04",
-   "level": "normal",
-   "summary": "「瑞浪市地方活力向上地域における瑞浪市固定資産税の課税免除及び不均一課税に関する条例の一部を改正する条例の制定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第71号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市地方活力向上地域における瑞浪市固定資産税の課税免除及び不均一課税に関する条例の一部を改正する条例の制定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第71号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-05",
-   "level": "normal",
-   "summary": "「瑞浪市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例の制定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第72号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例の制定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第72号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-06",
-   "level": "normal",
-   "summary": "「瑞浪市分担金徴収条例の一部を改正する条例の制定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第73号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市分担金徴収条例の一部を改正する条例の制定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第73号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-07",
-   "level": "normal",
-   "summary": "「瑞浪市営住宅管理条例の一部を改正する条例の制定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第74号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市営住宅管理条例の一部を改正する条例の制定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第74号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-08",
-   "level": "normal",
-   "summary": "「瑞浪市景観条例の一部を改正する条例の制定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第75号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市景観条例の一部を改正する条例の制定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第75号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-09",
-   "level": "normal",
-   "summary": "「人権擁護委員の候補者の推薦につき意見を求めることについて」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第76号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「人権擁護委員の候補者の推薦につき意見を求めることについて」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第76号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-10",
-   "level": "normal",
-   "summary": "「瑞浪市教育委員会委員の任命につき同意を求めることについて」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第77号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市教育委員会委員の任命につき同意を求めることについて」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第77号として掲載されています。結果は「原案同意」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-11",
-   "level": "normal",
-   "summary": "「多治見市と瑞浪市との間の証明書の交付等に係る事務委託の廃止に関する協議について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第78号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「多治見市と瑞浪市との間の証明書の交付等に係る事務委託の廃止に関する協議について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第78号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-12",
-   "level": "normal",
-   "summary": "「中津川市と瑞浪市との間の証明書の交付等に係る事務委託の廃止に関する協議について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第79号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「中津川市と瑞浪市との間の証明書の交付等に係る事務委託の廃止に関する協議について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第79号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-13",
-   "level": "normal",
-   "summary": "「瑞浪市と恵那市との間の証明書の交付等に係る事務委託の廃止に関する協議について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第80号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市と恵那市との間の証明書の交付等に係る事務委託の廃止に関する協議について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第80号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-14",
-   "level": "normal",
-   "summary": "「瑞浪市と土岐市との間の証明書の交付等に係る事務委託の廃止に関する協議について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第81号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市と土岐市との間の証明書の交付等に係る事務委託の廃止に関する協議について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第81号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-15",
-   "level": "normal",
-   "summary": "「東濃西部広域行政事務組合の共同処理する事務の変更及びこれに伴う規約の変更に関する協議について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第82号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「東濃西部広域行政事務組合の共同処理する事務の変更及びこれに伴う規約の変更に関する協議について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第82号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-16",
-   "level": "normal",
-   "summary": "「市道路線の認定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第83号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「市道路線の認定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第83号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-17",
-   "level": "normal",
-   "summary": "「令和8年度瑞浪市一般会計補正予算（第5号）」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第84号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度瑞浪市一般会計補正予算（第5号）」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第84号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-18",
-   "level": "normal",
-   "summary": "「令和8年度瑞浪市一般会計補正予算（第6号）」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第85号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度瑞浪市一般会計補正予算（第6号）」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第85号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-19",
-   "level": "normal",
-   "summary": "「令和8年度瑞浪市後期高齢者医療事業特別会計補正予算（第1号）」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第86号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度瑞浪市後期高齢者医療事業特別会計補正予算（第1号）」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第86号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-20",
-   "level": "normal",
-   "summary": "「令和8年度瑞浪市国民健康保険事業特別会計補正予算（第1号）」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第87号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度瑞浪市国民健康保険事業特別会計補正予算（第1号）」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第87号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-21",
-   "level": "normal",
-   "summary": "「令和8年度瑞浪市介護保険事業特別会計補正予算（第2号）」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第88号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度瑞浪市介護保険事業特別会計補正予算（第2号）」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第88号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-22",
-   "level": "normal",
-   "summary": "「令和8年度瑞浪市下水道事業会計補正予算（第1号）」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第89号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度瑞浪市下水道事業会計補正予算（第1号）」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第89号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-23",
-   "level": "normal",
-   "summary": "「令和8年度瑞浪市一般会計補正予算（第7号）」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第90号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度瑞浪市一般会計補正予算（第7号）」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第90号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-24",
-   "level": "normal",
-   "summary": "「令和8年度瑞浪市下水道事業会計補正予算（第2号）」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第91号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度瑞浪市下水道事業会計補正予算（第2号）」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に議第91号として掲載されています。結果は「原案可決」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-25",
-   "level": "normal",
-   "summary": "「令和7年度瑞浪市一般会計決算の認定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に認第1号として掲載されています。結果は「原案認定」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度瑞浪市一般会計決算の認定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に認第1号として掲載されています。結果は「原案認定」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-26",
-   "level": "normal",
-   "summary": "「令和7年度瑞浪市後期高齢者医療事業特別会計決算の認定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に認第2号として掲載されています。結果は「原案認定」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度瑞浪市後期高齢者医療事業特別会計決算の認定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に認第2号として掲載されています。結果は「原案認定」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-27",
-   "level": "normal",
-   "summary": "「令和7年度瑞浪市国民健康保険事業特別会計決算の認定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に認第3号として掲載されています。結果は「原案認定」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度瑞浪市国民健康保険事業特別会計決算の認定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に認第3号として掲載されています。結果は「原案認定」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-28",
-   "level": "normal",
-   "summary": "「令和7年度瑞浪市介護保険事業特別会計決算の認定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に認第4号として掲載されています。結果は「原案認定」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度瑞浪市介護保険事業特別会計決算の認定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に認第4号として掲載されています。結果は「原案認定」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-29",
-   "level": "normal",
-   "summary": "「令和7年度瑞浪市駐車場事業特別会計決算の認定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に認第5号として掲載されています。結果は「原案認定」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度瑞浪市駐車場事業特別会計決算の認定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に認第5号として掲載されています。結果は「原案認定」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-30",
-   "level": "normal",
-   "summary": "「令和7年度瑞浪市水道事業会計決算の認定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に認第6号として掲載されています。結果は「原案認定」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度瑞浪市水道事業会計決算の認定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に認第6号として掲載されています。結果は「原案認定」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-31",
-   "level": "normal",
-   "summary": "「令和7年度瑞浪市下水道事業会計決算の認定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に認第7号として掲載されています。結果は「原案認定」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和7年度瑞浪市下水道事業会計決算の認定について」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に認第7号として掲載されています。結果は「原案認定」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-september-32",
-   "level": "normal",
-   "summary": "「「日本政府に非核三原則の堅持を求める意見書」の提出を求める請願書」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に請願第1号として掲載されています。結果は「不採択」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「「日本政府に非核三原則の堅持を求める意見書」の提出を求める請願書」は、令和8年第4回瑞浪市議会（9月定例会）の公式資料に請願第1号として掲載されています。結果は「不採択」です。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/421/r8.9-2.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-december-01",
-   "level": "normal",
-   "summary": "「瑞浪市職員特殊勤務手当支給条例の一部を改正する条例の制定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第92号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市職員特殊勤務手当支給条例の一部を改正する条例の制定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第92号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-december-02",
-   "level": "normal",
-   "summary": "「瑞浪市高額療養費貸付基金条例を廃止する条例の制定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第93号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市高額療養費貸付基金条例を廃止する条例の制定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第93号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-december-03",
-   "level": "normal",
-   "summary": "「瑞浪市公共下水道の構造の技術上の基準等に関する条例の一部を改正する条例の制定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第94号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市公共下水道の構造の技術上の基準等に関する条例の一部を改正する条例の制定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第94号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-december-04",
-   "level": "normal",
-   "summary": "「瑞浪市火災予防条例の一部を改正する条例の制定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第95号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市火災予防条例の一部を改正する条例の制定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第95号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-december-05",
-   "level": "normal",
-   "summary": "「瑞浪市手数料条例の一部を改正する条例の制定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第96号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市手数料条例の一部を改正する条例の制定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第96号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-december-06",
-   "level": "normal",
-   "summary": "「瑞浪市固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第97号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「瑞浪市固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第97号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-december-07",
-   "level": "normal",
-   "summary": "「東濃中部病院事務組合規約の変更に関する協議について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第98号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「東濃中部病院事務組合規約の変更に関する協議について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第98号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-december-08",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第99号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「指定管理者の指定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第99号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-december-09",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第100号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「指定管理者の指定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第100号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-december-10",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第101号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「指定管理者の指定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第101号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-december-11",
-   "level": "normal",
-   "summary": "「市道路線の認定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第102号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「市道路線の認定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第102号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-december-12",
-   "level": "normal",
-   "summary": "「市道路線の認定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第103号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「市道路線の認定について」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第103号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-december-13",
-   "level": "normal",
-   "summary": "「令和8年度瑞浪市一般会計補正予算（第8号）」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第104号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度瑞浪市一般会計補正予算（第8号）」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第104号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-december-14",
-   "level": "normal",
-   "summary": "「令和8年度瑞浪市一般会計補正予算（第9号）」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第105号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度瑞浪市一般会計補正予算（第9号）」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第105号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-december-15",
-   "level": "normal",
-   "summary": "「令和8年度瑞浪市後期高齢者医療事業特別会計補正予算（第2号）」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第106号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度瑞浪市後期高齢者医療事業特別会計補正予算（第2号）」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第106号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf"
-  },
-  {
-   "bill_id": "mizunami-r8-december-16",
-   "level": "normal",
-   "summary": "「令和8年度瑞浪市介護保険事業特別会計補正予算（第3号）」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第107号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和8年度瑞浪市介護保険事業特別会計補正予算（第3号）」は、令和8年第5回瑞浪市議会（12月定例会）の公式議案予定表に議第107号として掲載されています。議決結果一覧は公式サイトで未公表のため、結果は「結果は公式サイトで未公表」としています。公式資料（瑞浪市公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12gianyoteihyou.pdf"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-june",
-   "member_name": "渡邉康弘",
-   "faction": "新政みずなみ",
-   "topics": [
-    "学校教育における多様な学びの保障と安全対策について",
-    "「命の道」と「生活安全」の加速化について",
-    "東濃西部広域ごみ焼却施設整備における中継施設の取り扱いについて"
-   ],
-   "answer_summary": "危険な街路樹は地域の総意として不要であれば伐採を検討し、ゾーン30プラスは速度低下に極めて有効と認識して安全対策プログラムの中で同手法も視野に入れると答えました。中継施設については、整備しない場合に市民が多治見市まで搬送する負担が増加するとし、整備方針や事業費は未確定で、地域説明会やパブリックコメントで意見を伺いながら検討していくと答えました（議会広報紙No.76）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8-6-2.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "奥村一仁",
-   "faction": "新政みずなみ",
-   "topics": [
-    "職員が働きやすい職場環境の整備について"
-   ],
-   "answer_summary": "小学校就学後の子を養育する職員向けの独自の部分休業は一定の意義があると認識する一方、本市の勤務制度は国家公務員制度に準拠しており、職員ニーズの把握や業務執行体制の確保、国の制度改正の動向を踏まえて慎重に検討する必要があると答えました。主担当・副担当の明確化や事務引継書の活用、代替職員の確保などで業務の継続性を図っているとしました（議会広報紙No.76）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8-6-2.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "大久保京子",
-   "faction": "新政みずなみ",
-   "topics": [
-    "少子化に対する子育て支援と子どもを望む夫婦への支援について"
-   ],
-   "answer_summary": "不妊治療に係る先進医療費助成は現時点で予定はないが、不妊治療を受ける夫婦への支援の在り方について国・県の動向を注視しつつ検討を重ねていくと答えました。プレコンセプションケアは「瑞浪市こども計画」に推進を掲げ、思春期からの啓発や学習の機会を設けているとしました（議会広報紙No.76）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8-6-2.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "柴田幸一郎",
-   "faction": "新政みずなみ",
-   "topics": [
-    "市道におけるアスファルト舗装の維持管理について",
-    "多文化共生社会の推進について"
-   ],
-   "answer_summary": "生成AIによる損傷状態の自動検知や修繕計画立案の支援は有効であり、ごみ収集車へのカメラ設置による点検も有効な点検と考えていると答えました。多文化共生については、地域日本語教室の開催、やさしい日本語の普及、多言語による行政サービスの提供などの生活支援に取り組んでいるとしました（議会広報紙No.76）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8-6-2.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "成瀬徳夫",
-   "faction": "新政みずなみ",
-   "topics": [
-    "市内の主な観光地、観光施設の課題解決について",
-    "公立東濃中部医療センターの課題について"
-   ],
-   "answer_summary": "観光入込客数は2023年度から増加傾向にあり、瑞浪観光協会と協働して現地発着型観光コンテンツ造成事業を進めていくと答えました。公立東濃中部医療センターについては、新しい院長の選考が進み確保のめどが立ってきたとし、交通アクセスは開院後4か月の利用状況や交通の流れを把握して推移を注視していくとしました（議会広報紙No.76）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8-6-2.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "犬塚利彦",
-   "faction": "日本共産党",
-   "topics": [
-    "交通弱者の通院手段について"
-   ],
-   "answer_summary": "旧東濃厚生病院と公立東濃中部医療センターを結ぶシャトルバスは平日に1日4往復・計8便運行し、2月から5月までの利用は延べ2,115人でした。ドア・ツー・ドアの交通手段はタクシー事業に影響を及ぼすため市の事業としては考えていないが、令和8年4月から要介護高齢者通院支援事業を開始したと答えました（議会広報紙No.76）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8-6-2.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "榛葉利広",
-   "faction": "公明党",
-   "topics": [
-    "防災危機管理における通信機器の更新と運用体制について",
-    "災害時の冷蔵保管が必要な医薬品の確保体制について"
-   ],
-   "answer_summary": "災害用通信機器は課題の洗い出しと代替機の検討を進めており、通信の安定性と操作の簡便さ、コストを考慮して令和10年度末までの導入を考えていると答えました。医薬品の保管については防災ガイドブックやホームページで啓発しており、適切な保管方法を含めた啓発ポスターの作成を検討するとしました（議会広報紙No.76）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8-6-2.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "柴田増三",
-   "faction": "新政みずなみ",
-   "topics": [
-    "指定管理者制度におけるインセンティヴ加算について",
-    "瑞浪駅周辺再開発事業について"
-   ],
-   "answer_summary": "大湫町旧森川訓行家住宅（丸森）と自然ふれあい館は、今後はインセンティヴ加算対象施設として位置づけると答えました。瑞浪駅周辺再開発は、駅南地区で新たな事業協力協定を締結し令和12年度の事業完了を目標に進め、駅北地区複合公共施設は令和11年3月開館を目標に進めているとしました（議会広報紙No.76）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8-6-2.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "加藤輔之",
-   "faction": "新政みずなみ",
-   "topics": [
-    "ボランティア活動について"
-   ],
-   "answer_summary": "ボランティア連絡協議会に加入している福祉分野の団体は14団体あり、月1回から4回程度活動している団体が多いと答えました。育成支援として入門講座や福祉学習講座を開催し、活動保険はボランティアセンターで一括加入しているとしました（議会広報紙No.76）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8-6-2.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "辻正之",
-   "faction": "新政みずなみ",
-   "topics": [
-    "企業の支援及び新規事業の創出について",
-    "子どもたちを支える教育と福祉の連携について"
-   ],
-   "answer_summary": "企業立地奨励金は令和7年度に4社が事業所等設置奨励金を受けており、今後も奨励金制度を積極的にPRして企業誘致を図ると答えました。不登校児童・生徒には学校や教育支援センター、スクールカウンセラー等と連携し、家庭環境への支援が必要な場合は健康福祉部や関係機関と情報共有して支援につなげているとしました（議会広報紙No.76）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8-6-2.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "熊谷隆男",
-   "faction": "新政みずなみ",
-   "topics": [
-    "次期市長選挙について"
-   ],
-   "answer_summary": "市長は、長年取り組んできた諸課題に一定の道筋を付けることができたとして、来年の任期満了をもって市長の職を退くことを表明しました。課題として中心市街地の活性化と地域の拠点整備、効率的で質の高い行政サービス、広域連携の推進、持続可能な行政運営を挙げました（議会広報紙No.76）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8-6-2.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "成瀬徳夫",
-   "faction": "新政みずなみ",
-   "topics": [
-    "火災対応について",
-    "空き家発生の抑制と対策について",
-    "瑞浪超深地層研究所跡地活用計画について"
-   ],
-   "answer_summary": "空き家税については、先進自治体における効果や他自治体への広がりを注視しながら、中・長期的視野で必要性を見定めていくと答えました。瑞浪超深地層研究所跡地活用計画は現時点で具体的な施設内容等が定まったものではなく一つの構想と捉えており、跡地の市への返還や月吉地区工業団地計画を着実に進めていく方針に変更はないとしました（議会広報紙No.77）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8.9.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "樋田翔太",
-   "faction": "新政みずなみ",
-   "topics": [
-    "長期休暇におけるこどもの居場所支援について",
-    "移住定住施策の推進について"
-   ],
-   "answer_summary": "市内7か所の放課後児童クラブへの補助に加え、要件を満たさない団体にも補助を行っており、中学生以上の生徒についても必要な支援を検討していくと答えました。本市の強みは利便性の高い生活基盤と充実した子育て・教育環境がそろう暮らしやすさであり、都市圏の子育て世代へ魅力を発信していくとしました（議会広報紙No.77）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8.9.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "渡邉康弘",
-   "faction": "新政みずなみ",
-   "topics": [
-    "障がい者の社会的自立に向けた切れ目ない就労支援体制の構築について",
-    "物価高騰対策の成果と令和9年度予算における対応について"
-   ],
-   "answer_summary": "障害者優先調達の目標達成に向け、受注側の提供可能な物品・サービスと発注側のニーズを照らし合わせて発注品目の拡大に向けたマッチングなどの取り組みを進めると答えました。物価高騰対策は医療・介護・保育施設の分野を含め各分野の現状を把握し、国から新たな交付金等の予算措置が示された際には活用方法を総合的に判断していくとしました（議会広報紙No.77）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8.9.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "小木曽光佐子",
-   "faction": "新政みずなみ",
-   "topics": [
-    "大規模災害への備えについて"
-   ],
-   "answer_summary": "屋内運動場の空調設備は、令和9年度に瑞浪中学校、令和10年度に瑞浪小学校及び瑞浪北中学校を整備し、その後も順次進めて令和13年度までに全校完了する予定と答えました。防災ガイドブックは今年度改定作業を行い、マイタイムラインの作成ページやローリングストックのポイントなどを記載するとしました（議会広報紙No.77）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8.9.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "三輪田幸泰",
-   "faction": "新政みずなみ",
-   "topics": [
-    "ごみの減量化について",
-    "不燃物最終処分場について"
-   ],
-   "answer_summary": "可燃ごみの紙の一部を資源として回収する仕組みを検討しており、実現できればごみの減量及び再資源化が図れると答えました。不燃物最終処分場は令和8年3月時点で残余率42.08％、残余年数15年と試算しており、次期計画に着手すべきタイミングと認識して候補地調査等を進めているとしました（議会広報紙No.77）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8.9.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "榛葉利広",
-   "faction": "公明党",
-   "topics": [
-    "子どもの大切な命を守る体制の強化について",
-    "災害時の受援体制の強化について"
-   ],
-   "answer_summary": "公立小中学校では教職員による日常的な相談対応に加え、スクールカウンセラーなどの専門職による面談で児童生徒の心の変化を早期に捉えて対応していると答えました。受援計画は策定しており、今年度の地域防災計画の改定に併せて受援体制を整理し、来年度の職員災害対応訓練に受援をテーマとした内容も取り入れていくとしました（議会広報紙No.77）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8.9.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "辻正之",
-   "faction": "新政みずなみ",
-   "topics": [
-    "災害発生時の廃棄物処理について",
-    "健康づくり計画「みずなみ健康21（第3次）」における子どもの健康を支える取り組みについて"
-   ],
-   "answer_summary": "可燃物焼却施設は業務継続計画により発災から3日以内で再開としていると答えました。乳幼児健康診査は4か月児・1歳6か月児・3歳児健診を実施し、乳幼児教室は6か月から1歳までの乳幼児を対象に2か月ごとに開催しているとしました（議会広報紙No.77）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8.9.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "犬塚利彦",
-   "faction": "日本共産党",
-   "topics": [
-    "災害時の避難体制について",
-    "中等度難聴の高齢者への支援について"
-   ],
-   "answer_summary": "本市で想定される自然災害として地域防災計画では異常気象災害、土砂災害、地震災害の3つを挙げており、災害に強いまちづくりを目指して取り組んでいくと答えました。補聴器購入助成については国が制度設計すべきものと考え現時点では創設を考えておらず、国や県の動向を注視していくとしました（議会広報紙No.77）。",
-   "notice_only": false,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/696/r8.9.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "犬塚利彦",
-   "faction": "日本共産党",
-   "topics": [
-    "鳥獣被害の防止対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12ippansitumonyousi.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "加藤輔之",
-   "faction": "新政みずなみ",
-   "topics": [
-    "市デマンド交通について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12ippansitumonyousi.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "柴田幸一郎",
-   "faction": "新政みずなみ",
-   "topics": [
-    "特別に支援が必要な方の避難計画について",
-    "基金の運用について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12ippansitumonyousi.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "福永泰子",
-   "faction": "新政みずなみ",
-   "topics": [
-    "瑞浪市地域クラブの状況について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12ippansitumonyousi.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "成瀬徳夫",
-   "faction": "新政みずなみ",
-   "topics": [
-    "学校教育について",
-    "瑞浪駅周辺再開発事業について",
-    "公立こども園の運営について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12ippansitumonyousi.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "渡邉康弘",
-   "faction": "新政みずなみ",
-   "topics": [
-    "豪雨災害対策について",
-    "社会情勢の変化に対応した地域の交通ネットワークについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12ippansitumonyousi.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "三輪田幸泰",
-   "faction": "新政みずなみ",
-   "topics": [
-    "緊急銃猟制度について",
-    "国民皆歯科健診について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12ippansitumonyousi.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "榛葉利広",
-   "faction": "公明党",
-   "topics": [
-    "医療的ケア児支援法の改正を踏まえた切れ目のない地域支援体制の構築について",
-    "カスタマーハラスメント対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12ippansitumonyousi.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "樋田翔太",
-   "faction": "新政みずなみ",
-   "topics": [
-    "大湫町におけるリニア中央新幹線工事による影響について",
-    "駅周辺再開発について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12ippansitumonyousi.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "大久保京子",
-   "faction": "新政みずなみ",
-   "topics": [
-    "高齢者が安心して暮らし続けられるための支援について",
-    "本市役所における受動喫煙防止対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/973/r8.12ippansitumonyousi.pdf",
-   "sort_order": 10
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "福永泰子",
-   "role": null,
-   "faction": "新政みずなみ",
-   "source_url": "https://www.city.mizunami.lg.jp/shigikai/kousei/1003398.html"
-  },
-  {
-   "seat_number": 2,
-   "name": "犬塚利彦",
-   "role": null,
-   "faction": "日本共産党",
-   "source_url": "https://www.city.mizunami.lg.jp/shigikai/kousei/1003398.html"
-  },
-  {
-   "seat_number": 3,
-   "name": "奥村一仁",
-   "role": null,
-   "faction": "新政みずなみ",
-   "source_url": "https://www.city.mizunami.lg.jp/shigikai/kousei/1003398.html"
-  },
-  {
-   "seat_number": 4,
-   "name": "棚町潤",
-   "role": "議長",
-   "faction": "新政みずなみ",
-   "source_url": "https://www.city.mizunami.lg.jp/shigikai/kousei/1003398.html"
-  },
-  {
-   "seat_number": 5,
-   "name": "柴田幸一郎",
-   "role": null,
-   "faction": "新政みずなみ",
-   "source_url": "https://www.city.mizunami.lg.jp/shigikai/kousei/1003398.html"
-  },
-  {
-   "seat_number": 6,
-   "name": "三輪田幸泰",
-   "role": "副議長",
-   "faction": "新政みずなみ",
-   "source_url": "https://www.city.mizunami.lg.jp/shigikai/kousei/1003398.html"
-  },
-  {
-   "seat_number": 7,
-   "name": "辻正之",
-   "role": null,
-   "faction": "新政みずなみ",
-   "source_url": "https://www.city.mizunami.lg.jp/shigikai/kousei/1003398.html"
-  },
-  {
-   "seat_number": 8,
-   "name": "樋田翔太",
-   "role": null,
-   "faction": "新政みずなみ",
-   "source_url": "https://www.city.mizunami.lg.jp/shigikai/kousei/1003398.html"
-  },
-  {
-   "seat_number": 9,
-   "name": "渡邉康弘",
-   "role": null,
-   "faction": "新政みずなみ",
-   "source_url": "https://www.city.mizunami.lg.jp/shigikai/kousei/1003398.html"
-  },
-  {
-   "seat_number": 10,
-   "name": "大久保京子",
-   "role": null,
-   "faction": "新政みずなみ",
-   "source_url": "https://www.city.mizunami.lg.jp/shigikai/kousei/1003398.html"
-  },
-  {
-   "seat_number": 11,
-   "name": "小木曽光佐子",
-   "role": null,
-   "faction": "新政みずなみ",
-   "source_url": "https://www.city.mizunami.lg.jp/shigikai/kousei/1003398.html"
-  },
-  {
-   "seat_number": 12,
-   "name": "成瀬徳夫",
-   "role": null,
-   "faction": "新政みずなみ",
-   "source_url": "https://www.city.mizunami.lg.jp/shigikai/kousei/1003398.html"
-  },
-  {
-   "seat_number": 13,
-   "name": "榛葉利広",
-   "role": null,
-   "faction": "公明党",
-   "source_url": "https://www.city.mizunami.lg.jp/shigikai/kousei/1003398.html"
-  },
-  {
-   "seat_number": 14,
-   "name": "熊谷隆男",
-   "role": null,
-   "faction": "新政みずなみ",
-   "source_url": "https://www.city.mizunami.lg.jp/shigikai/kousei/1003398.html"
-  },
-  {
-   "seat_number": 15,
-   "name": "加藤輔之",
-   "role": null,
-   "faction": "新政みずなみ",
-   "source_url": "https://www.city.mizunami.lg.jp/shigikai/kousei/1003398.html"
-  },
-  {
-   "seat_number": 16,
-   "name": "柴田増三",
-   "role": null,
-   "faction": "新政みずなみ",
-   "source_url": "https://www.city.mizunami.lg.jp/shigikai/kousei/1003398.html"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-may-extra",
+      "name": "令和8年第2回羽島市議会（5月臨時会）",
+      "kind": "臨時会",
+      "starts_on": "2026-05-15",
+      "ends_on": "2026-05-15",
+      "status": "held",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260511giun.pdf",
+      "sort_order": 1,
+      "summary": "令和8年度の流れ：5月臨時会（正副議長改選）、6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。5月15日に1日間で開催。専決処分の承認4件・補正予算1件・動産取得1件・監査委員選任1件の計7件を収録しています。正副議長の改選が行われ、議長は原一郎議員、副議長は南谷清司議員となりました。懲罰動議も議題とされましたが、公式審議結果で件名・結果を確認できていないため未収録です。議員別賛否は公式の審議結果・賛否一覧で公表される形式です（令和6・7年分で確認）。令和8年分の審議結果PDFは2026年12月28日時点で特定できなかったため、結果は公式確認待ちとして「結果は公式サイトで未公表」としています。"
+    },
+    {
+      "id": "r8-june",
+      "name": "令和8年第3回羽島市議会（6月定例会）",
+      "kind": "定例会",
+      "starts_on": "2026-06-05",
+      "ends_on": "2026-06-30",
+      "status": "held",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "sort_order": 2,
+      "summary": "令和8年度の流れ：5月臨時会（正副議長改選）、6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。6月5日から6月30日まで開催。一般質問は6月15日から18日に16人が行いました。報告2件・諮問2件・議案29件・請願1件の計34件を収録しています。答弁要旨は議会だよりの縦書きPDFから正確に転記できていないため、通告段階として掲載しています（転記待ち）。議員別賛否は公式の審議結果・賛否一覧で公表される形式です（令和6・7年分で確認）。令和8年分の審議結果PDFは2026年12月28日時点で特定できなかったため、結果は公式確認待ちとして「結果は公式サイトで未公表」としています。"
+    },
+    {
+      "id": "r8-september",
+      "name": "令和8年第4回羽島市議会（9月定例会）",
+      "kind": "定例会",
+      "starts_on": "2026-08-28",
+      "ends_on": "2026-09-18",
+      "status": "held",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "sort_order": 3,
+      "summary": "令和8年度の流れ：5月臨時会（正副議長改選）、6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。議案書は令和8年8月28日提出で、最終日は9月18日です。一般質問は9月3日・4日・7日・8日に16人が行いました。市長提出案件29件（報告6件・議案15件・決算認定8件）を収録しています。請願・発議・懲罰案件は公式審議結果で確認できていないため未収録です（公式確認待ち）。答弁要旨は議会だよりの縦書きPDFから正確に転記できていないため、通告段階として掲載しています（転記待ち）。議員別賛否は公式の審議結果・賛否一覧で公表される形式です（令和6・7年分で確認）。令和8年分の審議結果PDFは2026年12月28日時点で特定できなかったため、結果は公式確認待ちとして「結果は公式サイトで未公表」としています。"
+    },
+    {
+      "id": "r8-december",
+      "name": "令和8年第5回羽島市議会（12月定例会）",
+      "kind": "定例会",
+      "starts_on": "2026-11-26",
+      "ends_on": "2026-12-18",
+      "status": "held",
+      "source_url": "https://www.city.hashima.lg.jp/",
+      "sort_order": 4,
+      "summary": "令和8年度の流れ：5月臨時会（正副議長改選）、6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。12月定例会は11月26日から12月18日まで開催され、一般質問は12月3日から8日に行われたとされていますが、2026年12月28日時点で公式の議案書・一般質問順序・審議結果PDFを特定できなかったため、議案・一般質問は未収録です（公式確認待ち・収録はここまで）。議員別賛否は公式の審議結果・賛否一覧で公表される形式です（令和6・7年分で確認）。令和8年分の審議結果PDFは2026年12月28日時点で特定できなかったため、結果は公式確認待ちとして「結果は公式サイトで未公表」としています。"
+    },
+    {
+      "id": "r9-march",
+      "name": "令和9年3月定例会",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "source_url": "https://www.city.hashima.lg.jp/",
+      "sort_order": 5,
+      "summary": "開催予定です。日程・議案・質問者は2026年12月28日時点で公式確認できていません。"
+    }
+  ],
+  "bills": [
+    {
+      "id": "hashima-r8-may-extra-01",
+      "session_id": "r8-may-extra",
+      "number_label": "承第2号",
+      "kind": "専決処分",
+      "title": "専決処分の報告並びにその承認について（専第3号 羽島市税条例の一部を改正する条例について）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "hashima-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "承第3号",
+      "kind": "専決処分",
+      "title": "専決処分の報告並びにその承認について（専第4号 羽島市国民健康保険税条例の一部を改正する条例について）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "hashima-r8-may-extra-03",
+      "session_id": "r8-may-extra",
+      "number_label": "承第4号",
+      "kind": "専決処分",
+      "title": "専決処分の報告並びにその承認について（専第5号 令和7年度羽島市一般会計補正予算（第13号）について）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "hashima-r8-may-extra-04",
+      "session_id": "r8-may-extra",
+      "number_label": "承第5号",
+      "kind": "専決処分",
+      "title": "専決処分の報告並びにその承認について（専第6号 令和7年度羽島市後期高齢者医療特別会計補正予算（第1号）について）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "hashima-r8-may-extra-05",
+      "session_id": "r8-may-extra",
+      "number_label": "議第32号",
+      "kind": "議案",
+      "title": "令和8年度羽島市一般会計補正予算（第1号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "hashima-r8-may-extra-06",
+      "session_id": "r8-may-extra",
+      "number_label": "議第33号",
+      "kind": "議案",
+      "title": "動産の取得について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "hashima-r8-may-extra-07",
+      "session_id": "r8-may-extra",
+      "number_label": "議第34号",
+      "kind": "議案",
+      "title": "羽島市監査委員の選任について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/805tuikagian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "hashima-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "報第3号",
+      "kind": "報告",
+      "title": "令和7年度羽島市一般会計予算繰越明許費繰越計算書の報告について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "hashima-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "報第4号",
+      "kind": "報告",
+      "title": "令和7年度羽島市下水道事業会計予算繰越計算書の報告について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "hashima-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "諮第3号",
+      "kind": "諮問",
+      "title": "人権擁護委員の候補者の推薦について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "hashima-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "諮第4号",
+      "kind": "諮問",
+      "title": "人権擁護委員の候補者の推薦について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "hashima-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議第35号",
+      "kind": "議案",
+      "title": "羽島市農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "hashima-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議第36号",
+      "kind": "議案",
+      "title": "羽島市農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "hashima-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議第37号",
+      "kind": "議案",
+      "title": "羽島市農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "hashima-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議第38号",
+      "kind": "議案",
+      "title": "羽島市農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "hashima-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議第39号",
+      "kind": "議案",
+      "title": "羽島市農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "hashima-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議第40号",
+      "kind": "議案",
+      "title": "羽島市農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "hashima-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議第41号",
+      "kind": "議案",
+      "title": "羽島市農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "hashima-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議第42号",
+      "kind": "議案",
+      "title": "羽島市農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "hashima-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議第43号",
+      "kind": "議案",
+      "title": "羽島市農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "hashima-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議第44号",
+      "kind": "議案",
+      "title": "羽島市農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "hashima-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "議第45号",
+      "kind": "議案",
+      "title": "羽島市農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "hashima-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "議第46号",
+      "kind": "議案",
+      "title": "羽島市農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "hashima-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "議第47号",
+      "kind": "議案",
+      "title": "羽島市農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "hashima-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "議第48号",
+      "kind": "議案",
+      "title": "羽島市農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "hashima-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "議第49号",
+      "kind": "議案",
+      "title": "羽島市農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "hashima-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "議第50号",
+      "kind": "議案",
+      "title": "羽島市農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "hashima-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "議第51号",
+      "kind": "議案",
+      "title": "羽島市税条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "hashima-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "議第52号",
+      "kind": "議案",
+      "title": "羽島市手数料条例及び羽島市印鑑条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "hashima-r8-june-23",
+      "session_id": "r8-june",
+      "number_label": "議第53号",
+      "kind": "議案",
+      "title": "羽島市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "hashima-r8-june-24",
+      "session_id": "r8-june",
+      "number_label": "議第54号",
+      "kind": "議案",
+      "title": "羽島市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "hashima-r8-june-25",
+      "session_id": "r8-june",
+      "number_label": "議第55号",
+      "kind": "議案",
+      "title": "羽島市岐阜羽島インター南部地区地区計画区域企業立地促進条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "hashima-r8-june-26",
+      "session_id": "r8-june",
+      "number_label": "議第56号",
+      "kind": "議案",
+      "title": "羽島市消防団員等公務災害補償条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "hashima-r8-june-27",
+      "session_id": "r8-june",
+      "number_label": "議第57号",
+      "kind": "議案",
+      "title": "令和8年度羽島市一般会計補正予算（第2号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "hashima-r8-june-28",
+      "session_id": "r8-june",
+      "number_label": "議第58号",
+      "kind": "議案",
+      "title": "令和8年度羽島市国民健康保険特別会計補正予算（第1号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "hashima-r8-june-29",
+      "session_id": "r8-june",
+      "number_label": "議第59号",
+      "kind": "議案",
+      "title": "動産の取得について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "hashima-r8-june-30",
+      "session_id": "r8-june",
+      "number_label": "議第60号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "hashima-r8-june-31",
+      "session_id": "r8-june",
+      "number_label": "議第61号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "hashima-r8-june-32",
+      "session_id": "r8-june",
+      "number_label": "議第62号",
+      "kind": "議案",
+      "title": "損害賠償の額を定めることについて",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
+    },
+    {
+      "id": "hashima-r8-june-33",
+      "session_id": "r8-june",
+      "number_label": "議第63号",
+      "kind": "議案",
+      "title": "市道路線の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 33
+    },
+    {
+      "id": "hashima-r8-june-34",
+      "session_id": "r8-june",
+      "number_label": "請第1号",
+      "kind": "請願",
+      "title": "自衛官募集に係る「対象者情報」（個人情報）提供の中止を求める請願",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf",
+      "source_is_pdf": true,
+      "sort_order": 34
+    },
+    {
+      "id": "hashima-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "報第5号",
+      "kind": "報告",
+      "title": "専決処分の報告について（専第7号 損害賠償の額を定めることについて）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "hashima-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "報第6号",
+      "kind": "報告",
+      "title": "専決処分の報告について（専第8号 損害賠償の額を定めることについて）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "hashima-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "報第7号",
+      "kind": "報告",
+      "title": "専決処分の報告について（専第9号 損害賠償の額を定めることについて）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "hashima-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "報第8号",
+      "kind": "報告",
+      "title": "令和7年度羽島市健全化判断比率の報告について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "hashima-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "報第9号",
+      "kind": "報告",
+      "title": "令和7年度羽島市資金不足比率の報告について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "hashima-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "報第10号",
+      "kind": "報告",
+      "title": "放棄した債権の報告について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "hashima-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議第64号",
+      "kind": "議案",
+      "title": "羽島市公平委員会委員の選任について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "hashima-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議第65号",
+      "kind": "議案",
+      "title": "羽島市教育委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "hashima-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議第66号",
+      "kind": "議案",
+      "title": "羽島市不当要求行為等対策条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "hashima-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議第67号",
+      "kind": "議案",
+      "title": "羽島市福祉ふれあい会館条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "hashima-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議第68号",
+      "kind": "議案",
+      "title": "羽島市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "hashima-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議第69号",
+      "kind": "議案",
+      "title": "羽島市廃棄物の処理及び清掃に関する条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "hashima-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議第70号",
+      "kind": "議案",
+      "title": "羽島市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "hashima-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議第71号",
+      "kind": "議案",
+      "title": "羽島市景観条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "hashima-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議第72号",
+      "kind": "議案",
+      "title": "羽島市駐車場条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "hashima-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議第73号",
+      "kind": "議案",
+      "title": "羽島市火災予防条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "hashima-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議第74号",
+      "kind": "議案",
+      "title": "令和8年度羽島市一般会計補正予算（第3号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "hashima-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議第75号",
+      "kind": "議案",
+      "title": "令和8年度羽島市国民健康保険特別会計補正予算（第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "hashima-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "議第76号",
+      "kind": "議案",
+      "title": "令和8年度羽島市介護保険特別会計補正予算（第1号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "hashima-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "議第77号",
+      "kind": "議案",
+      "title": "市道路線の廃止について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "hashima-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "議第78号",
+      "kind": "議案",
+      "title": "市道路線の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "hashima-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "認第1号",
+      "kind": "決算認定",
+      "title": "令和7年度羽島市一般会計歳入歳出決算の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "hashima-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "認第2号",
+      "kind": "決算認定",
+      "title": "令和7年度羽島市国民健康保険特別会計歳入歳出決算の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "hashima-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "認第3号",
+      "kind": "決算認定",
+      "title": "令和7年度羽島市介護保険特別会計歳入歳出決算の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "hashima-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "認第4号",
+      "kind": "決算認定",
+      "title": "令和7年度羽島市・羽島郡二町介護認定審査会事業特別会計歳入歳出決算の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "hashima-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "認第5号",
+      "kind": "決算認定",
+      "title": "令和7年度羽島市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "hashima-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "認第6号",
+      "kind": "決算認定",
+      "title": "令和7年度羽島市病院事業会計決算の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "hashima-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "認第7号",
+      "kind": "決算認定",
+      "title": "令和7年度羽島市水道事業会計決算の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "hashima-r8-september-29",
+      "session_id": "r8-september",
+      "number_label": "認第8号",
+      "kind": "決算認定",
+      "title": "令和7年度羽島市下水道事業会計決算の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "hashima-r8-may-extra-01",
+      "level": "normal",
+      "summary": "「専決処分の報告並びにその承認について（専第3号 羽島市税条例の一部を改正する条例について）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に承第2号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「専決処分の報告並びにその承認について（専第3号 羽島市税条例の一部を改正する条例について）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に承第2号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-may-extra-02",
+      "level": "normal",
+      "summary": "「専決処分の報告並びにその承認について（専第4号 羽島市国民健康保険税条例の一部を改正する条例について）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に承第3号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「専決処分の報告並びにその承認について（専第4号 羽島市国民健康保険税条例の一部を改正する条例について）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に承第3号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-may-extra-03",
+      "level": "normal",
+      "summary": "「専決処分の報告並びにその承認について（専第5号 令和7年度羽島市一般会計補正予算（第13号）について）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に承第4号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「専決処分の報告並びにその承認について（専第5号 令和7年度羽島市一般会計補正予算（第13号）について）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に承第4号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-may-extra-04",
+      "level": "normal",
+      "summary": "「専決処分の報告並びにその承認について（専第6号 令和7年度羽島市後期高齢者医療特別会計補正予算（第1号）について）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に承第5号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「専決処分の報告並びにその承認について（専第6号 令和7年度羽島市後期高齢者医療特別会計補正予算（第1号）について）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に承第5号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-may-extra-05",
+      "level": "normal",
+      "summary": "「令和8年度羽島市一般会計補正予算（第1号）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に議第32号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和8年度羽島市一般会計補正予算（第1号）」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に議第32号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-may-extra-06",
+      "level": "normal",
+      "summary": "「動産の取得について」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に議第33号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「動産の取得について」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に議第33号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "http://www.city.hashima.lg.jp/secure/2668/805gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-may-extra-07",
+      "level": "normal",
+      "summary": "「羽島市監査委員の選任について」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に議第34号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市監査委員の選任について」は、令和8年第2回羽島市議会（5月臨時会）の公式資料に議第34号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/805tuikagian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-01",
+      "level": "normal",
+      "summary": "「令和7年度羽島市一般会計予算繰越明許費繰越計算書の報告について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に報第3号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和7年度羽島市一般会計予算繰越明許費繰越計算書の報告について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に報第3号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-02",
+      "level": "normal",
+      "summary": "「令和7年度羽島市下水道事業会計予算繰越計算書の報告について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に報第4号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和7年度羽島市下水道事業会計予算繰越計算書の報告について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に報第4号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-03",
+      "level": "normal",
+      "summary": "「人権擁護委員の候補者の推薦について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に諮第3号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「人権擁護委員の候補者の推薦について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に諮第3号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-04",
+      "level": "normal",
+      "summary": "「人権擁護委員の候補者の推薦について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に諮第4号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「人権擁護委員の候補者の推薦について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に諮第4号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-05",
+      "level": "normal",
+      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第35号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第35号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-06",
+      "level": "normal",
+      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第36号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第36号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-07",
+      "level": "normal",
+      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第37号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第37号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-08",
+      "level": "normal",
+      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第38号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第38号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-09",
+      "level": "normal",
+      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第39号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第39号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-10",
+      "level": "normal",
+      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第40号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第40号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-11",
+      "level": "normal",
+      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第41号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第41号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-12",
+      "level": "normal",
+      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第42号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第42号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-13",
+      "level": "normal",
+      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第43号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第43号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-14",
+      "level": "normal",
+      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第44号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第44号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-15",
+      "level": "normal",
+      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第45号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第45号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-16",
+      "level": "normal",
+      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第46号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第46号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-17",
+      "level": "normal",
+      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第47号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第47号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-18",
+      "level": "normal",
+      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第48号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第48号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-19",
+      "level": "normal",
+      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第49号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第49号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-20",
+      "level": "normal",
+      "summary": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第50号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市農業委員会委員の任命について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第50号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-21",
+      "level": "normal",
+      "summary": "「羽島市税条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第51号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市税条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第51号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-22",
+      "level": "normal",
+      "summary": "「羽島市手数料条例及び羽島市印鑑条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第52号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市手数料条例及び羽島市印鑑条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第52号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-23",
+      "level": "normal",
+      "summary": "「羽島市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第53号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第53号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-24",
+      "level": "normal",
+      "summary": "「羽島市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第54号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第54号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-25",
+      "level": "normal",
+      "summary": "「羽島市岐阜羽島インター南部地区地区計画区域企業立地促進条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第55号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市岐阜羽島インター南部地区地区計画区域企業立地促進条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第55号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-26",
+      "level": "normal",
+      "summary": "「羽島市消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第56号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第56号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-27",
+      "level": "normal",
+      "summary": "「令和8年度羽島市一般会計補正予算（第2号）について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第57号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和8年度羽島市一般会計補正予算（第2号）について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第57号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-28",
+      "level": "normal",
+      "summary": "「令和8年度羽島市国民健康保険特別会計補正予算（第1号）について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第58号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和8年度羽島市国民健康保険特別会計補正予算（第1号）について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第58号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-29",
+      "level": "normal",
+      "summary": "「動産の取得について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第59号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「動産の取得について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第59号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-30",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第60号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「工事請負契約の締結について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第60号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-31",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第61号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「工事請負契約の締結について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第61号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-32",
+      "level": "normal",
+      "summary": "「損害賠償の額を定めることについて」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第62号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「損害賠償の額を定めることについて」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第62号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-33",
+      "level": "normal",
+      "summary": "「市道路線の認定について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第63号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「市道路線の認定について」は、令和8年第3回羽島市議会（6月定例会）の公式資料に議第63号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-june-34",
+      "level": "normal",
+      "summary": "「自衛官募集に係る「対象者情報」（個人情報）提供の中止を求める請願」は、令和8年第3回羽島市議会（6月定例会）の公式資料に請第1号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「自衛官募集に係る「対象者情報」（個人情報）提供の中止を求める請願」は、令和8年第3回羽島市議会（6月定例会）の公式資料に請第1号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2705/20260601giun.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-01",
+      "level": "normal",
+      "summary": "「専決処分の報告について（専第7号 損害賠償の額を定めることについて）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第5号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「専決処分の報告について（専第7号 損害賠償の額を定めることについて）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第5号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-02",
+      "level": "normal",
+      "summary": "「専決処分の報告について（専第8号 損害賠償の額を定めることについて）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第6号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「専決処分の報告について（専第8号 損害賠償の額を定めることについて）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第6号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-03",
+      "level": "normal",
+      "summary": "「専決処分の報告について（専第9号 損害賠償の額を定めることについて）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第7号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「専決処分の報告について（専第9号 損害賠償の額を定めることについて）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第7号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-04",
+      "level": "normal",
+      "summary": "「令和7年度羽島市健全化判断比率の報告について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第8号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和7年度羽島市健全化判断比率の報告について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第8号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-05",
+      "level": "normal",
+      "summary": "「令和7年度羽島市資金不足比率の報告について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第9号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和7年度羽島市資金不足比率の報告について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第9号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-06",
+      "level": "normal",
+      "summary": "「放棄した債権の報告について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第10号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「放棄した債権の報告について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に報第10号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-07",
+      "level": "normal",
+      "summary": "「羽島市公平委員会委員の選任について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第64号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市公平委員会委員の選任について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第64号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-08",
+      "level": "normal",
+      "summary": "「羽島市教育委員会委員の任命について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第65号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市教育委員会委員の任命について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第65号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-09",
+      "level": "normal",
+      "summary": "「羽島市不当要求行為等対策条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第66号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市不当要求行為等対策条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第66号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-10",
+      "level": "normal",
+      "summary": "「羽島市福祉ふれあい会館条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第67号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市福祉ふれあい会館条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第67号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-11",
+      "level": "normal",
+      "summary": "「羽島市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第68号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第68号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-12",
+      "level": "normal",
+      "summary": "「羽島市廃棄物の処理及び清掃に関する条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第69号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市廃棄物の処理及び清掃に関する条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第69号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-13",
+      "level": "normal",
+      "summary": "「羽島市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第70号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第70号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-14",
+      "level": "normal",
+      "summary": "「羽島市景観条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第71号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市景観条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第71号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-15",
+      "level": "normal",
+      "summary": "「羽島市駐車場条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第72号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市駐車場条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第72号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-16",
+      "level": "normal",
+      "summary": "「羽島市火災予防条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第73号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「羽島市火災予防条例の一部を改正する条例について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第73号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-17",
+      "level": "normal",
+      "summary": "「令和8年度羽島市一般会計補正予算（第3号）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第74号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和8年度羽島市一般会計補正予算（第3号）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第74号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-18",
+      "level": "normal",
+      "summary": "「令和8年度羽島市国民健康保険特別会計補正予算（第2号）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第75号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和8年度羽島市国民健康保険特別会計補正予算（第2号）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第75号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-19",
+      "level": "normal",
+      "summary": "「令和8年度羽島市介護保険特別会計補正予算（第1号）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第76号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和8年度羽島市介護保険特別会計補正予算（第1号）」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第76号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-20",
+      "level": "normal",
+      "summary": "「市道路線の廃止について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第77号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「市道路線の廃止について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第77号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-21",
+      "level": "normal",
+      "summary": "「市道路線の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第78号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「市道路線の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に議第78号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-22",
+      "level": "normal",
+      "summary": "「令和7年度羽島市一般会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第1号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和7年度羽島市一般会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第1号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-23",
+      "level": "normal",
+      "summary": "「令和7年度羽島市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第2号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和7年度羽島市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第2号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-24",
+      "level": "normal",
+      "summary": "「令和7年度羽島市介護保険特別会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第3号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和7年度羽島市介護保険特別会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第3号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-25",
+      "level": "normal",
+      "summary": "「令和7年度羽島市・羽島郡二町介護認定審査会事業特別会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第4号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和7年度羽島市・羽島郡二町介護認定審査会事業特別会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第4号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-26",
+      "level": "normal",
+      "summary": "「令和7年度羽島市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第5号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和7年度羽島市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第5号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-27",
+      "level": "normal",
+      "summary": "「令和7年度羽島市病院事業会計決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第6号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和7年度羽島市病院事業会計決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第6号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-28",
+      "level": "normal",
+      "summary": "「令和7年度羽島市水道事業会計決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第7号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和7年度羽島市水道事業会計決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第7号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    },
+    {
+      "bill_id": "hashima-r8-september-29",
+      "level": "normal",
+      "summary": "「令和7年度羽島市下水道事業会計決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第8号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "body": "「令和7年度羽島市下水道事業会計決算の認定について」は、令和8年第4回羽島市議会（9月定例会）の公式資料に認第8号として掲載されています。結果は公式審議結果で確認できていないため「結果は公式サイトで未公表」としています。公式資料（羽島市公式Webサイト）に基づきます。議員別賛否は公式の審議結果・賛否一覧で公表される形式です。",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2668/R0809-1gian.pdf"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-june",
+      "member_name": "河﨑周平",
+      "faction": "清和クラブ",
+      "topics": [
+        "災害に備えた防災力の向上について",
+        "市民の移動安全と活動機会確保について",
+        "酷暑から市民を守る対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "南谷佳寛",
+      "faction": "清風クラブ",
+      "topics": [
+        "今後の市の財政課題について",
+        "市民病院の経営改善について",
+        "企業誘致について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "粟津明",
+      "faction": "自由クラブ",
+      "topics": [
+        "羽島市民病院の現状と今後の経営方針について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "豊島保夫",
+      "faction": "元気・羽島クラブ",
+      "topics": [
+        "ごみの出し方等について",
+        "施設の使用料等について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "後藤徹",
+      "faction": "公明党",
+      "topics": [
+        "市民へのリフィル処方箋の周知について",
+        "街路樹・公園樹木の安全管理について",
+        "防災DXについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "堀隆和",
+      "faction": "正統派・無所属の会",
+      "topics": [
+        "道路整備と羽島市の発展について",
+        "学校・学級の規模とこれからの羽島市の教育について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "花村隆",
+      "faction": "日本共産党羽島市議団",
+      "topics": [
+        "生活保護、要保護・準要保護就学援助制度について",
+        "羽島市の教育について",
+        "ペットについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "近藤伸二",
+      "faction": "新伸会",
+      "topics": [
+        "学校施設と人口減少への対応について",
+        "プロ野球・中日ドラゴンズ2軍拠点施設の誘致について",
+        "今後の農業政策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "川柳雅裕",
+      "faction": null,
+      "topics": [
+        "中東情勢の混乱による物資不足などの影響と対策について",
+        "名鉄「羽島市役所前駅」周辺の整備構想と交通滞留の解消について",
+        "頑張れ、羽島市民病院「市民の財産であり、安心の砦である病院を、市民の手で支え、育てる」ために、「ファンクラブ」型ボランティア組織の創設について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "野口佳宏",
+      "faction": null,
+      "topics": [
+        "生物多様性施策について",
+        "イタセンパラの保護について",
+        "学校外活動における安全対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "安藤誠",
+      "faction": "清風クラブ",
+      "topics": [
+        "羽島市くらし応援商品券事業について",
+        "小中学生の登下校の安全指導について",
+        "水防団活動の現状と災害対応について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "南谷清司",
+      "faction": null,
+      "topics": [
+        "市長の県市長会長就任の意義について",
+        "市職員の自家用車による出張について",
+        "青少年育成とスポーツ文化振興について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "藤川貴雄",
+      "faction": null,
+      "topics": [
+        "「ふるさと住民登録制度」について",
+        "自治体DXについて",
+        "自転車の安全対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "山田紘治",
+      "faction": null,
+      "topics": [
+        "LRT構想について",
+        "中日ドラゴンズ2軍球場施設応募について",
+        "美濃縞伝承館の継承の活動場所提供について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "安井智子",
+      "faction": null,
+      "topics": [
+        "マイナンバーカードについて",
+        "命と暮らしを守る地域力の向上について",
+        "ナフサショックについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "佐藤健",
+      "faction": null,
+      "topics": [
+        "朝鮮学校補助金について",
+        "ごみの処理や自治会負担軽減",
+        "自治会の強制的共同募金からの移行と、寄付の充実に向けた税額控除の広報のあり方について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/0806junjo.pdf",
+      "sort_order": 16
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "安藤誠",
+      "faction": "清風クラブ",
+      "topics": [
+        "羽島市民病院の経営改善について",
+        "保育人材の確保と羽島市独自の保育士ジョブフェア開催について",
+        "高齢者インフルエンザ予防接種について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "河﨑周平",
+      "faction": "清和クラブ",
+      "topics": [
+        "誰一人取り残さない子育て支援について",
+        "多様な学びと地域連携の推進について",
+        "官民共創によるまちづくりについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "豊島保夫",
+      "faction": "元気・羽島クラブ",
+      "topics": [
+        "子どもたちを対象にしたスポーツ関係団体・クラブ等に対するハラスメント対策と個人負担の重荷について",
+        "小中学校等における児童・生徒・教職員の近況について",
+        "地域猫活動への支援と災害時のペットの避難対応について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "後藤徹",
+      "faction": "公明党",
+      "topics": [
+        "感震ブレーカーの普及促進について",
+        "高齢者の肺炎予防対策について",
+        "生涯学習とデジタルデバイド対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "佐藤健",
+      "faction": null,
+      "topics": [
+        "粗大ごみの戸別回収の利便性向上",
+        "市職員資格等取得助成金交付規程の現代化",
+        "猫の不妊手術の支援充実",
+        "新幹線の終電の延長など",
+        "街灯不足について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "粟津明",
+      "faction": "自由クラブ",
+      "topics": [
+        "羽島市民病院の今後の経営方針について",
+        "物価高騰対応重点支援地方創生臨時交付金について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "近藤伸二",
+      "faction": "新伸会",
+      "topics": [
+        "令和8年熊本地震を教訓とした災害対応について",
+        "指定管理者への職員派遣について",
+        "観光事業と花火大会について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "花村隆",
+      "faction": "日本共産党羽島市議団",
+      "topics": [
+        "羽島市の教育について",
+        "避難所の環境改善について",
+        "補聴器購入費の一部助成について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "南谷佳寛",
+      "faction": "清風クラブ",
+      "topics": [
+        "持続可能な自治会活動について",
+        "高齢者の社会参画と生きがいづくりについて",
+        "雑草・雑木の管理について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "堀隆和",
+      "faction": "正統派・無所属の会",
+      "topics": [
+        "ごみの不法投棄問題の対応について",
+        "羽島市の観光資源と観光行政について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "安井智子",
+      "faction": null,
+      "topics": [
+        "審議会等における女性登用の加速と「女性人材バンク」の活性化について",
+        "「子育て支援企業認証制度」の普及について",
+        "女性活躍の推進と女性消防吏員の採用について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "南谷清司",
+      "faction": null,
+      "topics": [
+        "消費税減税の市財政への影響について",
+        "中学生年代のスポーツ文化環境について",
+        "ネット利用を巡る青少年育成について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "藤川貴雄",
+      "faction": null,
+      "topics": [
+        "外国語教育の現状と今後について",
+        "「羽島市くらし応援商品券事業」について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "川柳雅裕",
+      "faction": null,
+      "topics": [
+        "災害時の避難・物資確保や避難所の高温対策について",
+        "頑張れ、羽島市民病院「大切な市民病院を市民で支え守るために」寄附やスポンサーの開拓、有料広告などによる収入増について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "後藤國弘",
+      "faction": null,
+      "topics": [
+        "消防行政について",
+        "大規模災害に備えて",
+        "ゴミ集積所の管理について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "野口佳宏",
+      "faction": null,
+      "topics": [
+        "子ども達への安全対策",
+        "ボランティア環境の充実について",
+        "子ども会組織の現状と将来に向けた取り組みについて",
+        "公共施設の雨漏り対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2672/R0809ippannjunjo.pdf",
+      "sort_order": 16
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "河﨑周平",
+      "role": null,
+      "faction": "清和クラブ",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    },
+    {
+      "seat_number": 2,
+      "name": "安藤誠",
+      "role": null,
+      "faction": "清風クラブ",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    },
+    {
+      "seat_number": 3,
+      "name": "後藤徹",
+      "role": null,
+      "faction": "公明党",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    },
+    {
+      "seat_number": 4,
+      "name": "佐藤健",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    },
+    {
+      "seat_number": 5,
+      "name": "南谷清司",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    },
+    {
+      "seat_number": 6,
+      "name": "粟津明",
+      "role": null,
+      "faction": "自由クラブ",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    },
+    {
+      "seat_number": 7,
+      "name": "原一郎",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    },
+    {
+      "seat_number": 8,
+      "name": "安井智子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    },
+    {
+      "seat_number": 9,
+      "name": "川柳雅裕",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    },
+    {
+      "seat_number": 10,
+      "name": "野口佳宏",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    },
+    {
+      "seat_number": 11,
+      "name": "後藤國弘",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    },
+    {
+      "seat_number": 12,
+      "name": "堀隆和",
+      "role": null,
+      "faction": "正統派・無所属の会",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    },
+    {
+      "seat_number": 13,
+      "name": "藤川貴雄",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    },
+    {
+      "seat_number": 14,
+      "name": "豊島保夫",
+      "role": null,
+      "faction": "元気・羽島クラブ",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    },
+    {
+      "seat_number": 15,
+      "name": "南谷佳寛",
+      "role": null,
+      "faction": "清風クラブ",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    },
+    {
+      "seat_number": 16,
+      "name": "花村隆",
+      "role": null,
+      "faction": "日本共産党羽島市議団",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    },
+    {
+      "seat_number": 17,
+      "name": "山田紘治",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    },
+    {
+      "seat_number": 18,
+      "name": "近藤伸二",
+      "role": null,
+      "faction": "新伸会",
+      "source_url": "https://www.city.hashima.lg.jp/secure/2673/7-6singikekka.pdf"
+    }
+  ]
 }
