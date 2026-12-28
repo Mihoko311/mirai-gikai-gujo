@@ -2,2500 +2,1955 @@
   "sessions": [
     {
       "id": "r8-june",
-      "name": "令和8年第2回各務原市議会（6月定例会）",
+      "name": "令和8年第2回可児市議会定例会（6月定例会）",
       "kind": "定例会",
-      "starts_on": "2026-06-02",
-      "ends_on": "2026-06-25",
+      "starts_on": "2026-06-03",
+      "ends_on": "2026-06-26",
       "status": "held",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "sort_order": 1,
-      "summary": "令和8年度の流れ：6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。6月定例会は6月2日に開会し、6月15日・16日に一般質問（17人）、6月25日に閉会しました。専決処分の承認1件、市長提出議案23件（議第45号〜議第67号）、議案の訂正1件、請願3件、陳情3件の計31件を収録しています。請願3件はいずれも不採択でした。賛否が分かれた4件（議第67号、請願第2号〜第4号）については議員別賛否が公式サイトで公表されています。一般質問の答弁要旨は市議会だより第214号（令和8年8月号）に掲載がなく質問項目のみのため、答弁要旨は未収録です。"
+      "summary": "令和8年度の流れ：6月定例会（第2回）、8月臨時会（第3回、議長・副議長選挙）、8月・9月定例会（第4回、令和7年度決算認定）、12月定例会（第5回）と続き、令和9年2月・3月定例会（第1回）が開催予定です。6月定例会は6月3日から6月26日までの24日間で、承認4件・議案18件の計22件を収録し、全て全会一致で承認・可決されました。一般質問は6月11日・12日に13人が行いました。答弁要旨は議会だより『議会のトビラ』第101号に掲載されていますが、本seedでは転記待ちです。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。"
     },
     {
-      "id": "r8-september",
-      "name": "令和8年第3回各務原市議会（9月定例会）",
-      "kind": "定例会",
-      "starts_on": "2026-09-01",
-      "ends_on": "2026-09-30",
+      "id": "r8-aug-extra",
+      "name": "令和8年第3回可児市議会臨時会（8月臨時会）",
+      "kind": "臨時会",
+      "starts_on": "2026-08-06",
+      "ends_on": "2026-08-06",
       "status": "held",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-3",
       "sort_order": 2,
-      "summary": "令和8年度の流れ：6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。9月定例会は9月1日に開会し、9月14日・15日に質疑・一般質問（16人）、9月30日に閉会しました。令和7年度決算認定6件、市長提出議案21件（議第68号〜議第88号）、議員派遣の件1件の計28件を収録し、いずれも原案認定・原案可決・原案同意・可決となりました。賛否が分かれた4件（認第1号・認第2号、議第68号、議第77号）については議員別賛否が公式サイトで公表されています。一般質問の答弁要旨は市議会だより第217号（令和8年11月号）に掲載がなく質問項目のみのため、答弁要旨は未収録です。"
+      "summary": "令和8年度の流れ：6月定例会（第2回）、8月臨時会（第3回、議長・副議長選挙）、8月・9月定例会（第4回、令和7年度決算認定）、12月定例会（第5回）と続き、令和9年2月・3月定例会（第1回）が開催予定です。8月臨時会は8月6日の1日間で、議長に髙木将延議員、副議長に天羽良明議員が選出され、常任委員・議会運営委員の選任などが行われました。議案は請負契約の締結1件で、全会一致で可決されました。一般質問はありません。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。"
     },
     {
-      "id": "r8-december",
-      "name": "令和8年第4回各務原市議会（12月定例会）",
+      "id": "r8-sept",
+      "name": "令和8年第4回可児市議会定例会（8月・9月定例会）",
+      "kind": "定例会",
+      "starts_on": "2026-08-20",
+      "ends_on": "2026-09-28",
+      "status": "held",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
+      "sort_order": 3,
+      "summary": "令和8年度の流れ：6月定例会（第2回）、8月臨時会（第3回、議長・副議長選挙）、8月・9月定例会（第4回、令和7年度決算認定）、12月定例会（第5回）と続き、令和9年2月・3月定例会（第1回）が開催予定です。8月・9月定例会は8月20日から9月28日までの40日間で、認定13件・議案13件の計26件を収録しました。令和7年度一般会計など決算認定4件は賛成多数で認定され、反対は伊藤健二議員・冨田牧子議員でした。その他は全会一致で認定・可決されました。一般質問は9月3日・4日に行われ、公式の一般質問ページに掲載された11人を収録しています（議案・議決結果ページの概要では10人とされており、人数の食い違いは要確認です）。答弁要旨は議会だより『議会のトビラ』に掲載される分で、本seedでは転記待ちです。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。"
+    },
+    {
+      "id": "r8-dec",
+      "name": "令和8年第5回可児市議会定例会（12月定例会）",
       "kind": "定例会",
       "starts_on": "2026-11-27",
-      "ends_on": "2026-12-22",
+      "ends_on": "2026-12-18",
       "status": "held",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
-      "sort_order": 3,
-      "summary": "令和8年度の流れ：6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。12月定例会は11月27日に開会し、12月10日・11日に質疑・一般質問（17人）、12月22日に閉会しました。市長提出議案21件（議第89号〜議第109号）、議員提出議案2件（市議第3号・市議第4号）、請願2件、陳情5件の計30件を収録しています。請願2件はいずれも不採択でした。賛否が分かれた7件（議第90号・議第96号・議第99号・議第102号・議第109号、請願第5号・第6号）については議員別賛否が公式サイトで公表されています。市議会だよりは最新が第219号（令和9年1月号、12月定例会の議案紹介）で、審議結果と質問一覧は次号（2月1日号）に掲載予定とされており、一般質問の答弁要旨は未公表です。"
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "sort_order": 4,
+      "summary": "令和8年度の流れ：6月定例会（第2回）、8月臨時会（第3回、議長・副議長選挙）、8月・9月定例会（第4回、令和7年度決算認定）、12月定例会（第5回）と続き、令和9年2月・3月定例会（第1回）が開催予定です。12月定例会は11月27日から12月18日までの22日間で、議案19件・請願1件・委員会提出議案（発委）2件の計22件を収録しました。国民健康保険税条例など3件は賛成多数で可決され、伊藤健二議員・冨田牧子議員らが反対しました。請願第1号「非核三原則の堅持」を求める意見書の提出を求める請願は賛成多数で採択され、総務企画委員会提出の意見書も賛成多数で可決されました（反対は奥村新五議員）。一般質問は12月3日・4日に13人が行いました。答弁要旨を載せる議会だよりは未発行のため、一般質問は通告段階として収録しています。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年第1回各務原市議会（3月定例会）",
+      "name": "令和9年第1回可児市議会定例会（2月・3月定例会）",
       "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
+      "starts_on": "2027-02-24",
+      "ends_on": "2027-03-23",
       "status": "scheduled",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/index.html",
-      "sort_order": 4,
-      "summary": "令和8年度の流れ：6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。3月定例会の日程・議案・質問者は公式サイトで未公表のため、開催予定としてのみ掲載しています。"
+      "source_url": "https://gikai-kani.lg.jp/honkaigi",
+      "sort_order": 5,
+      "summary": "令和8年度の流れ：6月定例会（第2回）、8月臨時会（第3回、議長・副議長選挙）、8月・9月定例会（第4回、令和7年度決算認定）、12月定例会（第5回）と続き、令和9年2月・3月定例会（第1回）が開催予定です。令和9年第1回定例会は令和9年2月24日から3月23日までの日程が公式サイトの本会議日程ページに掲載されています。議案・一般質問者は未公表のため、開催予定としてのみ収録しています。"
     }
   ],
   "bills": [
     {
-      "id": "kakamigahara-r8-june-01",
+      "id": "kani-r8-june-01",
       "session_id": "r8-june",
-      "number_label": "議案の訂正",
-      "kind": "その他",
-      "title": "議案の訂正(議第66号 工事委託協定の締結(高山本線蘇原・各務ケ原間 12k364m付近少年院踏切道歩道設置工事))",
-      "result": "許可",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "number_label": "承認第1号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて",
+      "result": "全会一致で承認",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 1
     },
     {
-      "id": "kakamigahara-r8-june-02",
+      "id": "kani-r8-june-02",
       "session_id": "r8-june",
-      "number_label": "議第67号",
-      "kind": "議案",
-      "title": "令和8年度各務原市一般会計補正予算(第3号)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "number_label": "承認第2号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて",
+      "result": "全会一致で承認",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 2
     },
     {
-      "id": "kakamigahara-r8-june-03",
+      "id": "kani-r8-june-03",
       "session_id": "r8-june",
-      "number_label": "議第65号",
-      "kind": "議案",
-      "title": "各務原市消防団員等公務災害補償条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて",
+      "result": "全会一致で承認",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 3
     },
     {
-      "id": "kakamigahara-r8-june-04",
+      "id": "kani-r8-june-04",
       "session_id": "r8-june",
-      "number_label": "議第66号",
-      "kind": "議案",
-      "title": "工事委託協定の締結(高山本線蘇原・各務ケ原間12k364m付近少年院踏切道歩道設置工事)",
-      "result": "原案同意",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "number_label": "承認第4号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて",
+      "result": "全会一致で承認",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 4
     },
     {
-      "id": "kakamigahara-r8-june-05",
+      "id": "kani-r8-june-05",
       "session_id": "r8-june",
-      "number_label": "専第2号",
-      "kind": "専決処分",
-      "title": "専決処分の承認(各務原市税条例の一部を改正する条例)",
-      "result": "原案承認",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "number_label": "議案第29号",
+      "kind": "議案",
+      "title": "令和８年度可児市一般会計補正予算（第１号）について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 5
     },
     {
-      "id": "kakamigahara-r8-june-06",
+      "id": "kani-r8-june-06",
       "session_id": "r8-june",
-      "number_label": "議第45号",
+      "number_label": "議案第30号",
       "kind": "議案",
-      "title": "令和8年度各務原市一般会計補正予算(第1号)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "title": "令和８年度可児市可児御嵩インターチェンジ工業団地開発事業特別会計補正予算（第１号）について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 6
     },
     {
-      "id": "kakamigahara-r8-june-07",
+      "id": "kani-r8-june-07",
       "session_id": "r8-june",
-      "number_label": "議第46号",
+      "number_label": "議案第31号",
       "kind": "議案",
-      "title": "令和8年度各務原市一般会計補正予算(第2号)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "title": "可児市情報通信技術を活用した行政の推進に関する条例及び可児市印鑑条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 7
     },
     {
-      "id": "kakamigahara-r8-june-08",
+      "id": "kani-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "議第47号",
+      "number_label": "議案第32号",
       "kind": "議案",
-      "title": "令和8年度各務原市介護保険事業特別会計補正予算(第1号)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "title": "可児市税条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 8
     },
     {
-      "id": "kakamigahara-r8-june-09",
+      "id": "kani-r8-june-09",
       "session_id": "r8-june",
-      "number_label": "議第48号",
+      "number_label": "議案第33号",
       "kind": "議案",
-      "title": "各務原市防災会議条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "title": "可児市児童発達支援センター設置条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 9
     },
     {
-      "id": "kakamigahara-r8-june-10",
+      "id": "kani-r8-june-10",
       "session_id": "r8-june",
-      "number_label": "議第49号",
+      "number_label": "議案第34号",
       "kind": "議案",
-      "title": "各務原市国民保護協議会条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "title": "可児市火入れに関する条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 10
     },
     {
-      "id": "kakamigahara-r8-june-11",
+      "id": "kani-r8-june-11",
       "session_id": "r8-june",
-      "number_label": "議第50号",
+      "number_label": "議案第35号",
       "kind": "議案",
-      "title": "各務原市税条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "title": "可児市移動等円滑化のために必要な市道の構造に関する基準を定める条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 11
     },
     {
-      "id": "kakamigahara-r8-june-12",
+      "id": "kani-r8-june-12",
       "session_id": "r8-june",
-      "number_label": "議第51号",
+      "number_label": "議案第36号",
       "kind": "議案",
-      "title": "各務原市印鑑条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "title": "可児市消防団員等公務災害補償条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 12
     },
     {
-      "id": "kakamigahara-r8-june-13",
+      "id": "kani-r8-june-13",
       "session_id": "r8-june",
-      "number_label": "議第52号",
+      "number_label": "議案第37号",
       "kind": "議案",
-      "title": "各務原市一般旅券印紙購買基金条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "title": "監査委員の選任について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 13
     },
     {
-      "id": "kakamigahara-r8-june-14",
+      "id": "kani-r8-june-14",
       "session_id": "r8-june",
-      "number_label": "議第53号",
+      "number_label": "議案第38号",
       "kind": "議案",
-      "title": "各務原市附属機関設置条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "title": "大森財産区管理委員の選任について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 14
     },
     {
-      "id": "kakamigahara-r8-june-15",
+      "id": "kani-r8-june-15",
       "session_id": "r8-june",
-      "number_label": "議第54号",
+      "number_label": "議案第39号",
       "kind": "議案",
-      "title": "各務原市特定教育・保育施設および特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "title": "請負契約の締結について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 15
     },
     {
-      "id": "kakamigahara-r8-june-16",
+      "id": "kani-r8-june-16",
       "session_id": "r8-june",
-      "number_label": "議第55号",
+      "number_label": "議案第40号",
       "kind": "議案",
-      "title": "各務原市家庭的保育事業等の設備および運営に関する基準を定める条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "title": "請負契約の締結について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 16
     },
     {
-      "id": "kakamigahara-r8-june-17",
+      "id": "kani-r8-june-17",
       "session_id": "r8-june",
-      "number_label": "議第56号",
+      "number_label": "議案第41号",
       "kind": "議案",
-      "title": "各務原市附属機関設置条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "title": "請負契約の締結について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 17
     },
     {
-      "id": "kakamigahara-r8-june-18",
+      "id": "kani-r8-june-18",
       "session_id": "r8-june",
-      "number_label": "議第57号",
+      "number_label": "議案第42号",
       "kind": "議案",
-      "title": "各務原市学校給食センター条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "title": "財産の取得について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 18
     },
     {
-      "id": "kakamigahara-r8-june-19",
+      "id": "kani-r8-june-19",
       "session_id": "r8-june",
-      "number_label": "議第58号",
+      "number_label": "議案第43号",
       "kind": "議案",
-      "title": "各務原市地区計画区域内における建築物等の制限に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "title": "財産の処分について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 19
     },
     {
-      "id": "kakamigahara-r8-june-20",
+      "id": "kani-r8-june-20",
       "session_id": "r8-june",
-      "number_label": "議第59号",
+      "number_label": "議案第44号",
       "kind": "議案",
-      "title": "各務原市水道事業および下水道事業の設置等に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "title": "財産の処分について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 20
     },
     {
-      "id": "kakamigahara-r8-june-21",
+      "id": "kani-r8-june-21",
       "session_id": "r8-june",
-      "number_label": "議第60号",
+      "number_label": "議案第45号",
       "kind": "議案",
-      "title": "財産の取得について(職員用パソコン等)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "title": "令和８年度可児市一般会計補正予算（第２号）について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 21
     },
     {
-      "id": "kakamigahara-r8-june-22",
+      "id": "kani-r8-june-22",
       "session_id": "r8-june",
-      "number_label": "議第61号",
+      "number_label": "議案第46号",
       "kind": "議案",
-      "title": "財産の処分について(タブレット端末等)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
+      "title": "農業委員会委員の任命について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2",
       "source_is_pdf": false,
       "sort_order": 22
     },
     {
-      "id": "kakamigahara-r8-june-23",
-      "session_id": "r8-june",
-      "number_label": "議第62号",
+      "id": "kani-r8-aug-extra-01",
+      "session_id": "r8-aug-extra",
+      "number_label": "議案第47号",
       "kind": "議案",
-      "title": "損害賠償の額を定めること",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "kakamigahara-r8-june-24",
-      "session_id": "r8-june",
-      "number_label": "議第63号",
-      "kind": "議案",
-      "title": "各務原市教育委員会委員の任命(大堀憲氏)",
-      "result": "原案同意",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "kakamigahara-r8-june-25",
-      "session_id": "r8-june",
-      "number_label": "議第64号",
-      "kind": "議案",
-      "title": "各務原市固定資産評価員の選任(遠藤喜久雄氏)",
-      "result": "原案同意",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "kakamigahara-r8-june-26",
-      "session_id": "r8-june",
-      "number_label": "請願第2号",
-      "kind": "請願",
-      "title": "小中学校の完全給食無償化の実現を求める請願",
-      "result": "不採択",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "kakamigahara-r8-june-27",
-      "session_id": "r8-june",
-      "number_label": "請願第3号",
-      "kind": "請願",
-      "title": "ホルムズ海峡封鎖等の影響による中小業者の緊急事態の打開を求める請願",
-      "result": "不採択",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
-      "source_is_pdf": false,
-      "sort_order": 27
-    },
-    {
-      "id": "kakamigahara-r8-june-28",
-      "session_id": "r8-june",
-      "number_label": "請願第4号",
-      "kind": "請願",
-      "title": "小・中学校等にPFAS対策用浄水器再設置を求める請願",
-      "result": "不採択",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
-      "source_is_pdf": false,
-      "sort_order": 28
-    },
-    {
-      "id": "kakamigahara-r8-june-29",
-      "session_id": "r8-june",
-      "number_label": "陳情（番号なし）",
-      "kind": "陳情",
-      "title": "介護報酬および障害福祉サービス等報酬の臨時改定にむけて国への意見書採択を求める陳情",
-      "result": "委員協議会にて聞置き",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
-      "source_is_pdf": false,
-      "sort_order": 29
-    },
-    {
-      "id": "kakamigahara-r8-june-30",
-      "session_id": "r8-june",
-      "number_label": "陳情（番号なし）",
-      "kind": "陳情",
-      "title": "保育等の公定価格の見直しに向けて国への意見書採択を求める陳情",
-      "result": "委員協議会にて聞置き",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
-      "source_is_pdf": false,
-      "sort_order": 30
-    },
-    {
-      "id": "kakamigahara-r8-june-31",
-      "session_id": "r8-june",
-      "number_label": "陳情（番号なし）",
-      "kind": "陳情",
-      "title": "mRNAワクチン(レプリコンワクチンを含む)接種事業中止の意見書提出を求める陳情",
-      "result": "委員協議会にて聞置き",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html",
-      "source_is_pdf": false,
-      "sort_order": 31
-    },
-    {
-      "id": "kakamigahara-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "認第1号",
-      "kind": "認定",
-      "title": "令和7年度各務原市一般会計決算の認定",
-      "result": "原案認定",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
+      "title": "請負契約の締結について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-3",
       "source_is_pdf": false,
       "sort_order": 1
     },
     {
-      "id": "kakamigahara-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "認第2号",
+      "id": "kani-r8-sept-01",
+      "session_id": "r8-sept",
+      "number_label": "認定第1号",
       "kind": "認定",
-      "title": "令和7年度各務原市国民健康保険事業特別会計決算の認定",
-      "result": "原案認定",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "kakamigahara-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "認第3号",
-      "kind": "認定",
-      "title": "令和7年度各務原市介護保険事業特別会計決算の認定",
-      "result": "原案認定",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "kakamigahara-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "認第4号",
-      "kind": "認定",
-      "title": "令和7年度各務原市後期高齢者医療事業特別会計決算の認定",
-      "result": "原案認定",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "kakamigahara-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "認第5号",
-      "kind": "認定",
-      "title": "令和7年度各務原市水道事業会計決算の認定",
-      "result": "原案認定",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "kakamigahara-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "認第6号",
-      "kind": "認定",
-      "title": "令和7年度各務原市下水道事業会計決算の認定",
-      "result": "原案認定",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "kakamigahara-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "議第68号",
-      "kind": "議案",
-      "title": "令和8年度各務原市一般会計補正予算(第4号)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "kakamigahara-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議第69号",
-      "kind": "議案",
-      "title": "令和8年度各務原市介護保険事業特別会計補正予算(第2号)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "kakamigahara-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議第70号",
-      "kind": "議案",
-      "title": "令和8年度各務原市後期高齢者医療事業特別会計補正予算(第1号)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "kakamigahara-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議第71号",
-      "kind": "議案",
-      "title": "各務原市認可地縁団体の印鑑の登録および証明に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "kakamigahara-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議第72号",
-      "kind": "議案",
-      "title": "各務原市火災予防条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "kakamigahara-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "議第73号",
-      "kind": "議案",
-      "title": "各務原市印鑑条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "kakamigahara-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議第74号",
-      "kind": "議案",
-      "title": "各務原市個人番号の利用および特定個人情報の提供に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "kakamigahara-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "議第75号",
-      "kind": "議案",
-      "title": "各務原市家庭的保育事業等の設備および運営に関する基準を定める条例および各務原市乳児等通園支援事業の設備および運営に関する基準を定める条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "kakamigahara-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "議第76号",
-      "kind": "議案",
-      "title": "各務原市都市景観条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "kakamigahara-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "議第77号",
-      "kind": "議案",
-      "title": "各務原市附属機関設置条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "kakamigahara-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "議第78号",
-      "kind": "議案",
-      "title": "財産の取得(高規格救急自動車(西部方面消防署)）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "kakamigahara-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "議第79号",
-      "kind": "議案",
-      "title": "令和7年度各務原市水道事業会計未処分利益剰余金の処分",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "kakamigahara-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "議第80号",
-      "kind": "議案",
-      "title": "市道路線の廃止および認定(市道鵜1410号線)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "kakamigahara-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "議第81号",
-      "kind": "議案",
-      "title": "市道路線の廃止および認定(市道那290号線)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "kakamigahara-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "議第82号",
-      "kind": "議案",
-      "title": "市道路線の廃止および認定(市道鵜271号線ほか1路線)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "kakamigahara-r8-september-22",
-      "session_id": "r8-september",
-      "number_label": "議第83号",
-      "kind": "議案",
-      "title": "各務原市固定資産評価審査委員会委員の選任(松岡伸浩氏)",
-      "result": "原案同意",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "kakamigahara-r8-september-23",
-      "session_id": "r8-september",
-      "number_label": "議第84号",
-      "kind": "議案",
-      "title": "人権擁護委員候補者の推薦(小池文代氏)",
-      "result": "原案同意",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "kakamigahara-r8-september-24",
-      "session_id": "r8-september",
-      "number_label": "議第85号",
-      "kind": "議案",
-      "title": "人権擁護委員候補者の推薦(北川宥智氏)",
-      "result": "原案同意",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "kakamigahara-r8-september-25",
-      "session_id": "r8-september",
-      "number_label": "議第86号",
-      "kind": "議案",
-      "title": "人権擁護委員候補者の推薦(安東節子氏)",
-      "result": "原案同意",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "kakamigahara-r8-september-26",
-      "session_id": "r8-september",
-      "number_label": "議第87号",
-      "kind": "議案",
-      "title": "人権擁護委員候補者の推薦(遠藤久美子氏)",
-      "result": "原案同意",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "kakamigahara-r8-september-27",
-      "session_id": "r8-september",
-      "number_label": "議第88号",
-      "kind": "議案",
-      "title": "人権擁護委員候補者の推薦(小川幸弥氏)",
-      "result": "原案同意",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 27
-    },
-    {
-      "id": "kakamigahara-r8-september-28",
-      "session_id": "r8-september",
-      "number_label": "議員派遣の件",
-      "kind": "議員派遣",
-      "title": "議員派遣の件(研修会、会議への出席)",
-      "result": "可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
-      "source_is_pdf": false,
-      "sort_order": 28
-    },
-    {
-      "id": "kakamigahara-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "議第109号",
-      "kind": "議案",
-      "title": "令和8年度各務原市一般会計補正予算(第7号)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "title": "令和７年度可児市一般会計歳入歳出決算認定について",
+      "result": "賛成多数で認定",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 1
     },
     {
-      "id": "kakamigahara-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "市議第4号",
-      "kind": "議員提出議案",
-      "title": "各務原市議会の個人情報の保護に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-sept-02",
+      "session_id": "r8-sept",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和７年度可児市国民健康保険事業特別会計歳入歳出決算認定について",
+      "result": "賛成多数で認定",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 2
     },
     {
-      "id": "kakamigahara-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "議第89号",
-      "kind": "議案",
-      "title": "令和8年度各務原市一般会計補正予算(第5号)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-sept-03",
+      "session_id": "r8-sept",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和７年度可児市後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "賛成多数で認定",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 3
     },
     {
-      "id": "kakamigahara-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "議第90号",
-      "kind": "議案",
-      "title": "令和8年度各務原市一般会計補正予算(第6号)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-sept-04",
+      "session_id": "r8-sept",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和７年度可児市介護保険特別会計歳入歳出決算認定について",
+      "result": "賛成多数で認定",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 4
     },
     {
-      "id": "kakamigahara-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "議第91号",
-      "kind": "議案",
-      "title": "令和8年度各務原市国民健康保険事業特別会計補正予算(第1号)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-sept-05",
+      "session_id": "r8-sept",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和７年度可児市自家用工業用水道事業特別会計歳入歳出決算認定について",
+      "result": "全会一致で認定",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 5
     },
     {
-      "id": "kakamigahara-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議第92号",
-      "kind": "議案",
-      "title": "令和8年度各務原市介護保険事業特別会計補正予算(第3号)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-sept-06",
+      "session_id": "r8-sept",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和７年度可児市可児御嵩インターチェンジ工業団地開発事業特別会計歳入歳出決算認定について",
+      "result": "全会一致で認定",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 6
     },
     {
-      "id": "kakamigahara-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議第93号",
-      "kind": "議案",
-      "title": "令和8年度各務原市後期高齢者医療事業特別会計補正予算(第2号)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-sept-07",
+      "session_id": "r8-sept",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和７年度可児市土田財産区特別会計歳入歳出決算認定について",
+      "result": "全会一致で認定",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 7
     },
     {
-      "id": "kakamigahara-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議第94号",
-      "kind": "議案",
-      "title": "令和8年度各務原市水道事業会計補正予算(第1号)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-sept-08",
+      "session_id": "r8-sept",
+      "number_label": "認定第8号",
+      "kind": "認定",
+      "title": "令和７年度可児市北姫財産区特別会計歳入歳出決算認定について",
+      "result": "全会一致で認定",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 8
     },
     {
-      "id": "kakamigahara-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "議第95号",
-      "kind": "議案",
-      "title": "令和8年度各務原市下水道事業会計補正予算(第1号)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-sept-09",
+      "session_id": "r8-sept",
+      "number_label": "認定第9号",
+      "kind": "認定",
+      "title": "令和７年度可児市平牧財産区特別会計歳入歳出決算認定について",
+      "result": "全会一致で認定",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 9
     },
     {
-      "id": "kakamigahara-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "議第96号",
-      "kind": "議案",
-      "title": "各務原市常勤の特別職職員の給与に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-sept-10",
+      "session_id": "r8-sept",
+      "number_label": "認定第10号",
+      "kind": "認定",
+      "title": "令和７年度可児市二野財産区特別会計歳入歳出決算認定について",
+      "result": "全会一致で認定",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 10
     },
     {
-      "id": "kakamigahara-r8-december-11",
-      "session_id": "r8-december",
-      "number_label": "議第97号",
-      "kind": "議案",
-      "title": "各務原市職員の給与に関する条例等の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-sept-11",
+      "session_id": "r8-sept",
+      "number_label": "認定第11号",
+      "kind": "認定",
+      "title": "令和７年度可児市大森財産区特別会計歳入歳出決算認定について",
+      "result": "全会一致で認定",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 11
     },
     {
-      "id": "kakamigahara-r8-december-12",
-      "session_id": "r8-december",
-      "number_label": "議第98号",
-      "kind": "議案",
-      "title": "各務原市「財政事情」の作成および公表に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-sept-12",
+      "session_id": "r8-sept",
+      "number_label": "認定第12号",
+      "kind": "認定",
+      "title": "令和７年度可児市水道事業会計決算認定について",
+      "result": "全会一致で認定",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 12
     },
     {
-      "id": "kakamigahara-r8-december-13",
-      "session_id": "r8-december",
-      "number_label": "議第99号",
-      "kind": "議案",
-      "title": "各務原市福祉医療費助成に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-sept-13",
+      "session_id": "r8-sept",
+      "number_label": "認定第13号",
+      "kind": "認定",
+      "title": "令和７年度可児市下水道事業会計決算認定について",
+      "result": "全会一致で認定",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 13
     },
     {
-      "id": "kakamigahara-r8-december-14",
-      "session_id": "r8-december",
-      "number_label": "議第100号",
+      "id": "kani-r8-sept-14",
+      "session_id": "r8-sept",
+      "number_label": "議案第48号",
       "kind": "議案",
-      "title": "各務原市産業会館条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "title": "令和８年度可児市一般会計補正予算（第３号）について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 14
     },
     {
-      "id": "kakamigahara-r8-december-15",
-      "session_id": "r8-december",
-      "number_label": "議第101号",
+      "id": "kani-r8-sept-15",
+      "session_id": "r8-sept",
+      "number_label": "議案第49号",
       "kind": "議案",
-      "title": "各務原市文化会館条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "title": "令和８年度可児市国民健康保険事業特別会計補正予算（第１号）について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 15
     },
     {
-      "id": "kakamigahara-r8-december-16",
-      "session_id": "r8-december",
-      "number_label": "議第102号",
+      "id": "kani-r8-sept-16",
+      "session_id": "r8-sept",
+      "number_label": "議案第50号",
       "kind": "議案",
-      "title": "各務原市放課後児童健全育成事業の実施に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "title": "令和８年度可児市介護保険特別会計補正予算（第１号）について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 16
     },
     {
-      "id": "kakamigahara-r8-december-17",
-      "session_id": "r8-december",
-      "number_label": "議第103号",
+      "id": "kani-r8-sept-17",
+      "session_id": "r8-sept",
+      "number_label": "議案第51号",
       "kind": "議案",
-      "title": "各務原市水道事業および下水道事業の設置等に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "title": "令和８年度可児市下水道事業会計補正予算（第１号）について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 17
     },
     {
-      "id": "kakamigahara-r8-december-18",
-      "session_id": "r8-december",
-      "number_label": "議第104号",
+      "id": "kani-r8-sept-18",
+      "session_id": "r8-sept",
+      "number_label": "議案第52号",
       "kind": "議案",
-      "title": "工事請負契約の締結(慈光園改修工事)",
-      "result": "原案同意",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "title": "可児市行政手続条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 18
     },
     {
-      "id": "kakamigahara-r8-december-19",
-      "session_id": "r8-december",
-      "number_label": "議第105号",
+      "id": "kani-r8-sept-19",
+      "session_id": "r8-sept",
+      "number_label": "議案第53号",
       "kind": "議案",
-      "title": "工事委託協定の変更(高山本線各務ケ原・鵜沼間14k095m付近各務ケ原道踏切道拡幅工事)",
-      "result": "原案同意",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "title": "可児市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 19
     },
     {
-      "id": "kakamigahara-r8-december-20",
-      "session_id": "r8-december",
-      "number_label": "議第106号",
+      "id": "kani-r8-sept-20",
+      "session_id": "r8-sept",
+      "number_label": "議案第54号",
       "kind": "議案",
-      "title": "公の施設の指定管理者の指定(岐阜かかみがはら航空宇宙博物館)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "title": "可児市景観条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 20
     },
     {
-      "id": "kakamigahara-r8-december-21",
-      "session_id": "r8-december",
-      "number_label": "議第107号",
+      "id": "kani-r8-sept-21",
+      "session_id": "r8-sept",
+      "number_label": "議案第55号",
       "kind": "議案",
-      "title": "公の施設の指定管理者の指定の変更(各務原市民会館ほか1施設)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "title": "固定資産評価審査委員会委員の選任について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 21
     },
     {
-      "id": "kakamigahara-r8-december-22",
-      "session_id": "r8-december",
-      "number_label": "議第108号",
+      "id": "kani-r8-sept-22",
+      "session_id": "r8-sept",
+      "number_label": "議案第56号",
       "kind": "議案",
-      "title": "市道路線の認定(市道蘇北808号線ほか2路線)",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "title": "教育委員会委員の任命について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 22
     },
     {
-      "id": "kakamigahara-r8-december-23",
-      "session_id": "r8-december",
-      "number_label": "市議第3号",
-      "kind": "議員提出議案",
-      "title": "岐阜基地における米軍訓練に関する意見書",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-sept-23",
+      "session_id": "r8-sept",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 23
     },
     {
-      "id": "kakamigahara-r8-december-24",
-      "session_id": "r8-december",
-      "number_label": "請願第5号",
-      "kind": "請願",
-      "title": "各務原市として米軍機KC-130による岐阜基地での訓練を受け入れないことを国に求める請願",
-      "result": "不採択",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-sept-24",
+      "session_id": "r8-sept",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "令和７年度可児市水道事業会計未処分利益剰余金の処分について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 24
     },
     {
-      "id": "kakamigahara-r8-december-25",
-      "session_id": "r8-december",
-      "number_label": "請願第6号",
-      "kind": "請願",
-      "title": "家族従業者の働き分を経費として認めない所得税法第56条の廃止を国に求める請願",
-      "result": "不採択",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-sept-25",
+      "session_id": "r8-sept",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "令和７年度可児市下水道事業会計未処分利益剰余金の処分について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 25
     },
     {
-      "id": "kakamigahara-r8-december-26",
-      "session_id": "r8-december",
-      "number_label": "陳情（番号なし）",
-      "kind": "陳情",
-      "title": "令和9年度 理科教育設備整備費等補助金予算計上についての要望",
-      "result": "委員協議会にて聞置き",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-sept-26",
+      "session_id": "r8-sept",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "令和８年度可児市一般会計補正予算（第４号）について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
       "source_is_pdf": false,
       "sort_order": 26
     },
     {
-      "id": "kakamigahara-r8-december-27",
-      "session_id": "r8-december",
-      "number_label": "陳情（番号なし）",
-      "kind": "陳情",
-      "title": "各務原市シルバー人材センター支援に関する要望",
-      "result": "委員協議会にて聞置き",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-dec-01",
+      "session_id": "r8-dec",
+      "number_label": "議案第61号",
+      "kind": "議案",
+      "title": "令和８年度可児市一般会計補正予算（第５号）について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
       "source_is_pdf": false,
-      "sort_order": 27
+      "sort_order": 1
     },
     {
-      "id": "kakamigahara-r8-december-28",
-      "session_id": "r8-december",
-      "number_label": "陳情（番号なし）",
-      "kind": "陳情",
-      "title": "学校教材備品の計画的な整備推進についての要望",
-      "result": "委員協議会にて聞置き",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-dec-02",
+      "session_id": "r8-dec",
+      "number_label": "議案第62号",
+      "kind": "議案",
+      "title": "令和８年度可児市介護保険特別会計補正予算（第２号）について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
       "source_is_pdf": false,
-      "sort_order": 28
+      "sort_order": 2
     },
     {
-      "id": "kakamigahara-r8-december-29",
-      "session_id": "r8-december",
-      "number_label": "陳情（番号なし）",
-      "kind": "陳情",
-      "title": "木材の利用推進に関する要望",
-      "result": "委員協議会にて聞置き",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-dec-03",
+      "session_id": "r8-dec",
+      "number_label": "議案第63号",
+      "kind": "議案",
+      "title": "可児市一般職の任期付職員の採用等に関する条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
       "source_is_pdf": false,
-      "sort_order": 29
+      "sort_order": 3
     },
     {
-      "id": "kakamigahara-r8-december-30",
-      "session_id": "r8-december",
-      "number_label": "陳情（番号なし）",
-      "kind": "陳情",
-      "title": "国に福祉保育職場の職員の人材定着・確保のため「退職共済制度」を維持・拡充することを求める陳情",
-      "result": "委員協議会にて聞置き",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html",
+      "id": "kani-r8-dec-04",
+      "session_id": "r8-dec",
+      "number_label": "議案第64号",
+      "kind": "議案",
+      "title": "可児市議会議員の議員報酬等に関する条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
       "source_is_pdf": false,
-      "sort_order": 30
+      "sort_order": 4
+    },
+    {
+      "id": "kani-r8-dec-05",
+      "session_id": "r8-dec",
+      "number_label": "議案第65号",
+      "kind": "議案",
+      "title": "可児市常勤の特別職職員の給与に関する条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "kani-r8-dec-06",
+      "session_id": "r8-dec",
+      "number_label": "議案第66号",
+      "kind": "議案",
+      "title": "可児市職員の給与支給に関する条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "kani-r8-dec-07",
+      "session_id": "r8-dec",
+      "number_label": "議案第67号",
+      "kind": "議案",
+      "title": "可児市国民健康保険税条例の一部を改正する条例の制定について",
+      "result": "賛成多数で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "kani-r8-dec-08",
+      "session_id": "r8-dec",
+      "number_label": "議案第68号",
+      "kind": "議案",
+      "title": "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の施行に伴う関係条例の整備に関する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "kani-r8-dec-09",
+      "session_id": "r8-dec",
+      "number_label": "議案第69号",
+      "kind": "議案",
+      "title": "可児市福祉医療費助成に関する条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "kani-r8-dec-10",
+      "session_id": "r8-dec",
+      "number_label": "議案第70号",
+      "kind": "議案",
+      "title": "可児市特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "result": "賛成多数で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "kani-r8-dec-11",
+      "session_id": "r8-dec",
+      "number_label": "議案第71号",
+      "kind": "議案",
+      "title": "可児市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例の制定について",
+      "result": "賛成多数で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "kani-r8-dec-12",
+      "session_id": "r8-dec",
+      "number_label": "議案第72号",
+      "kind": "議案",
+      "title": "可児市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "kani-r8-dec-13",
+      "session_id": "r8-dec",
+      "number_label": "議案第73号",
+      "kind": "議案",
+      "title": "可児市国民健康保険条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "kani-r8-dec-14",
+      "session_id": "r8-dec",
+      "number_label": "議案第74号",
+      "kind": "議案",
+      "title": "可児市廃棄物の処理及び清掃に関する条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "kani-r8-dec-15",
+      "session_id": "r8-dec",
+      "number_label": "議案第75号",
+      "kind": "議案",
+      "title": "可児市公共下水道の構造の技術上の基準及び終末処理場の維持管理に関する条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "kani-r8-dec-16",
+      "session_id": "r8-dec",
+      "number_label": "議案第76号",
+      "kind": "議案",
+      "title": "請負契約の変更について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "kani-r8-dec-17",
+      "session_id": "r8-dec",
+      "number_label": "議案第77号",
+      "kind": "議案",
+      "title": "請負契約の締結について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "kani-r8-dec-18",
+      "session_id": "r8-dec",
+      "number_label": "議案第78号",
+      "kind": "議案",
+      "title": "指定管理者の指定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "kani-r8-dec-19",
+      "session_id": "r8-dec",
+      "number_label": "議案第79号",
+      "kind": "議案",
+      "title": "損害賠償の額の決定及び和解について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "kani-r8-dec-20",
+      "session_id": "r8-dec",
+      "number_label": "請願第1号",
+      "kind": "請願",
+      "title": "日本政府に対し「非核三原則の堅持を求める意見書」の提出を求める請願について",
+      "result": "賛成多数で採択",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "kani-r8-dec-21",
+      "session_id": "r8-dec",
+      "number_label": "発委第1号",
+      "kind": "委員会提出議案",
+      "title": "可児市議会個人情報保護条例の一部を改正する条例の制定について",
+      "result": "全会一致で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "kani-r8-dec-22",
+      "session_id": "r8-dec",
+      "number_label": "発委第2号",
+      "kind": "委員会提出議案",
+      "title": "「非核三原則の堅持」を求める意見書について",
+      "result": "賛成多数で可決",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4",
+      "source_is_pdf": false,
+      "sort_order": 22
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "kakamigahara-r8-june-01",
+      "bill_id": "kani-r8-june-01",
       "level": "normal",
-      "summary": "「議案の訂正(議第66号 工事委託協定の締結(高山本線蘇原・各務ケ原間 12k364m付近少年院踏切道歩道設置工事))」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議案の訂正として掲載されています。結果は「許可」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「議案の訂正(議第66号 工事委託協定の締結(高山本線蘇原・各務ケ原間 12k364m付近少年院踏切道歩道設置工事))」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議案の訂正として掲載されています。結果は「許可」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「専決処分の承認を求めることについて」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に承認第1号として掲載されています。結果は「全会一致で承認」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「専決処分の承認を求めることについて」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に承認第1号として掲載されています。結果は「全会一致で承認」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-02",
+      "bill_id": "kani-r8-june-02",
       "level": "normal",
-      "summary": "「令和8年度各務原市一般会計補正予算(第3号)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第67号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "body": "「令和8年度各務原市一般会計補正予算(第3号)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第67号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「専決処分の承認を求めることについて」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に承認第2号として掲載されています。結果は「全会一致で承認」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「専決処分の承認を求めることについて」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に承認第2号として掲載されています。結果は「全会一致で承認」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-03",
+      "bill_id": "kani-r8-june-03",
       "level": "normal",
-      "summary": "「各務原市消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第65号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第65号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「専決処分の承認を求めることについて」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に承認第3号として掲載されています。結果は「全会一致で承認」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「専決処分の承認を求めることについて」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に承認第3号として掲載されています。結果は「全会一致で承認」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-04",
+      "bill_id": "kani-r8-june-04",
       "level": "normal",
-      "summary": "「工事委託協定の締結(高山本線蘇原・各務ケ原間12k364m付近少年院踏切道歩道設置工事)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第66号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「工事委託協定の締結(高山本線蘇原・各務ケ原間12k364m付近少年院踏切道歩道設置工事)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第66号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「専決処分の承認を求めることについて」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に承認第4号として掲載されています。結果は「全会一致で承認」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「専決処分の承認を求めることについて」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に承認第4号として掲載されています。結果は「全会一致で承認」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-05",
+      "bill_id": "kani-r8-june-05",
       "level": "normal",
-      "summary": "「専決処分の承認(各務原市税条例の一部を改正する条例)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に専第2号として掲載されています。結果は「原案承認」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「専決処分の承認(各務原市税条例の一部を改正する条例)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に専第2号として掲載されています。結果は「原案承認」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「令和８年度可児市一般会計補正予算（第１号）について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第29号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和８年度可児市一般会計補正予算（第１号）について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第29号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-06",
+      "bill_id": "kani-r8-june-06",
       "level": "normal",
-      "summary": "「令和8年度各務原市一般会計補正予算(第1号)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第45号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「令和8年度各務原市一般会計補正予算(第1号)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第45号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「令和８年度可児市可児御嵩インターチェンジ工業団地開発事業特別会計補正予算（第１号）について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第30号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和８年度可児市可児御嵩インターチェンジ工業団地開発事業特別会計補正予算（第１号）について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第30号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-07",
+      "bill_id": "kani-r8-june-07",
       "level": "normal",
-      "summary": "「令和8年度各務原市一般会計補正予算(第2号)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第46号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「令和8年度各務原市一般会計補正予算(第2号)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第46号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「可児市情報通信技術を活用した行政の推進に関する条例及び可児市印鑑条例の一部を改正する条例の制定について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第31号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市情報通信技術を活用した行政の推進に関する条例及び可児市印鑑条例の一部を改正する条例の制定について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第31号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-08",
+      "bill_id": "kani-r8-june-08",
       "level": "normal",
-      "summary": "「令和8年度各務原市介護保険事業特別会計補正予算(第1号)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第47号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「令和8年度各務原市介護保険事業特別会計補正予算(第1号)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第47号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「可児市税条例の一部を改正する条例の制定について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第32号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市税条例の一部を改正する条例の制定について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第32号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-09",
+      "bill_id": "kani-r8-june-09",
       "level": "normal",
-      "summary": "「各務原市防災会議条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第48号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市防災会議条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第48号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「可児市児童発達支援センター設置条例の一部を改正する条例の制定について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第33号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市児童発達支援センター設置条例の一部を改正する条例の制定について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第33号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-10",
+      "bill_id": "kani-r8-june-10",
       "level": "normal",
-      "summary": "「各務原市国民保護協議会条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第49号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市国民保護協議会条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第49号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「可児市火入れに関する条例の一部を改正する条例の制定について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第34号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市火入れに関する条例の一部を改正する条例の制定について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第34号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-11",
+      "bill_id": "kani-r8-june-11",
       "level": "normal",
-      "summary": "「各務原市税条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第50号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市税条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第50号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「可児市移動等円滑化のために必要な市道の構造に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第35号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市移動等円滑化のために必要な市道の構造に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第35号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-12",
+      "bill_id": "kani-r8-june-12",
       "level": "normal",
-      "summary": "「各務原市印鑑条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第51号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市印鑑条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第51号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「可児市消防団員等公務災害補償条例の一部を改正する条例の制定について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第36号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市消防団員等公務災害補償条例の一部を改正する条例の制定について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第36号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-13",
+      "bill_id": "kani-r8-june-13",
       "level": "normal",
-      "summary": "「各務原市一般旅券印紙購買基金条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第52号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市一般旅券印紙購買基金条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第52号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「監査委員の選任について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第37号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「監査委員の選任について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第37号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-14",
+      "bill_id": "kani-r8-june-14",
       "level": "normal",
-      "summary": "「各務原市附属機関設置条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第53号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市附属機関設置条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第53号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「大森財産区管理委員の選任について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第38号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「大森財産区管理委員の選任について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第38号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-15",
+      "bill_id": "kani-r8-june-15",
       "level": "normal",
-      "summary": "「各務原市特定教育・保育施設および特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第54号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市特定教育・保育施設および特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第54号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「請負契約の締結について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第39号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「請負契約の締結について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第39号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-16",
+      "bill_id": "kani-r8-june-16",
       "level": "normal",
-      "summary": "「各務原市家庭的保育事業等の設備および運営に関する基準を定める条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第55号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市家庭的保育事業等の設備および運営に関する基準を定める条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第55号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「請負契約の締結について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第40号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「請負契約の締結について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第40号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-17",
+      "bill_id": "kani-r8-june-17",
       "level": "normal",
-      "summary": "「各務原市附属機関設置条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第56号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市附属機関設置条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第56号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「請負契約の締結について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第41号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「請負契約の締結について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第41号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-18",
+      "bill_id": "kani-r8-june-18",
       "level": "normal",
-      "summary": "「各務原市学校給食センター条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第57号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市学校給食センター条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第57号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「財産の取得について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第42号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「財産の取得について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第42号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-19",
+      "bill_id": "kani-r8-june-19",
       "level": "normal",
-      "summary": "「各務原市地区計画区域内における建築物等の制限に関する条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第58号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市地区計画区域内における建築物等の制限に関する条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第58号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「財産の処分について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第43号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「財産の処分について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第43号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-20",
+      "bill_id": "kani-r8-june-20",
       "level": "normal",
-      "summary": "「各務原市水道事業および下水道事業の設置等に関する条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第59号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市水道事業および下水道事業の設置等に関する条例の一部を改正する条例」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第59号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「財産の処分について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第44号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「財産の処分について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第44号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-21",
+      "bill_id": "kani-r8-june-21",
       "level": "normal",
-      "summary": "「財産の取得について(職員用パソコン等)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第60号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「財産の取得について(職員用パソコン等)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第60号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「令和８年度可児市一般会計補正予算（第２号）について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第45号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和８年度可児市一般会計補正予算（第２号）について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第45号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-22",
+      "bill_id": "kani-r8-june-22",
       "level": "normal",
-      "summary": "「財産の処分について(タブレット端末等)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第61号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「財産の処分について(タブレット端末等)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第61号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第46号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回可児市議会定例会（6月定例会）の公式資料に議案第46号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-2"
     },
     {
-      "bill_id": "kakamigahara-r8-june-23",
+      "bill_id": "kani-r8-aug-extra-01",
       "level": "normal",
-      "summary": "「損害賠償の額を定めること」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第62号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「損害賠償の額を定めること」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第62号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「請負契約の締結について」は、令和8年第3回可児市議会臨時会（8月臨時会）の公式資料に議案第47号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「請負契約の締結について」は、令和8年第3回可児市議会臨時会（8月臨時会）の公式資料に議案第47号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-2-5-2-2-2-2-2-2-3-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-june-24",
+      "bill_id": "kani-r8-sept-01",
       "level": "normal",
-      "summary": "「各務原市教育委員会委員の任命(大堀憲氏)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第63号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市教育委員会委員の任命(大堀憲氏)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第63号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「令和７年度可児市一般会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第1号として掲載されています。結果は「賛成多数で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は伊藤健二議員・冨田牧子議員です（議長は裁決に加わっていません）。",
+      "body": "「令和７年度可児市一般会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第1号として掲載されています。結果は「賛成多数で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は伊藤健二議員・冨田牧子議員です（議長は裁決に加わっていません）。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-june-25",
+      "bill_id": "kani-r8-sept-02",
       "level": "normal",
-      "summary": "「各務原市固定資産評価員の選任(遠藤喜久雄氏)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第64号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市固定資産評価員の選任(遠藤喜久雄氏)」は、令和8年第2回各務原市議会（6月定例会）の公式資料に議第64号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「令和７年度可児市国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第2号として掲載されています。結果は「賛成多数で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は伊藤健二議員・冨田牧子議員です（議長は裁決に加わっていません）。",
+      "body": "「令和７年度可児市国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第2号として掲載されています。結果は「賛成多数で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は伊藤健二議員・冨田牧子議員です（議長は裁決に加わっていません）。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-june-26",
+      "bill_id": "kani-r8-sept-03",
       "level": "normal",
-      "summary": "「小中学校の完全給食無償化の実現を求める請願」は、令和8年第2回各務原市議会（6月定例会）の公式資料に請願第2号として掲載されています。結果は「不採択」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "body": "「小中学校の完全給食無償化の実現を求める請願」は、令和8年第2回各務原市議会（6月定例会）の公式資料に請願第2号として掲載されています。結果は「不採択」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「令和７年度可児市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第3号として掲載されています。結果は「賛成多数で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は伊藤健二議員・冨田牧子議員です（議長は裁決に加わっていません）。",
+      "body": "「令和７年度可児市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第3号として掲載されています。結果は「賛成多数で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は伊藤健二議員・冨田牧子議員です（議長は裁決に加わっていません）。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-june-27",
+      "bill_id": "kani-r8-sept-04",
       "level": "normal",
-      "summary": "「ホルムズ海峡封鎖等の影響による中小業者の緊急事態の打開を求める請願」は、令和8年第2回各務原市議会（6月定例会）の公式資料に請願第3号として掲載されています。結果は「不採択」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "body": "「ホルムズ海峡封鎖等の影響による中小業者の緊急事態の打開を求める請願」は、令和8年第2回各務原市議会（6月定例会）の公式資料に請願第3号として掲載されています。結果は「不採択」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「令和７年度可児市介護保険特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第4号として掲載されています。結果は「賛成多数で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は伊藤健二議員・冨田牧子議員です（議長は裁決に加わっていません）。",
+      "body": "「令和７年度可児市介護保険特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第4号として掲載されています。結果は「賛成多数で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は伊藤健二議員・冨田牧子議員です（議長は裁決に加わっていません）。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-june-28",
+      "bill_id": "kani-r8-sept-05",
       "level": "normal",
-      "summary": "「小・中学校等にPFAS対策用浄水器再設置を求める請願」は、令和8年第2回各務原市議会（6月定例会）の公式資料に請願第4号として掲載されています。結果は「不採択」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "body": "「小・中学校等にPFAS対策用浄水器再設置を求める請願」は、令和8年第2回各務原市議会（6月定例会）の公式資料に請願第4号として掲載されています。結果は「不採択」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「令和７年度可児市自家用工業用水道事業特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第5号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和７年度可児市自家用工業用水道事業特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第5号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-june-29",
+      "bill_id": "kani-r8-sept-06",
       "level": "normal",
-      "summary": "「介護報酬および障害福祉サービス等報酬の臨時改定にむけて国への意見書採択を求める陳情」は、令和8年第2回各務原市議会（6月定例会）の公式資料に陳情（番号なし）として掲載されています。結果は「委員協議会にて聞置き」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「介護報酬および障害福祉サービス等報酬の臨時改定にむけて国への意見書採択を求める陳情」は、令和8年第2回各務原市議会（6月定例会）の公式資料に陳情（番号なし）として掲載されています。結果は「委員協議会にて聞置き」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「令和７年度可児市可児御嵩インターチェンジ工業団地開発事業特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第6号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和７年度可児市可児御嵩インターチェンジ工業団地開発事業特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第6号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-june-30",
+      "bill_id": "kani-r8-sept-07",
       "level": "normal",
-      "summary": "「保育等の公定価格の見直しに向けて国への意見書採択を求める陳情」は、令和8年第2回各務原市議会（6月定例会）の公式資料に陳情（番号なし）として掲載されています。結果は「委員協議会にて聞置き」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「保育等の公定価格の見直しに向けて国への意見書採択を求める陳情」は、令和8年第2回各務原市議会（6月定例会）の公式資料に陳情（番号なし）として掲載されています。結果は「委員協議会にて聞置き」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「令和７年度可児市土田財産区特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第7号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和７年度可児市土田財産区特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第7号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-june-31",
+      "bill_id": "kani-r8-sept-08",
       "level": "normal",
-      "summary": "「mRNAワクチン(レプリコンワクチンを含む)接種事業中止の意見書提出を求める陳情」は、令和8年第2回各務原市議会（6月定例会）の公式資料に陳情（番号なし）として掲載されています。結果は「委員協議会にて聞置き」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「mRNAワクチン(レプリコンワクチンを含む)接種事業中止の意見書提出を求める陳情」は、令和8年第2回各務原市議会（6月定例会）の公式資料に陳情（番号なし）として掲載されています。結果は「委員協議会にて聞置き」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027617.html"
+      "summary": "「令和７年度可児市北姫財産区特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第8号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和７年度可児市北姫財産区特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第8号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-01",
+      "bill_id": "kani-r8-sept-09",
       "level": "normal",
-      "summary": "「令和7年度各務原市一般会計決算の認定」は、令和8年第3回各務原市議会（9月定例会）の公式資料に認第1号として掲載されています。結果は「原案認定」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "body": "「令和7年度各務原市一般会計決算の認定」は、令和8年第3回各務原市議会（9月定例会）の公式資料に認第1号として掲載されています。結果は「原案認定」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「令和７年度可児市平牧財産区特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第9号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和７年度可児市平牧財産区特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第9号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-02",
+      "bill_id": "kani-r8-sept-10",
       "level": "normal",
-      "summary": "「令和7年度各務原市国民健康保険事業特別会計決算の認定」は、令和8年第3回各務原市議会（9月定例会）の公式資料に認第2号として掲載されています。結果は「原案認定」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "body": "「令和7年度各務原市国民健康保険事業特別会計決算の認定」は、令和8年第3回各務原市議会（9月定例会）の公式資料に認第2号として掲載されています。結果は「原案認定」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「令和７年度可児市二野財産区特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第10号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和７年度可児市二野財産区特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第10号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-03",
+      "bill_id": "kani-r8-sept-11",
       "level": "normal",
-      "summary": "「令和7年度各務原市介護保険事業特別会計決算の認定」は、令和8年第3回各務原市議会（9月定例会）の公式資料に認第3号として掲載されています。結果は「原案認定」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「令和7年度各務原市介護保険事業特別会計決算の認定」は、令和8年第3回各務原市議会（9月定例会）の公式資料に認第3号として掲載されています。結果は「原案認定」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「令和７年度可児市大森財産区特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第11号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和７年度可児市大森財産区特別会計歳入歳出決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第11号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-04",
+      "bill_id": "kani-r8-sept-12",
       "level": "normal",
-      "summary": "「令和7年度各務原市後期高齢者医療事業特別会計決算の認定」は、令和8年第3回各務原市議会（9月定例会）の公式資料に認第4号として掲載されています。結果は「原案認定」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「令和7年度各務原市後期高齢者医療事業特別会計決算の認定」は、令和8年第3回各務原市議会（9月定例会）の公式資料に認第4号として掲載されています。結果は「原案認定」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「令和７年度可児市水道事業会計決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第12号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和７年度可児市水道事業会計決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第12号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-05",
+      "bill_id": "kani-r8-sept-13",
       "level": "normal",
-      "summary": "「令和7年度各務原市水道事業会計決算の認定」は、令和8年第3回各務原市議会（9月定例会）の公式資料に認第5号として掲載されています。結果は「原案認定」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「令和7年度各務原市水道事業会計決算の認定」は、令和8年第3回各務原市議会（9月定例会）の公式資料に認第5号として掲載されています。結果は「原案認定」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「令和７年度可児市下水道事業会計決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第13号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和７年度可児市下水道事業会計決算認定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に認定第13号として掲載されています。結果は「全会一致で認定」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-06",
+      "bill_id": "kani-r8-sept-14",
       "level": "normal",
-      "summary": "「令和7年度各務原市下水道事業会計決算の認定」は、令和8年第3回各務原市議会（9月定例会）の公式資料に認第6号として掲載されています。結果は「原案認定」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「令和7年度各務原市下水道事業会計決算の認定」は、令和8年第3回各務原市議会（9月定例会）の公式資料に認第6号として掲載されています。結果は「原案認定」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「令和８年度可児市一般会計補正予算（第３号）について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第48号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和８年度可児市一般会計補正予算（第３号）について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第48号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-07",
+      "bill_id": "kani-r8-sept-15",
       "level": "normal",
-      "summary": "「令和8年度各務原市一般会計補正予算(第4号)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第68号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "body": "「令和8年度各務原市一般会計補正予算(第4号)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第68号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「令和８年度可児市国民健康保険事業特別会計補正予算（第１号）について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第49号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和８年度可児市国民健康保険事業特別会計補正予算（第１号）について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第49号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-08",
+      "bill_id": "kani-r8-sept-16",
       "level": "normal",
-      "summary": "「令和8年度各務原市介護保険事業特別会計補正予算(第2号)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第69号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「令和8年度各務原市介護保険事業特別会計補正予算(第2号)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第69号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「令和８年度可児市介護保険特別会計補正予算（第１号）について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第50号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和８年度可児市介護保険特別会計補正予算（第１号）について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第50号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-09",
+      "bill_id": "kani-r8-sept-17",
       "level": "normal",
-      "summary": "「令和8年度各務原市後期高齢者医療事業特別会計補正予算(第1号)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第70号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「令和8年度各務原市後期高齢者医療事業特別会計補正予算(第1号)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第70号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「令和８年度可児市下水道事業会計補正予算（第１号）について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第51号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和８年度可児市下水道事業会計補正予算（第１号）について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第51号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-10",
+      "bill_id": "kani-r8-sept-18",
       "level": "normal",
-      "summary": "「各務原市認可地縁団体の印鑑の登録および証明に関する条例の一部を改正する条例」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第71号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市認可地縁団体の印鑑の登録および証明に関する条例の一部を改正する条例」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第71号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「可児市行政手続条例の一部を改正する条例の制定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第52号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市行政手続条例の一部を改正する条例の制定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第52号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-11",
+      "bill_id": "kani-r8-sept-19",
       "level": "normal",
-      "summary": "「各務原市火災予防条例の一部を改正する条例」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第72号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市火災予防条例の一部を改正する条例」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第72号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「可児市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例の制定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第53号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例の制定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第53号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-12",
+      "bill_id": "kani-r8-sept-20",
       "level": "normal",
-      "summary": "「各務原市印鑑条例の一部を改正する条例」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第73号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市印鑑条例の一部を改正する条例」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第73号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「可児市景観条例の一部を改正する条例の制定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第54号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市景観条例の一部を改正する条例の制定について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第54号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-13",
+      "bill_id": "kani-r8-sept-21",
       "level": "normal",
-      "summary": "「各務原市個人番号の利用および特定個人情報の提供に関する条例の一部を改正する条例」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第74号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市個人番号の利用および特定個人情報の提供に関する条例の一部を改正する条例」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第74号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「固定資産評価審査委員会委員の選任について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第55号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「固定資産評価審査委員会委員の選任について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第55号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-14",
+      "bill_id": "kani-r8-sept-22",
       "level": "normal",
-      "summary": "「各務原市家庭的保育事業等の設備および運営に関する基準を定める条例および各務原市乳児等通園支援事業の設備および運営に関する基準を定める条例の一部を改正する条例」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第75号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市家庭的保育事業等の設備および運営に関する基準を定める条例および各務原市乳児等通園支援事業の設備および運営に関する基準を定める条例の一部を改正する条例」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第75号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「教育委員会委員の任命について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第56号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「教育委員会委員の任命について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第56号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-15",
+      "bill_id": "kani-r8-sept-23",
       "level": "normal",
-      "summary": "「各務原市都市景観条例の一部を改正する条例」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第76号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市都市景観条例の一部を改正する条例」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第76号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第57号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第57号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-16",
+      "bill_id": "kani-r8-sept-24",
       "level": "normal",
-      "summary": "「各務原市附属機関設置条例の一部を改正する条例」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第77号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "body": "「各務原市附属機関設置条例の一部を改正する条例」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第77号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「令和７年度可児市水道事業会計未処分利益剰余金の処分について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第58号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和７年度可児市水道事業会計未処分利益剰余金の処分について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第58号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-17",
+      "bill_id": "kani-r8-sept-25",
       "level": "normal",
-      "summary": "「財産の取得(高規格救急自動車(西部方面消防署)）」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第78号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「財産の取得(高規格救急自動車(西部方面消防署)）」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第78号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「令和７年度可児市下水道事業会計未処分利益剰余金の処分について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第59号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和７年度可児市下水道事業会計未処分利益剰余金の処分について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第59号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-18",
+      "bill_id": "kani-r8-sept-26",
       "level": "normal",
-      "summary": "「令和7年度各務原市水道事業会計未処分利益剰余金の処分」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第79号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「令和7年度各務原市水道事業会計未処分利益剰余金の処分」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第79号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「令和８年度可児市一般会計補正予算（第４号）について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第60号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和８年度可児市一般会計補正予算（第４号）について」は、令和8年第4回可児市議会定例会（8月・9月定例会）の公式資料に議案第60号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3"
     },
     {
-      "bill_id": "kakamigahara-r8-september-19",
+      "bill_id": "kani-r8-dec-01",
       "level": "normal",
-      "summary": "「市道路線の廃止および認定(市道鵜1410号線)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第80号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「市道路線の廃止および認定(市道鵜1410号線)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第80号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「令和８年度可児市一般会計補正予算（第５号）について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第61号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和８年度可児市一般会計補正予算（第５号）について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第61号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-september-20",
+      "bill_id": "kani-r8-dec-02",
       "level": "normal",
-      "summary": "「市道路線の廃止および認定(市道那290号線)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第81号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「市道路線の廃止および認定(市道那290号線)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第81号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「令和８年度可児市介護保険特別会計補正予算（第２号）について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第62号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「令和８年度可児市介護保険特別会計補正予算（第２号）について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第62号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-september-21",
+      "bill_id": "kani-r8-dec-03",
       "level": "normal",
-      "summary": "「市道路線の廃止および認定(市道鵜271号線ほか1路線)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第82号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「市道路線の廃止および認定(市道鵜271号線ほか1路線)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第82号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「可児市一般職の任期付職員の採用等に関する条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第63号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市一般職の任期付職員の採用等に関する条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第63号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-september-22",
+      "bill_id": "kani-r8-dec-04",
       "level": "normal",
-      "summary": "「各務原市固定資産評価審査委員会委員の選任(松岡伸浩氏)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第83号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市固定資産評価審査委員会委員の選任(松岡伸浩氏)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第83号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「可児市議会議員の議員報酬等に関する条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第64号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市議会議員の議員報酬等に関する条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第64号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-september-23",
+      "bill_id": "kani-r8-dec-05",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦(小池文代氏)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第84号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「人権擁護委員候補者の推薦(小池文代氏)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第84号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「可児市常勤の特別職職員の給与に関する条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第65号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市常勤の特別職職員の給与に関する条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第65号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-september-24",
+      "bill_id": "kani-r8-dec-06",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦(北川宥智氏)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第85号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「人権擁護委員候補者の推薦(北川宥智氏)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第85号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「可児市職員の給与支給に関する条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第66号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市職員の給与支給に関する条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第66号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-september-25",
+      "bill_id": "kani-r8-dec-07",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦(安東節子氏)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第86号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「人権擁護委員候補者の推薦(安東節子氏)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第86号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「可児市国民健康保険税条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第67号として掲載されています。結果は「賛成多数で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は伊藤健二議員・冨田牧子議員で、渡辺仁美議員・山田喜弘議員・林則夫議員が欠席、議長は裁決に加わっていません。",
+      "body": "「可児市国民健康保険税条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第67号として掲載されています。結果は「賛成多数で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は伊藤健二議員・冨田牧子議員で、渡辺仁美議員・山田喜弘議員・林則夫議員が欠席、議長は裁決に加わっていません。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-september-26",
+      "bill_id": "kani-r8-dec-08",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦(遠藤久美子氏)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第87号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「人権擁護委員候補者の推薦(遠藤久美子氏)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第87号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の施行に伴う関係条例の整備に関する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第68号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の施行に伴う関係条例の整備に関する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第68号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-september-27",
+      "bill_id": "kani-r8-dec-09",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦(小川幸弥氏)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第88号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「人権擁護委員候補者の推薦(小川幸弥氏)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議第88号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「可児市福祉医療費助成に関する条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第69号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市福祉医療費助成に関する条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第69号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-september-28",
+      "bill_id": "kani-r8-dec-10",
       "level": "normal",
-      "summary": "「議員派遣の件(研修会、会議への出席)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議員派遣の件として掲載されています。結果は「可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「議員派遣の件(研修会、会議への出席)」は、令和8年第3回各務原市議会（9月定例会）の公式資料に議員派遣の件として掲載されています。結果は「可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html"
+      "summary": "「可児市特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第70号として掲載されています。結果は「賛成多数で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は伊藤健二議員・冨田牧子議員で、渡辺仁美議員・山田喜弘議員・林則夫議員が欠席、議長は裁決に加わっていません。",
+      "body": "「可児市特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第70号として掲載されています。結果は「賛成多数で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は伊藤健二議員・冨田牧子議員で、渡辺仁美議員・山田喜弘議員・林則夫議員が欠席、議長は裁決に加わっていません。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-december-01",
+      "bill_id": "kani-r8-dec-11",
       "level": "normal",
-      "summary": "「令和8年度各務原市一般会計補正予算(第7号)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第109号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "body": "「令和8年度各務原市一般会計補正予算(第7号)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第109号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
+      "summary": "「可児市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第71号として掲載されています。結果は「賛成多数で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は前川一平議員・伊藤健二議員・冨田牧子議員で、渡辺仁美議員・山田喜弘議員・林則夫議員が欠席、議長は裁決に加わっていません。",
+      "body": "「可児市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第71号として掲載されています。結果は「賛成多数で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は前川一平議員・伊藤健二議員・冨田牧子議員で、渡辺仁美議員・山田喜弘議員・林則夫議員が欠席、議長は裁決に加わっていません。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-december-02",
+      "bill_id": "kani-r8-dec-12",
       "level": "normal",
-      "summary": "「各務原市議会の個人情報の保護に関する条例の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に市議第4号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市議会の個人情報の保護に関する条例の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に市議第4号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
+      "summary": "「可児市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第72号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第72号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-december-03",
+      "bill_id": "kani-r8-dec-13",
       "level": "normal",
-      "summary": "「令和8年度各務原市一般会計補正予算(第5号)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第89号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「令和8年度各務原市一般会計補正予算(第5号)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第89号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
+      "summary": "「可児市国民健康保険条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第73号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市国民健康保険条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第73号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-december-04",
+      "bill_id": "kani-r8-dec-14",
       "level": "normal",
-      "summary": "「令和8年度各務原市一般会計補正予算(第6号)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第90号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "body": "「令和8年度各務原市一般会計補正予算(第6号)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第90号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
+      "summary": "「可児市廃棄物の処理及び清掃に関する条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第74号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市廃棄物の処理及び清掃に関する条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第74号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-december-05",
+      "bill_id": "kani-r8-dec-15",
       "level": "normal",
-      "summary": "「令和8年度各務原市国民健康保険事業特別会計補正予算(第1号)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第91号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「令和8年度各務原市国民健康保険事業特別会計補正予算(第1号)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第91号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
+      "summary": "「可児市公共下水道の構造の技術上の基準及び終末処理場の維持管理に関する条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第75号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市公共下水道の構造の技術上の基準及び終末処理場の維持管理に関する条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第75号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-december-06",
+      "bill_id": "kani-r8-dec-16",
       "level": "normal",
-      "summary": "「令和8年度各務原市介護保険事業特別会計補正予算(第3号)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第92号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「令和8年度各務原市介護保険事業特別会計補正予算(第3号)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第92号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
+      "summary": "「請負契約の変更について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第76号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「請負契約の変更について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第76号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-december-07",
+      "bill_id": "kani-r8-dec-17",
       "level": "normal",
-      "summary": "「令和8年度各務原市後期高齢者医療事業特別会計補正予算(第2号)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第93号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「令和8年度各務原市後期高齢者医療事業特別会計補正予算(第2号)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第93号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
+      "summary": "「請負契約の締結について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第77号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「請負契約の締結について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第77号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-december-08",
+      "bill_id": "kani-r8-dec-18",
       "level": "normal",
-      "summary": "「令和8年度各務原市水道事業会計補正予算(第1号)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第94号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「令和8年度各務原市水道事業会計補正予算(第1号)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第94号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
+      "summary": "「指定管理者の指定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第78号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「指定管理者の指定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第78号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-december-09",
+      "bill_id": "kani-r8-dec-19",
       "level": "normal",
-      "summary": "「令和8年度各務原市下水道事業会計補正予算(第1号)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第95号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「令和8年度各務原市下水道事業会計補正予算(第1号)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第95号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
+      "summary": "「損害賠償の額の決定及び和解について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第79号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「損害賠償の額の決定及び和解について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に議案第79号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-december-10",
+      "bill_id": "kani-r8-dec-20",
       "level": "normal",
-      "summary": "「各務原市常勤の特別職職員の給与に関する条例の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第96号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "body": "「各務原市常勤の特別職職員の給与に関する条例の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第96号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
+      "summary": "「日本政府に対し「非核三原則の堅持を求める意見書」の提出を求める請願について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に請願第1号として掲載されています。結果は「賛成多数で採択」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は奥村新五議員で、渡辺仁美議員・山田喜弘議員・林則夫議員が欠席、議長は裁決に加わっていません。",
+      "body": "「日本政府に対し「非核三原則の堅持を求める意見書」の提出を求める請願について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に請願第1号として掲載されています。結果は「賛成多数で採択」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は奥村新五議員で、渡辺仁美議員・山田喜弘議員・林則夫議員が欠席、議長は裁決に加わっていません。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-december-11",
+      "bill_id": "kani-r8-dec-21",
       "level": "normal",
-      "summary": "「各務原市職員の給与に関する条例等の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第97号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市職員の給与に関する条例等の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第97号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
+      "summary": "「可児市議会個人情報保護条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に発委第1号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "body": "「可児市議会個人情報保護条例の一部を改正する条例の制定について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に発委第1号として掲載されています。結果は「全会一致で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     },
     {
-      "bill_id": "kakamigahara-r8-december-12",
+      "bill_id": "kani-r8-dec-22",
       "level": "normal",
-      "summary": "「各務原市「財政事情」の作成および公表に関する条例の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第98号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市「財政事情」の作成および公表に関する条例の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第98号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-13",
-      "level": "normal",
-      "summary": "「各務原市福祉医療費助成に関する条例の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第99号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "body": "「各務原市福祉医療費助成に関する条例の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第99号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-14",
-      "level": "normal",
-      "summary": "「各務原市産業会館条例の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第100号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市産業会館条例の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第100号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-15",
-      "level": "normal",
-      "summary": "「各務原市文化会館条例の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第101号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市文化会館条例の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第101号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-16",
-      "level": "normal",
-      "summary": "「各務原市放課後児童健全育成事業の実施に関する条例の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第102号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "body": "「各務原市放課後児童健全育成事業の実施に関する条例の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第102号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-17",
-      "level": "normal",
-      "summary": "「各務原市水道事業および下水道事業の設置等に関する条例の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第103号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市水道事業および下水道事業の設置等に関する条例の一部を改正する条例」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第103号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-18",
-      "level": "normal",
-      "summary": "「工事請負契約の締結(慈光園改修工事)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第104号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「工事請負契約の締結(慈光園改修工事)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第104号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-19",
-      "level": "normal",
-      "summary": "「工事委託協定の変更(高山本線各務ケ原・鵜沼間14k095m付近各務ケ原道踏切道拡幅工事)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第105号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「工事委託協定の変更(高山本線各務ケ原・鵜沼間14k095m付近各務ケ原道踏切道拡幅工事)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第105号として掲載されています。結果は「原案同意」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-20",
-      "level": "normal",
-      "summary": "「公の施設の指定管理者の指定(岐阜かかみがはら航空宇宙博物館)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第106号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「公の施設の指定管理者の指定(岐阜かかみがはら航空宇宙博物館)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第106号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-21",
-      "level": "normal",
-      "summary": "「公の施設の指定管理者の指定の変更(各務原市民会館ほか1施設)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第107号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「公の施設の指定管理者の指定の変更(各務原市民会館ほか1施設)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第107号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-22",
-      "level": "normal",
-      "summary": "「市道路線の認定(市道蘇北808号線ほか2路線)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第108号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「市道路線の認定(市道蘇北808号線ほか2路線)」は、令和8年第4回各務原市議会（12月定例会）の公式資料に議第108号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-23",
-      "level": "normal",
-      "summary": "「岐阜基地における米軍訓練に関する意見書」は、令和8年第4回各務原市議会（12月定例会）の公式資料に市議第3号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「岐阜基地における米軍訓練に関する意見書」は、令和8年第4回各務原市議会（12月定例会）の公式資料に市議第3号として掲載されています。結果は「原案可決」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-24",
-      "level": "normal",
-      "summary": "「各務原市として米軍機KC-130による岐阜基地での訓練を受け入れないことを国に求める請願」は、令和8年第4回各務原市議会（12月定例会）の公式資料に請願第5号として掲載されています。結果は「不採択」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "body": "「各務原市として米軍機KC-130による岐阜基地での訓練を受け入れないことを国に求める請願」は、令和8年第4回各務原市議会（12月定例会）の公式資料に請願第5号として掲載されています。結果は「不採択」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-25",
-      "level": "normal",
-      "summary": "「家族従業者の働き分を経費として認めない所得税法第56条の廃止を国に求める請願」は、令和8年第4回各務原市議会（12月定例会）の公式資料に請願第6号として掲載されています。結果は「不採択」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "body": "「家族従業者の働き分を経費として認めない所得税法第56条の廃止を国に求める請願」は、令和8年第4回各務原市議会（12月定例会）の公式資料に請願第6号として掲載されています。結果は「不採択」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。賛否が分かれた案件として、議員別賛否が公式サイトの「賛否が分かれた議案一覧」で公表されています。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-26",
-      "level": "normal",
-      "summary": "「令和9年度 理科教育設備整備費等補助金予算計上についての要望」は、令和8年第4回各務原市議会（12月定例会）の公式資料に陳情（番号なし）として掲載されています。結果は「委員協議会にて聞置き」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「令和9年度 理科教育設備整備費等補助金予算計上についての要望」は、令和8年第4回各務原市議会（12月定例会）の公式資料に陳情（番号なし）として掲載されています。結果は「委員協議会にて聞置き」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-27",
-      "level": "normal",
-      "summary": "「各務原市シルバー人材センター支援に関する要望」は、令和8年第4回各務原市議会（12月定例会）の公式資料に陳情（番号なし）として掲載されています。結果は「委員協議会にて聞置き」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「各務原市シルバー人材センター支援に関する要望」は、令和8年第4回各務原市議会（12月定例会）の公式資料に陳情（番号なし）として掲載されています。結果は「委員協議会にて聞置き」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-28",
-      "level": "normal",
-      "summary": "「学校教材備品の計画的な整備推進についての要望」は、令和8年第4回各務原市議会（12月定例会）の公式資料に陳情（番号なし）として掲載されています。結果は「委員協議会にて聞置き」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「学校教材備品の計画的な整備推進についての要望」は、令和8年第4回各務原市議会（12月定例会）の公式資料に陳情（番号なし）として掲載されています。結果は「委員協議会にて聞置き」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-29",
-      "level": "normal",
-      "summary": "「木材の利用推進に関する要望」は、令和8年第4回各務原市議会（12月定例会）の公式資料に陳情（番号なし）として掲載されています。結果は「委員協議会にて聞置き」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「木材の利用推進に関する要望」は、令和8年第4回各務原市議会（12月定例会）の公式資料に陳情（番号なし）として掲載されています。結果は「委員協議会にて聞置き」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
-    },
-    {
-      "bill_id": "kakamigahara-r8-december-30",
-      "level": "normal",
-      "summary": "「国に福祉保育職場の職員の人材定着・確保のため「退職共済制度」を維持・拡充することを求める陳情」は、令和8年第4回各務原市議会（12月定例会）の公式資料に陳情（番号なし）として掲載されています。結果は「委員協議会にて聞置き」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "body": "「国に福祉保育職場の職員の人材定着・確保のため「退職共済制度」を維持・拡充することを求める陳情」は、令和8年第4回各務原市議会（12月定例会）の公式資料に陳情（番号なし）として掲載されています。結果は「委員協議会にて聞置き」です。公式資料（各務原市公式ウェブサイト「提出議案・審議結果」）に基づきます。議員別賛否は「賛否が分かれた議案一覧」に掲載がなく、全会一致等で議員別賛否の公表対象となっていません。",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029832.html"
+      "summary": "「「非核三原則の堅持」を求める意見書について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に発委第2号として掲載されています。結果は「賛成多数で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は奥村新五議員で、渡辺仁美議員・山田喜弘議員・林則夫議員が欠席、議長は裁決に加わっていません。",
+      "body": "「「非核三原則の堅持」を求める意見書について」は、令和8年第5回可児市議会定例会（12月定例会）の公式資料に発委第2号として掲載されています。結果は「賛成多数で可決」です。公式資料（可児市議会公式サイト『議会のトビラWEB』議案・議決結果ページ）に基づきます。議員別賛否は、全会一致でない案件について公式サイトの議案・議決結果ページに掲載されています。公式サイトの議員別賛否では、反対は奥村新五議員で、渡辺仁美議員・山田喜弘議員・林則夫議員が欠席、議長は裁決に加わっていません。",
+      "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-4"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "小島博彦",
-      "faction": "政和クラブ",
+      "member_name": "松尾和樹",
+      "faction": "白い会派",
       "topics": [
-        "PFAS水質基準化への対応",
-        "自転車の交通反則通告制度（青切符）導入に伴う対応",
-        "「絵絹」の伝統と文化の継承"
+        "人と犬が共生できるまちづくりについて"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027618.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "黒田昌弘",
-      "faction": "市議会公明党",
+      "member_name": "冨田牧子",
+      "faction": "日本共産党可児市議団",
       "topics": [
-        "下水道インフラの安全対策",
-        "今後の公共下水道整備計画の在り方",
-        "地震火災対策"
+        "プラスチック廃棄物の６Ｒ推進を",
+        "高齢者公共交通機関利用促進事業の創設を"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027618.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "池戸一成",
-      "faction": "颯清会",
+      "member_name": "田口豊和",
+      "faction": "可児未来",
       "topics": [
-        "東海中央病院「経営改革プロジェクト会議」の進捗状況",
-        "救急医療の搬送体制"
+        "投票の不便を解消するためバリアフリー化の推進を"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027618.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "鈴木豪朗",
-      "faction": "政和クラブ",
+      "member_name": "田上元一",
+      "faction": "無所属",
       "topics": [
-        "まちづくり活動助成金の拡充",
-        "再チャレンジを支援する人事採用",
-        "県境をまたいだ広域連携体制の構築",
-        "災害時のトイレ対策を含む衛生環境の確保"
+        "改正建設業法への対応について",
+        "可児市都市計画マスタープラン改訂について"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027618.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "塚原甫",
-      "faction": "政和クラブ",
+      "member_name": "天羽良明",
+      "faction": "可児未来",
       "topics": [
-        "人口減少・少子化対策"
+        "ファミリー・サポート・センター事業の成果と課題は",
+        "難聴者のためのＤＸ推進を"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027618.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "安村亮",
-      "faction": "政和クラブ",
+      "member_name": "前川一平",
+      "faction": "会派きずな",
       "topics": [
-        "本市のSNSを活用した官民一体型の産業支援",
-        "本市のビジネスマッチング"
+        "多文化共生による「共に暮らすまち」をつくるには",
+        "自転車通行の安全対策は"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027618.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "水野盛俊",
-      "faction": "政和クラブ",
+      "member_name": "伊藤健二",
+      "faction": "日本共産党可児市議団",
       "topics": [
-        "東海中央病院の経営改善に向けた取組",
-        "救急搬送体制の強化"
+        "エアコン設置助成の拡充で酷暑対策の改善を",
+        "住宅新築リフォーム助成制度の見直しを"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027618.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3",
       "sort_order": 7
     },
     {
       "session_id": "r8-june",
-      "member_name": "水野岳男",
-      "faction": "無会派",
+      "member_name": "澤野伸",
+      "faction": "会派きずな",
       "topics": [
-        "鉄道駅を軸としたまちづくり"
+        "資源循環の見える化と食品ロス削減の推進について"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027618.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3",
       "sort_order": 8
     },
     {
       "session_id": "r8-june",
-      "member_name": "五十川玲子",
-      "faction": "市議会公明党",
+      "member_name": "板津博之",
+      "faction": "やろまい・可児",
       "topics": [
-        "身寄りのない高齢者の終活不安に対する支援体制の構築",
-        "高齢者肺炎球菌ワクチンの独自助成に向けて"
+        "原料・燃料価格高騰が市政運営及び市民生活に及ぼす影響について"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027618.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3",
       "sort_order": 9
     },
     {
       "session_id": "r8-june",
-      "member_name": "谷川昌義",
-      "faction": "無会派",
+      "member_name": "髙木将延",
+      "faction": "会派きずな",
       "topics": [
-        "シデコブシの保全と活用"
+        "屋内スポーツの環境整備を"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027618.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3",
       "sort_order": 10
     },
     {
       "session_id": "r8-june",
-      "member_name": "遠藤雄一",
-      "faction": "市議会公明党",
+      "member_name": "奥村新五",
+      "faction": "自由民主クラブ",
       "topics": [
-        "女性消防職員の職場環境と消防組織におけるダイバーシティー推進",
-        "ケアリーバーへの支援"
+        "地区センターのトイレの全面洋式化改修はいつ頃行うか"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027618.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3",
       "sort_order": 11
     },
     {
       "session_id": "r8-june",
-      "member_name": "城戸隆志",
-      "faction": "日本共産党各務原市議会議員団",
+      "member_name": "野呂和久",
+      "faction": "可児市議会公明党",
       "topics": [
-        "空き家を利活用した移住定住推進",
-        "住宅リフォーム支援事業費補助金",
-        "市内公園に設置されている健康遊具",
-        "平和都市宣言と平和の日事業"
+        "障がい児通所支援について"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027618.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3",
       "sort_order": 12
     },
     {
       "session_id": "r8-june",
-      "member_name": "波多野優子",
-      "faction": "日本共産党各務原市議会議員団",
+      "member_name": "山田喜弘",
+      "faction": "可児市議会公明党",
       "topics": [
-        "健康寿命を延ばす取組",
-        "会計年度任用職員の処遇改善",
-        "新総合体育館建設の見直し"
+        "ドナーミルクの利用拡大や搾乳しやすい環境整備について",
+        "HPVワクチン接種について",
+        "感震ブレーカー購入費及び設置費の補助について"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027618.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3",
       "sort_order": 13
     },
     {
-      "session_id": "r8-june",
-      "member_name": "大竹大輔",
-      "faction": "颯清会",
+      "session_id": "r8-sept",
+      "member_name": "田上元一",
+      "faction": "無所属",
       "topics": [
-        "3市災害時相互応援協定の締結",
-        "熱中症対策",
-        "子どもたちのスポーツ活動環境"
+        "ＩＣＴ教育について",
+        "コミュニティ・スクールについて"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027618.html",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "古川明美",
-      "faction": "無会派",
-      "topics": [
-        "今後の公教育の在り方",
-        "医療的ケア児の看護師配置",
-        "医療的ケア児の就学支援体制",
-        "PFAS汚染に関する市民の健康管理および財政負担"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027618.html",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "水野浩幸",
-      "faction": "無会派",
-      "topics": [
-        "高齢者等に届く市政情報の発信と、喫茶店等の身近な民間スペースを生かした地域コミュニティーづくり"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027618.html",
-      "sort_order": 16
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "小川麻実",
-      "faction": "無会派",
-      "topics": [
-        "本市の乳がん検診受診率向上と啓発",
-        "本市のスポーツ施設の人工芝",
-        "夏季における投票所の環境",
-        "投票立会人の公募"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1027615/1027618.html",
-      "sort_order": 17
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "水野盛俊",
-      "faction": "政和クラブ",
-      "topics": [
-        "令和7年度の一般会計決算（政和クラブ代表質問）",
-        "災害対策としての新境川の適正な維持管理と河川改修",
-        "農業用水の深刻な水不足"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028506.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2",
       "sort_order": 1
     },
     {
-      "session_id": "r8-september",
-      "member_name": "大竹大輔",
-      "faction": "颯清会",
+      "session_id": "r8-sept",
+      "member_name": "天羽良明",
+      "faction": "可児未来",
       "topics": [
-        "ネーミングライツを活用した地域企業との連携（颯清会代表質問）",
-        "住宅用火災警報器"
+        "本市の建築・土木技術職員の確保、育成策は"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028506.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2",
       "sort_order": 2
     },
     {
-      "session_id": "r8-september",
-      "member_name": "黒田昌弘",
-      "faction": "市議会公明党",
+      "session_id": "r8-sept",
+      "member_name": "松尾和樹",
+      "faction": "白い会派",
       "topics": [
-        "酷暑下における避難所環境と避難所外避難者への支援 （市議会公明党代表質問）",
-        "ヤングケアラーの実態把握と切れ目のない支援"
+        "ＡＩ時代における市政運営について"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028506.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2",
       "sort_order": 3
     },
     {
-      "session_id": "r8-september",
-      "member_name": "城戸隆志",
-      "faction": "日本共産党各務原市議会議員団",
+      "session_id": "r8-sept",
+      "member_name": "渡辺仁美",
+      "faction": "可児未来",
       "topics": [
-        "災害時の避難環境の改善と被災者の生活再建",
-        "教職員が安心して働ける学校づくり"
+        "女性の視点を踏まえた避難所運営"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028506.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2",
       "sort_order": 4
     },
     {
-      "session_id": "r8-september",
-      "member_name": "川嶋一生",
-      "faction": "政和クラブ",
+      "session_id": "r8-sept",
+      "member_name": "澤野伸",
+      "faction": "会派きずな",
       "topics": [
-        "時代とともに変わる未来の学校教育",
-        "学校再編の早期実現"
+        "夏休み期間中の学校施設開放に関する本市の考えは"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028506.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2",
       "sort_order": 5
     },
     {
-      "session_id": "r8-september",
-      "member_name": "水野浩幸",
-      "faction": "無会派",
+      "session_id": "r8-sept",
+      "member_name": "野呂和久",
+      "faction": "可児市議会公明党",
       "topics": [
-        "木曽川3市協定を起点とした広域防災体制の拡張"
+        "子どもの心を育む芸術鑑賞の取り組みについて"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028506.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2",
       "sort_order": 6
     },
     {
-      "session_id": "r8-september",
-      "member_name": "五十川玲子",
-      "faction": "市議会公明党",
+      "session_id": "r8-sept",
+      "member_name": "冨田牧子",
+      "faction": "日本共産党可児市議団",
       "topics": [
-        "不登校等の子どもたちへの文化芸術を活用した支援",
-        "学校給食センターを活用した子どもの居場所づくり",
-        "医療的ケア児の切れ目のない地域支援体制の構築"
+        "健康寿命を延ばすためには"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028506.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2",
       "sort_order": 7
     },
     {
-      "session_id": "r8-september",
-      "member_name": "鈴木豪朗",
-      "faction": "政和クラブ",
+      "session_id": "r8-sept",
+      "member_name": "川上文浩",
+      "faction": "可児未来",
       "topics": [
-        "ハイリスク妊婦への継続的な伴走型支援体制",
-        "ヤングケアラー支援"
+        "廃線が決まった名鉄広見線新可児駅～御嵩駅間の市民への影響と跡地利用について"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028506.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2",
       "sort_order": 8
     },
     {
-      "session_id": "r8-september",
-      "member_name": "小島博彦",
-      "faction": "政和クラブ",
+      "session_id": "r8-sept",
+      "member_name": "板津博之",
+      "faction": "やろまい・可児",
       "topics": [
-        "川島大橋",
-        "雨水管理総合計画"
+        "可児市地域防災計画改訂と実効性ある防災体制について"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028506.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2",
       "sort_order": 9
     },
     {
-      "session_id": "r8-september",
-      "member_name": "安村亮",
-      "faction": "政和クラブ",
+      "session_id": "r8-sept",
+      "member_name": "山田喜弘",
+      "faction": "可児市議会公明党",
       "topics": [
-        "人口減少時代における本市の都市経営"
+        "財政運営について",
+        "道路管理のＡＩ活用について"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028506.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2",
       "sort_order": 10
     },
     {
-      "session_id": "r8-september",
-      "member_name": "谷川昌義",
-      "faction": "無会派",
+      "session_id": "r8-sept",
+      "member_name": "伊藤健二",
+      "faction": "日本共産党可児市議団",
       "topics": [
-        "各務原市の給食の質",
-        "学校給食費の公会計化",
-        "改正食育基本法・第5次食育推進基本計画を踏まえた本市の食育の推進"
+        "中小事業者への経営支援の具体化を",
+        "合特法に係る代替業務の随意契約の改善を"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028506.html",
+      "notice_only": false,
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2",
       "sort_order": 11
     },
     {
-      "session_id": "r8-september",
-      "member_name": "指宿真弓",
-      "faction": "政和クラブ",
+      "session_id": "r8-dec",
+      "member_name": "板津博之",
+      "faction": "やろまい・可児",
       "topics": [
-        "人口減少社会における都市基盤への投資と鵜沼駅周辺の将来像",
-        "地域農業を支える岐阜中流用水の安定供給"
+        "市長選挙公約に基づく今後の市政運営について問う"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028506.html",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "波多野優子",
-      "faction": "日本共産党各務原市議会議員団",
-      "topics": [
-        "学校統廃合の問題",
-        "各務原市石油由来副資材調達補助金",
-        "川島地区の水災害対策",
-        "高齢者の孤立"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028506.html",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "遠藤雄一",
-      "faction": "市議会公明党",
-      "topics": [
-        "生活道路における道路管理と法定速度引下げへの対応",
-        "尾崎住宅団地における人口減少対策と今後の持続可能なまちづくり"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028506.html",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "小川麻実",
-      "faction": "無会派",
-      "topics": [
-        "市が説明する義務教育学校の効果に関する根拠と見解",
-        "今後のPFAS対策",
-        "市民が自主的に実施したPFAS血中濃度検査結果の活用",
-        "木曽川右岸流域下水道事業における水の官民連携（ウオーターPPP）導入"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028506.html",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "古川明美",
-      "faction": "無会派",
-      "topics": [
-        "施設一体型義務教育学校の提案と今後の進め方",
-        "義務教育学校において想定される性の課題を踏まえた包括的性教育",
-        "学校給食調理場整備の可能性",
-        "議事録の在り方",
-        "教職員等による性暴力防止のための取組"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028506.html",
-      "sort_order": 16
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "指宿真弓",
-      "faction": "政和クラブ",
-      "topics": [
-        "新年度予算編成（政和クラブ代表質問）",
-        "東海中央病院の経営再建と地域医療を支える市の役割（政和クラブ代表質問）",
-        "5歳児健診の導入と就学前発達支援の充実"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029833.html",
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2-2",
       "sort_order": 1
     },
     {
-      "session_id": "r8-december",
-      "member_name": "黒田昌弘",
-      "faction": "市議会公明党",
+      "session_id": "r8-dec",
+      "member_name": "松尾和樹",
+      "faction": "白い会派",
       "topics": [
-        "子どもたちの防災教育と、学校と地域をつなぐ仕組みづくり （市議会公明党代表質問）",
-        "第9期介護保険事業計画の振り返りと第10期介護保険事業計画の方向性 （市議会公明党代表質問）",
-        "介護保険料の所得区分"
+        "職員の働き方改革と職場環境の整備",
+        "災害時におけるペット同行避難の実効性向上"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029833.html",
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2-2",
       "sort_order": 2
     },
     {
-      "session_id": "r8-december",
-      "member_name": "池戸一成",
-      "faction": "颯清会",
+      "session_id": "r8-dec",
+      "member_name": "田上元一",
+      "faction": "無所属",
       "topics": [
-        "「各務原市100年後のビジョンデザイン」の作成（颯清会代表質問）",
-        "学校再編を契機とした公共交通再構築（颯清会代表質問）",
-        "随意契約の基準額の見直し（颯清会代表質問）"
+        "これからの高齢者施策について",
+        "断水対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029833.html",
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2-2",
       "sort_order": 3
     },
     {
-      "session_id": "r8-december",
-      "member_name": "遠藤雄一",
-      "faction": "市議会公明党",
+      "session_id": "r8-dec",
+      "member_name": "川合敏己",
+      "faction": "会派きずな",
       "topics": [
-        "治水対策の現状と内水氾濫への対策",
-        "令和8年度から岐阜圏域9市町に広域化された超短時間雇用の創出"
+        "地域の安全を守る防犯灯の維持管理と自治会の負担軽減について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029833.html",
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2-2",
       "sort_order": 4
     },
     {
-      "session_id": "r8-december",
-      "member_name": "谷川昌義",
-      "faction": "無会派",
+      "session_id": "r8-dec",
+      "member_name": "渡辺仁美",
+      "faction": "可児未来",
       "topics": [
-        "各務原市のふるさと教育"
+        "災害時オートコールの今後の活用を問う"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029833.html",
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2-2",
       "sort_order": 5
     },
     {
-      "session_id": "r8-december",
-      "member_name": "塚原甫",
-      "faction": "政和クラブ",
+      "session_id": "r8-dec",
+      "member_name": "澤野伸",
+      "faction": "会派きずな",
       "topics": [
-        "学力の向上に特化した教育の推進"
+        "ＡＩ時代を見据えた教育の在り方を問う"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029833.html",
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2-2",
       "sort_order": 6
     },
     {
-      "session_id": "r8-december",
-      "member_name": "城戸隆志",
-      "faction": "日本共産党各務原市議会議員団",
+      "session_id": "r8-dec",
+      "member_name": "前川一平",
+      "faction": "会派きずな",
       "topics": [
-        "福祉避難所の開設・運営体制と備蓄品の充実",
-        "森林環境譲与税を活用した私有林の管理と危険木の伐採支援",
-        "会計年度任用職員の処遇改善と障がい者雇用の促進",
-        "きめ細やかな指導を進めるための少人数学級の推進"
+        "さつきバスの再編と、利用促進の取り組みについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029833.html",
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2-2",
       "sort_order": 7
     },
     {
-      "session_id": "r8-december",
-      "member_name": "五十川玲子",
-      "faction": "市議会公明党",
+      "session_id": "r8-dec",
+      "member_name": "冨田牧子",
+      "faction": "日本共産党可児市議団",
       "topics": [
-        "学校におけるがん教育の現状と今後の充実",
-        "避難者受付のデジタル化",
-        "高齢者の安心を支える緊急通報システムのスマートフォン対応"
+        "健康寿命を延ばすためには"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029833.html",
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2-2",
       "sort_order": 8
     },
     {
-      "session_id": "r8-december",
-      "member_name": "小川麻実",
-      "faction": "無会派",
+      "session_id": "r8-dec",
+      "member_name": "伊藤健二",
+      "faction": "日本共産党可児市議団",
       "topics": [
-        "各務原市の未来の教育を考える講演会での参加特典",
-        "本市におけるPPP/PFI手法導入の検討の在り方",
-        "木曽川右岸流域下水道事業における水の官民連携（ウオーターPPP）導入",
-        "本市のPFAS対策",
-        "新しい技術を利用した漏水調査"
+        "文化創造センターの購入電気代の低減対策は"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029833.html",
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2-2",
       "sort_order": 9
     },
     {
-      "session_id": "r8-december",
-      "member_name": "水野岳男",
-      "faction": "無会派",
+      "session_id": "r8-dec",
+      "member_name": "野呂和久",
+      "faction": "可児市議会公明党",
       "topics": [
-        "しあわせ実感かかみがはら推進に向けた取組"
+        "災害時における応援職員の受入れ体制について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029833.html",
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2-2",
       "sort_order": 10
     },
     {
-      "session_id": "r8-december",
-      "member_name": "鈴木豪朗",
-      "faction": "政和クラブ",
+      "session_id": "r8-dec",
+      "member_name": "酒向さやか",
+      "faction": "会派きずな",
       "topics": [
-        "少子化対策・子育て支援を充実させるための組織体制",
-        "届出避難所制度"
+        "部活動改革/文化部が抱える課題と今後の支援策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029833.html",
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2-2",
       "sort_order": 11
     },
     {
-      "session_id": "r8-december",
-      "member_name": "安村亮",
-      "faction": "政和クラブ",
+      "session_id": "r8-dec",
+      "member_name": "奥村新五",
+      "faction": "自由民主クラブ",
       "topics": [
-        "本市の公共交通の今後"
+        "冨田市政５期目４年間の市政運営の考えを問う"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029833.html",
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2-2",
       "sort_order": 12
     },
     {
-      "session_id": "r8-december",
-      "member_name": "川嶋一生",
-      "faction": "政和クラブ",
+      "session_id": "r8-dec",
+      "member_name": "田口豊和",
+      "faction": "可児未来",
       "topics": [
-        "当市の発展のため空宙博に求めるもの"
+        "歩道の縁端部における段差の解消について",
+        "車いす利用者が使いやすい電話で予約バスについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029833.html",
+      "source_url": "https://gikai-kani.lg.jp/archives/quesion/quesion-1991-2-2-2-2-2-2-3-2-2-2-3-2-2",
       "sort_order": 13
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "古川明美",
-      "faction": "無会派",
-      "topics": [
-        "学校再編および施設一体型義務教育学校の見直し",
-        "子どもの権利と意見表明の保障",
-        "小規模特認校制度を利用して入学した児童の教育環境の保障",
-        "公共施設使用料改定と持続可能な財政運営",
-        "公園使用料と庁舎キッチンカー出店料"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029833.html",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "波多野優子",
-      "faction": "日本共産党各務原市議会議員団",
-      "topics": [
-        "クビアカツヤカミキリの駆除",
-        "水の官民連携ウオーターPPPの導入",
-        "学校給食調理場のセンター化",
-        "新総合体育館・総合運動防災公園整備事業",
-        "学校再編"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029833.html",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "吉岡健",
-      "faction": "無会派",
-      "topics": [
-        "公共施設使用料の見直し",
-        "ふれあいバスの料金改定"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029833.html",
-      "sort_order": 16
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "大竹大輔",
-      "faction": "颯清会",
-      "topics": [
-        "高齢者の外出を支える住民主体の移動支援"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1029830/1029833.html",
-      "sort_order": 17
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "谷川昌義",
+      "name": "田上元一",
       "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "無所属",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 2,
-      "name": "遠藤雄一",
+      "name": "前川一平",
       "role": null,
-      "faction": "市議会公明党",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "会派きずな",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 3,
-      "name": "城戸隆志",
+      "name": "酒向さやか",
       "role": null,
-      "faction": "日本共産党各務原市議会議員団",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "会派きずな",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 4,
-      "name": "波多野優子",
+      "name": "田口豊和",
       "role": null,
-      "faction": "日本共産党各務原市議会議員団",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "可児未来",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 5,
-      "name": "水野浩幸",
+      "name": "松尾和樹",
       "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "白い会派",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 6,
-      "name": "鈴木豪朗",
+      "name": "奥村新五",
       "role": null,
-      "faction": "政和クラブ",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "自由民主クラブ",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 7,
-      "name": "安村亮",
+      "name": "大平伸二",
       "role": null,
-      "faction": "政和クラブ",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "やろまい・可児",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 8,
-      "name": "井戸田直人",
+      "name": "渡辺仁美",
       "role": null,
-      "faction": "政和クラブ",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "可児未来",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 9,
-      "name": "塚原甫",
-      "role": null,
-      "faction": "政和クラブ",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "name": "髙木将延",
+      "role": "議長",
+      "faction": "会派きずな",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 10,
-      "name": "小島博彦",
+      "name": "板津博之",
       "role": null,
-      "faction": "政和クラブ",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "やろまい・可児",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 11,
-      "name": "吉岡健",
+      "name": "伊藤壽",
       "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "会派きずな",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 12,
-      "name": "黒田昌弘",
-      "role": null,
-      "faction": "市議会公明党",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "name": "天羽良明",
+      "role": "副議長",
+      "faction": "可児未来",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 13,
-      "name": "五十川玲子",
+      "name": "澤野伸",
       "role": null,
-      "faction": "市議会公明党",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "会派きずな",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 14,
-      "name": "小川麻実",
+      "name": "山田喜弘",
       "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "可児市議会公明党",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 15,
-      "name": "古川明美",
+      "name": "酒井正司",
       "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "白い会派",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 16,
-      "name": "水野岳男",
+      "name": "野呂和久",
       "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "可児市議会公明党",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 17,
-      "name": "大竹大輔",
+      "name": "川合敏己",
       "role": null,
-      "faction": "颯清会",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "会派きずな",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 18,
-      "name": "岩田紀正",
-      "role": "副議長",
-      "faction": "颯清会",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "name": "川上文浩",
+      "role": null,
+      "faction": "可児未来",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 19,
-      "name": "池戸一成",
+      "name": "伊藤健二",
       "role": null,
-      "faction": "颯清会",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "日本共産党可児市議団",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 20,
-      "name": "指宿真弓",
+      "name": "冨田牧子",
       "role": null,
-      "faction": "政和クラブ",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "日本共産党可児市議団",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 21,
-      "name": "瀬川利生",
-      "role": "議長",
-      "faction": "政和クラブ",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "name": "亀谷光",
+      "role": null,
+      "faction": "自由民主クラブ",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     },
     {
       "seat_number": 22,
-      "name": "仙石浅善",
+      "name": "林則夫",
       "role": null,
-      "faction": "政和クラブ",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
-    },
-    {
-      "seat_number": 23,
-      "name": "水野盛俊",
-      "role": null,
-      "faction": "政和クラブ",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
-    },
-    {
-      "seat_number": 24,
-      "name": "川嶋一生",
-      "role": null,
-      "faction": "政和クラブ",
-      "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+      "faction": "自由民主クラブ",
+      "source_url": "https://gikai-kani.lg.jp/councilor_list"
     }
   ]
 }
