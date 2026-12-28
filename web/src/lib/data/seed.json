@@ -2,36 +2,36 @@
   "sessions": [
     {
       "id": "r8-june",
-      "name": "令和8年第2回瑞穂市議会（6月定例会）",
+      "name": "令和8年第3回飛騨市議会（6月定例会）",
       "kind": "定例会",
-      "starts_on": null,
-      "ends_on": "2026-06-26",
+      "starts_on": "2026-06-16",
+      "ends_on": "2026-07-02",
       "status": "held",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t6.pdf",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35003.pdf",
       "sort_order": 1,
-      "summary": "令和8年度の流れ：6月定例会、9月定例会、12月定例会と続き、令和9年3月定例会が開催予定です。6月定例会は6月26日に閉会し、開会日は公式会議録の第1号が検索で確認できていないため未確認です。会期中に議長が今木啓一郎議員から若井千尋議員へ、副議長が若原達夫議員から藤橋直樹議員へ交代したことが会議録署名で確認できます。公式会議録で確認できた議案5件（議案第25号・第26号・第27号・第29号・第30号、いずれも賛成全員で可決）を収録しています。議案第23号・第24号・第28号等の件名・結果は公式資料で未確認のため収録できておらず、件数は収録済み分です。一般質問は14人が6月22日・23日・24日に行いました。答弁要旨は会議録が公表されていますが転記待ちのため、通告段階として掲載しています。議員別賛否の公表有無は公式の審議結果一覧で未確認のため、議員別賛否表は掲載していません。"
+      "summary": "令和8年度の流れ：6月定例会、9月定例会（令和7年度決算認定）、12月定例会と続き、令和9年3月定例会が開催予定です。6月定例会は6月16日から7月2日までの17日間開催され、6月24日・25日・26日に質疑・一般質問が行われました。報告3件・承認1件・議案10件・発議5件・意見2件の計21件を収録しています。政務活動費の年額上限を令和8年10月から18万円、令和9年4月から24万円とする発議第5号などが原案可決となりました。一般質問の質問者・項目・答弁要旨は、議会だより8月号等の公式資料からの転記が未了のため本seedには未収録です（転記待ち）。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年第3回瑞穂市議会（9月定例会）",
+      "name": "令和8年第4回飛騨市議会（9月定例会）",
       "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
+      "starts_on": "2026-09-01",
+      "ends_on": "2026-09-25",
       "status": "held",
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/r83tippansitsumontuukokujikouichiran.pdf",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35873.pdf",
       "sort_order": 2,
-      "summary": "一般質問は9月16日・17日・18日に14人が行ったことが公式の一般質問通告事項一覧表で確認できます。開会日・閉会日、議案・報告・請願等の件名と結果、会議録・議会だよりの公表状況は、2026年12月28日時点で公式サイトの検索では確認できていないため未収録です（未公表とは断定していません）。答弁要旨は転記待ちのため通告段階として掲載しています。議員別賛否の公表有無は公式の審議結果一覧で未確認のため、議員別賛否表は掲載していません。"
+      "summary": "9月1日から9月25日までの25日間開催され、9月9日・10日・11日に質疑・一般質問が行われました。報告3件・議案15件（うち議案第65号は撤回）・認定10件・意見2件・発議1件の計31件を収録しています。議会だより（令和8年11月16日発行）によれば、撤回議案を除き原案のとおり選任・可決・認定となりました。6月に可決した政務活動費増額を見直す発議第8号も原案可決となりました。意見2件の件名と一般質問の質問者・項目・答弁要旨は公式資料からの転記が未了です（転記待ち）。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年第4回瑞穂市議会（12月定例会）",
+      "name": "令和8年第5回飛騨市議会（12月定例会）",
       "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-17",
       "status": "held",
-      "source_url": "https://www.city.mizuho.lg.jp/",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
       "sort_order": 3,
-      "summary": "12月定例会の会期・議案・一般質問通告・結果は、2026年12月28日時点で公式サイトの検索では確認できていないため未収録です（未公表とは断定していません。公式サイトの議会ページでの直接確認が必要です）。議員別賛否の公表有無は公式の審議結果一覧で未確認のため、議員別賛否表は掲載していません。"
+      "summary": "12月1日に開会し、12月9日・10日ほかに一般質問、12月14日に常任委員会、12月15日に予算特別委員会が行われました。報告1件・議案32件（第69号〜第100号）の計33件を収録しています。議決結果一覧・会議録・議会だより（12月定例会分は令和9年2月号予定）は2026年12月28日時点で公式サイトに未公表のため、報告第7号を除く各議案の結果は「結果は公式サイトで未公表」としています。一般質問は公式動画で確認できた3人を質問事項のみ（通告段階）で収録し、他の質問者は未収録です。発議・意見・請願の有無も未確認です。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。"
     },
     {
       "id": "r9-march",
@@ -40,610 +40,1679 @@
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.city.mizuho.lg.jp/",
+      "source_url": "https://www.city.hida.gifu.jp/",
       "sort_order": 4,
-      "summary": "開催予定です。日程・議案・質問者は公式サイトで未確認です。"
+      "summary": "開催予定です。令和9年3月定例会の日程・議案・質問者は2026年12月28日時点で公式サイトに未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "mizuho-r8-june-01",
+      "id": "hida-r8-june-01",
       "session_id": "r8-june",
-      "number_label": "議案第25号",
-      "kind": "議案",
-      "title": "令和8年度瑞穂市一般会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t6.pdf",
+      "number_label": "報告第1号",
+      "kind": "報告",
+      "title": "令和7年度飛騨市一般会計繰越明許費繰越計算書について",
+      "result": "報告終了",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35791.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "mizuho-r8-june-02",
+      "id": "hida-r8-june-02",
       "session_id": "r8-june",
-      "number_label": "議案第26号",
-      "kind": "議案",
-      "title": "令和8年度瑞穂市国民健康保険事業特別会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t6.pdf",
+      "number_label": "報告第2号",
+      "kind": "報告",
+      "title": "飛騨市土地開発公社の経営状況報告について",
+      "result": "報告終了",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35791.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "mizuho-r8-june-03",
+      "id": "hida-r8-june-03",
       "session_id": "r8-june",
-      "number_label": "議案第27号",
-      "kind": "議案",
-      "title": "令和8年度瑞穂市水道事業会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t6.pdf",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "損害賠償の額の決定について",
+      "result": "報告終了",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35791.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "mizuho-r8-june-04",
+      "id": "hida-r8-june-04",
       "session_id": "r8-june",
-      "number_label": "議案第29号",
-      "kind": "議案",
-      "title": "瑞穂市消防団員等公務災害補償条例の一部を改正する条例について",
-      "result": "可決",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t6.pdf",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（飛騨市税条例の一部を改正する条例）",
+      "result": "原案承認",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35791.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "mizuho-r8-june-05",
+      "id": "hida-r8-june-05",
       "session_id": "r8-june",
-      "number_label": "議案第30号",
+      "number_label": "議案第44号",
       "kind": "議案",
-      "title": "令和8年度瑞穂市一般会計補正予算（第2号）",
-      "result": "可決",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t6.pdf",
+      "title": "財産の取得について（ロータリー付除雪ドーザ）",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35791.pdf",
       "source_is_pdf": true,
       "sort_order": 5
+    },
+    {
+      "id": "hida-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "財産の取得について（消防ポンプ自動車）",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35791.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "hida-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "飛騨市税条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "hida-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "財産の譲渡について（旧医師住宅及び旧看護師住宅）",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "hida-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "飛騨市消防団員等公務災害補償条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "hida-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "hida-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "飛騨市スポーツ施設条例及び飛騨市使用料徴収条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "hida-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "飛騨市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "hida-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "令和8年度飛騨市一般会計補正予算（補正第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "hida-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "令和8年度飛騨市国民健康保険病院事業会計補正予算（補正第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "hida-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "発議第3号",
+      "kind": "発議",
+      "title": "飛騨市議会基本条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "hida-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "発議第4号",
+      "kind": "発議",
+      "title": "飛騨市議会議員政治倫理条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "hida-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "発議第5号",
+      "kind": "発議",
+      "title": "飛騨市議会政務活動費の交付に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "hida-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "発議第6号",
+      "kind": "発議",
+      "title": "飛騨市議会議員政治倫理行為規範の廃止について",
+      "result": "未確認（会議録転記待ち）",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "hida-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "発議第7号",
+      "kind": "発議",
+      "title": "飛騨市議会政治倫理審査会規程を廃止する訓令について",
+      "result": "未確認（会議録転記待ち）",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "hida-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "意見第1号",
+      "kind": "意見",
+      "title": "特別児童扶養手当及び障害児福祉手当の所得制限撤廃を求める意見書",
+      "result": "未確認（会議録転記待ち）",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "hida-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "意見第2号",
+      "kind": "意見",
+      "title": "OTC類似薬の追加負担を行わないことを求める意見書",
+      "result": "未確認（会議録転記待ち）",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "hida-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "債権の放棄について",
+      "result": "報告終了",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35873.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "hida-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "株式会社飛騨ゆいの経営状況報告について",
+      "result": "報告終了",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35873.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "hida-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "損害賠償の額の決定について",
+      "result": "報告終了",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35873.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "hida-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "hida-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "hida-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "hida-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "hida-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "hida-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "hida-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "飛騨市地域公共交通事業に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "hida-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議案第61号",
+      "kind": "議案",
+      "title": "稲越辺地に係る公共的施設の総合整備計画の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "hida-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議案第62号",
+      "kind": "議案",
+      "title": "山之村辺地に係る公共的施設の総合整備計画の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "hida-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議案第63号",
+      "kind": "議案",
+      "title": "飛騨市集落有集会施設整備支援基金条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "hida-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議案第64号",
+      "kind": "議案",
+      "title": "令和8年度飛騨市一般会計補正予算（補正第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "hida-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議案第65号",
+      "kind": "議案",
+      "title": "令和8年度飛騨市一般会計補正予算（補正第3号）",
+      "result": "撤回",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "hida-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議案第66号",
+      "kind": "議案",
+      "title": "令和8年度飛騨市国民健康保険特別会計補正予算（補正第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "hida-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議案第67号",
+      "kind": "議案",
+      "title": "令和8年度飛騨市介護保険特別会計補正予算（補正第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "hida-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議案第68号",
+      "kind": "議案",
+      "title": "令和8年度飛騨市国民健康保険病院事業会計補正予算（補正第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "hida-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度飛騨市一般会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "hida-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度飛騨市国民健康保険特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "hida-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度飛騨市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "hida-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度飛騨市介護保険特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "hida-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度飛騨市下水道汚泥処理事業特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "hida-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度飛騨市駐車場事業特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "hida-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和7年度飛騨市給食費特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "hida-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "認定第8号",
+      "kind": "認定",
+      "title": "令和7年度飛騨市水道事業会計未処分利益剰余金の処分及び決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "hida-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "認定第9号",
+      "kind": "認定",
+      "title": "令和7年度飛騨市下水道事業会計未処分利益剰余金の処分及び決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "hida-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "認定第10号",
+      "kind": "認定",
+      "title": "令和7年度飛騨市国民健康保険病院事業会計決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "hida-r8-september-29",
+      "session_id": "r8-september",
+      "number_label": "発議第8号",
+      "kind": "発議",
+      "title": "飛騨市議会政務活動費の交付に関する条例の一部を改正する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "hida-r8-september-30",
+      "session_id": "r8-september",
+      "number_label": "意見（番号未確認）1",
+      "kind": "意見",
+      "title": "（件名未確認：議会だよりで意見2件と公表）",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "hida-r8-september-31",
+      "session_id": "r8-september",
+      "number_label": "意見（番号未確認）2",
+      "kind": "意見",
+      "title": "（件名未確認：議会だよりで意見2件と公表）",
+      "result": "原案可決",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "hida-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "損害賠償の額の決定について",
+      "result": "報告終了",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "hida-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "議案第69号",
+      "kind": "議案",
+      "title": "飛騨市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "hida-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "議案第70号",
+      "kind": "議案",
+      "title": "飛騨市ふるさとエントランス施設条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "hida-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "議案第71号",
+      "kind": "議案",
+      "title": "飛騨市職員等の旅費に関する条例の全部改正等に伴う関係条例の整備に関する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "hida-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "議案第72号",
+      "kind": "議案",
+      "title": "飛騨市職員の給与に関する条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "hida-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議案第73号",
+      "kind": "議案",
+      "title": "飛騨市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "hida-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議案第74号",
+      "kind": "議案",
+      "title": "飛騨市常勤の特別職職員の給与に関する条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "hida-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議案第75号",
+      "kind": "議案",
+      "title": "飛騨市教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "hida-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議案第76号",
+      "kind": "議案",
+      "title": "飛騨市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "hida-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議案第77号",
+      "kind": "議案",
+      "title": "飛騨市観光施設条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "hida-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "議案第78号",
+      "kind": "議案",
+      "title": "飛騨市健康増進施設条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "hida-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "議案第79号",
+      "kind": "議案",
+      "title": "指定管理者の指定について（古川味処施設）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "hida-r8-december-13",
+      "session_id": "r8-december",
+      "number_label": "議案第80号",
+      "kind": "議案",
+      "title": "指定管理者の指定について（山之村キャンプ場）の変更について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "hida-r8-december-14",
+      "session_id": "r8-december",
+      "number_label": "議案第81号",
+      "kind": "議案",
+      "title": "飛騨市種蔵山里の暮らし体験施設条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "hida-r8-december-15",
+      "session_id": "r8-december",
+      "number_label": "議案第82号",
+      "kind": "議案",
+      "title": "指定管理者の指定について（介護医療院たかはら）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "hida-r8-december-16",
+      "session_id": "r8-december",
+      "number_label": "議案第83号",
+      "kind": "議案",
+      "title": "飛騨市老人福祉センター割石温泉条例及び飛騨市老人福祉センター割石温泉条例の一部を改正する条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "hida-r8-december-17",
+      "session_id": "r8-december",
+      "number_label": "議案第84号",
+      "kind": "議案",
+      "title": "飛騨市宮川町老人福祉センター条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "hida-r8-december-18",
+      "session_id": "r8-december",
+      "number_label": "議案第85号",
+      "kind": "議案",
+      "title": "飛騨市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "hida-r8-december-19",
+      "session_id": "r8-december",
+      "number_label": "議案第86号",
+      "kind": "議案",
+      "title": "飛騨市使用料徴収条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "hida-r8-december-20",
+      "session_id": "r8-december",
+      "number_label": "議案第87号",
+      "kind": "議案",
+      "title": "飛騨市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "hida-r8-december-21",
+      "session_id": "r8-december",
+      "number_label": "議案第88号",
+      "kind": "議案",
+      "title": "飛騨市文化交流施設条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "hida-r8-december-22",
+      "session_id": "r8-december",
+      "number_label": "議案第89号",
+      "kind": "議案",
+      "title": "飛騨市火災予防条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "hida-r8-december-23",
+      "session_id": "r8-december",
+      "number_label": "議案第90号",
+      "kind": "議案",
+      "title": "飛騨市手数料徴収条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "hida-r8-december-24",
+      "session_id": "r8-december",
+      "number_label": "議案第91号",
+      "kind": "議案",
+      "title": "飛騨市水道事業給水条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "hida-r8-december-25",
+      "session_id": "r8-december",
+      "number_label": "議案第92号",
+      "kind": "議案",
+      "title": "飛騨市林業総合センター条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 25
+    },
+    {
+      "id": "hida-r8-december-26",
+      "session_id": "r8-december",
+      "number_label": "議案第93号",
+      "kind": "議案",
+      "title": "指定管理者の指定について（古川町農産物直売施設）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 26
+    },
+    {
+      "id": "hida-r8-december-27",
+      "session_id": "r8-december",
+      "number_label": "議案第94号",
+      "kind": "議案",
+      "title": "飛騨市地域産業振興施設条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 27
+    },
+    {
+      "id": "hida-r8-december-28",
+      "session_id": "r8-december",
+      "number_label": "議案第95号",
+      "kind": "議案",
+      "title": "市道路線の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 28
+    },
+    {
+      "id": "hida-r8-december-29",
+      "session_id": "r8-december",
+      "number_label": "議案第96号",
+      "kind": "議案",
+      "title": "令和8年度飛騨市一般会計補正予算（補正第4号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 29
+    },
+    {
+      "id": "hida-r8-december-30",
+      "session_id": "r8-december",
+      "number_label": "議案第97号",
+      "kind": "議案",
+      "title": "令和8年度飛騨市国民健康保険特別会計補正予算（補正第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 30
+    },
+    {
+      "id": "hida-r8-december-31",
+      "session_id": "r8-december",
+      "number_label": "議案第98号",
+      "kind": "議案",
+      "title": "令和8年度飛騨市介護保険特別会計補正予算（補正第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 31
+    },
+    {
+      "id": "hida-r8-december-32",
+      "session_id": "r8-december",
+      "number_label": "議案第99号",
+      "kind": "議案",
+      "title": "令和8年度飛騨市国民健康保険病院事業会計補正予算（補正第3号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 32
+    },
+    {
+      "id": "hida-r8-december-33",
+      "session_id": "r8-december",
+      "number_label": "議案第100号",
+      "kind": "議案",
+      "title": "令和8年度飛騨市一般会計補正予算（補正第5号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8",
+      "source_is_pdf": false,
+      "sort_order": 33
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "mizuho-r8-june-01",
+      "bill_id": "hida-r8-june-01",
       "level": "normal",
-      "summary": "「令和8年度瑞穂市一般会計補正予算（第1号）」は、令和8年第2回瑞穂市議会（6月定例会）の議案第25号です。公式会議録（第6号、令和8年6月26日）によれば、賛成全員で可決されました。出典は瑞穂市公式サイトの会議録PDFです。議員別賛否の公表有無は公式の審議結果一覧で未確認のため、議員別賛否表は掲載していません。",
-      "body": "「令和8年度瑞穂市一般会計補正予算（第1号）」は、令和8年第2回瑞穂市議会（6月定例会）の議案第25号です。公式会議録（第6号、令和8年6月26日）によれば、賛成全員で可決されました。出典は瑞穂市公式サイトの会議録PDFです。議員別賛否の公表有無は公式の審議結果一覧で未確認のため、議員別賛否表は掲載していません。",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t6.pdf"
+      "summary": "「令和7年度飛騨市一般会計繰越明許費繰越計算書について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に報告第1号として掲載されています。結果は「報告終了」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和7年度飛騨市一般会計繰越明許費繰越計算書について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に報告第1号として掲載されています。結果は「報告終了」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35791.pdf"
     },
     {
-      "bill_id": "mizuho-r8-june-02",
+      "bill_id": "hida-r8-june-02",
       "level": "normal",
-      "summary": "「令和8年度瑞穂市国民健康保険事業特別会計補正予算（第1号）」は、令和8年第2回瑞穂市議会（6月定例会）の議案第26号です。公式会議録（第6号、令和8年6月26日）によれば、賛成全員で可決されました。出典は瑞穂市公式サイトの会議録PDFです。議員別賛否の公表有無は公式の審議結果一覧で未確認のため、議員別賛否表は掲載していません。",
-      "body": "「令和8年度瑞穂市国民健康保険事業特別会計補正予算（第1号）」は、令和8年第2回瑞穂市議会（6月定例会）の議案第26号です。公式会議録（第6号、令和8年6月26日）によれば、賛成全員で可決されました。出典は瑞穂市公式サイトの会議録PDFです。議員別賛否の公表有無は公式の審議結果一覧で未確認のため、議員別賛否表は掲載していません。",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t6.pdf"
+      "summary": "「飛騨市土地開発公社の経営状況報告について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に報告第2号として掲載されています。結果は「報告終了」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市土地開発公社の経営状況報告について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に報告第2号として掲載されています。結果は「報告終了」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35791.pdf"
     },
     {
-      "bill_id": "mizuho-r8-june-03",
+      "bill_id": "hida-r8-june-03",
       "level": "normal",
-      "summary": "「令和8年度瑞穂市水道事業会計補正予算（第1号）」は、令和8年第2回瑞穂市議会（6月定例会）の議案第27号です。公式会議録（第6号、令和8年6月26日）によれば、賛成全員で可決されました。出典は瑞穂市公式サイトの会議録PDFです。議員別賛否の公表有無は公式の審議結果一覧で未確認のため、議員別賛否表は掲載していません。",
-      "body": "「令和8年度瑞穂市水道事業会計補正予算（第1号）」は、令和8年第2回瑞穂市議会（6月定例会）の議案第27号です。公式会議録（第6号、令和8年6月26日）によれば、賛成全員で可決されました。出典は瑞穂市公式サイトの会議録PDFです。議員別賛否の公表有無は公式の審議結果一覧で未確認のため、議員別賛否表は掲載していません。",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t6.pdf"
+      "summary": "「損害賠償の額の決定について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に報告第3号として掲載されています。結果は「報告終了」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「損害賠償の額の決定について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に報告第3号として掲載されています。結果は「報告終了」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35791.pdf"
     },
     {
-      "bill_id": "mizuho-r8-june-04",
+      "bill_id": "hida-r8-june-04",
       "level": "normal",
-      "summary": "「瑞穂市消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第2回瑞穂市議会（6月定例会）の議案第29号です。公式会議録（第6号、令和8年6月26日）によれば、賛成全員で可決されました。出典は瑞穂市公式サイトの会議録PDFです。議員別賛否の公表有無は公式の審議結果一覧で未確認のため、議員別賛否表は掲載していません。",
-      "body": "「瑞穂市消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第2回瑞穂市議会（6月定例会）の議案第29号です。公式会議録（第6号、令和8年6月26日）によれば、賛成全員で可決されました。出典は瑞穂市公式サイトの会議録PDFです。議員別賛否の公表有無は公式の審議結果一覧で未確認のため、議員別賛否表は掲載していません。",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t6.pdf"
+      "summary": "「専決処分の承認を求めることについて（飛騨市税条例の一部を改正する条例）」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に承認第3号として掲載されています。結果は「原案承認」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「専決処分の承認を求めることについて（飛騨市税条例の一部を改正する条例）」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に承認第3号として掲載されています。結果は「原案承認」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35791.pdf"
     },
     {
-      "bill_id": "mizuho-r8-june-05",
+      "bill_id": "hida-r8-june-05",
       "level": "normal",
-      "summary": "「令和8年度瑞穂市一般会計補正予算（第2号）」は、令和8年第2回瑞穂市議会（6月定例会）の議案第30号です。公式会議録（第6号、令和8年6月26日）によれば、賛成全員で可決されました。出典は瑞穂市公式サイトの会議録PDFです。議員別賛否の公表有無は公式の審議結果一覧で未確認のため、議員別賛否表は掲載していません。",
-      "body": "「令和8年度瑞穂市一般会計補正予算（第2号）」は、令和8年第2回瑞穂市議会（6月定例会）の議案第30号です。公式会議録（第6号、令和8年6月26日）によれば、賛成全員で可決されました。出典は瑞穂市公式サイトの会議録PDFです。議員別賛否の公表有無は公式の審議結果一覧で未確認のため、議員別賛否表は掲載していません。",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t6.pdf"
+      "summary": "「財産の取得について（ロータリー付除雪ドーザ）」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第44号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「財産の取得について（ロータリー付除雪ドーザ）」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第44号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35791.pdf"
+    },
+    {
+      "bill_id": "hida-r8-june-06",
+      "level": "normal",
+      "summary": "「財産の取得について（消防ポンプ自動車）」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第45号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「財産の取得について（消防ポンプ自動車）」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第45号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35791.pdf"
+    },
+    {
+      "bill_id": "hida-r8-june-07",
+      "level": "normal",
+      "summary": "「飛騨市税条例の一部を改正する条例について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第46号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市税条例の一部を改正する条例について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第46号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf"
+    },
+    {
+      "bill_id": "hida-r8-june-08",
+      "level": "normal",
+      "summary": "「財産の譲渡について（旧医師住宅及び旧看護師住宅）」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第47号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「財産の譲渡について（旧医師住宅及び旧看護師住宅）」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第47号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf"
+    },
+    {
+      "bill_id": "hida-r8-june-09",
+      "level": "normal",
+      "summary": "「飛騨市消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第48号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第48号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf"
+    },
+    {
+      "bill_id": "hida-r8-june-10",
+      "level": "normal",
+      "summary": "「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第49号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第49号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf"
+    },
+    {
+      "bill_id": "hida-r8-june-11",
+      "level": "normal",
+      "summary": "「飛騨市スポーツ施設条例及び飛騨市使用料徴収条例の一部を改正する条例について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第50号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市スポーツ施設条例及び飛騨市使用料徴収条例の一部を改正する条例について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第50号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf"
+    },
+    {
+      "bill_id": "hida-r8-june-12",
+      "level": "normal",
+      "summary": "「飛騨市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第51号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第51号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf"
+    },
+    {
+      "bill_id": "hida-r8-june-13",
+      "level": "normal",
+      "summary": "「令和8年度飛騨市一般会計補正予算（補正第1号）」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第52号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和8年度飛騨市一般会計補正予算（補正第1号）」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第52号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf"
+    },
+    {
+      "bill_id": "hida-r8-june-14",
+      "level": "normal",
+      "summary": "「令和8年度飛騨市国民健康保険病院事業会計補正予算（補正第1号）」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第53号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和8年度飛騨市国民健康保険病院事業会計補正予算（補正第1号）」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に議案第53号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf"
+    },
+    {
+      "bill_id": "hida-r8-june-15",
+      "level": "normal",
+      "summary": "「飛騨市議会基本条例の一部を改正する条例について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に発議第3号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市議会基本条例の一部を改正する条例について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に発議第3号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf"
+    },
+    {
+      "bill_id": "hida-r8-june-16",
+      "level": "normal",
+      "summary": "「飛騨市議会議員政治倫理条例について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に発議第4号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市議会議員政治倫理条例について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に発議第4号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf"
+    },
+    {
+      "bill_id": "hida-r8-june-17",
+      "level": "normal",
+      "summary": "「飛騨市議会政務活動費の交付に関する条例の一部を改正する条例について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に発議第5号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市議会政務活動費の交付に関する条例の一部を改正する条例について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に発議第5号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf"
+    },
+    {
+      "bill_id": "hida-r8-june-18",
+      "level": "normal",
+      "summary": "「飛騨市議会議員政治倫理行為規範の廃止について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に発議第6号として掲載されています。結果は「未確認（会議録転記待ち）」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市議会議員政治倫理行為規範の廃止について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に発議第6号として掲載されています。結果は「未確認（会議録転記待ち）」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf"
+    },
+    {
+      "bill_id": "hida-r8-june-19",
+      "level": "normal",
+      "summary": "「飛騨市議会政治倫理審査会規程を廃止する訓令について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に発議第7号として掲載されています。結果は「未確認（会議録転記待ち）」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市議会政治倫理審査会規程を廃止する訓令について」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に発議第7号として掲載されています。結果は「未確認（会議録転記待ち）」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf"
+    },
+    {
+      "bill_id": "hida-r8-june-20",
+      "level": "normal",
+      "summary": "「特別児童扶養手当及び障害児福祉手当の所得制限撤廃を求める意見書」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に意見第1号として掲載されています。結果は「未確認（会議録転記待ち）」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「特別児童扶養手当及び障害児福祉手当の所得制限撤廃を求める意見書」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に意見第1号として掲載されています。結果は「未確認（会議録転記待ち）」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf"
+    },
+    {
+      "bill_id": "hida-r8-june-21",
+      "level": "normal",
+      "summary": "「OTC類似薬の追加負担を行わないことを求める意見書」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に意見第2号として掲載されています。結果は「未確認（会議録転記待ち）」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「OTC類似薬の追加負担を行わないことを求める意見書」は、令和8年第3回飛騨市議会（6月定例会）の公式資料に意見第2号として掲載されています。結果は「未確認（会議録転記待ち）」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35799.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-01",
+      "level": "normal",
+      "summary": "「債権の放棄について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に報告第4号として掲載されています。結果は「報告終了」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「債権の放棄について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に報告第4号として掲載されています。結果は「報告終了」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35873.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-02",
+      "level": "normal",
+      "summary": "「株式会社飛騨ゆいの経営状況報告について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に報告第5号として掲載されています。結果は「報告終了」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「株式会社飛騨ゆいの経営状況報告について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に報告第5号として掲載されています。結果は「報告終了」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35873.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-03",
+      "level": "normal",
+      "summary": "「損害賠償の額の決定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に報告第6号として掲載されています。結果は「報告終了」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「損害賠償の額の決定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に報告第6号として掲載されています。結果は「報告終了」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/35873.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-04",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第54号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第54号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-05",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第55号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第55号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-06",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第56号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第56号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-07",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第57号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第57号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-08",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第58号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第58号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-09",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第59号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第59号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-10",
+      "level": "normal",
+      "summary": "「飛騨市地域公共交通事業に関する条例の一部を改正する条例について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第60号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市地域公共交通事業に関する条例の一部を改正する条例について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第60号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-11",
+      "level": "normal",
+      "summary": "「稲越辺地に係る公共的施設の総合整備計画の変更について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第61号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「稲越辺地に係る公共的施設の総合整備計画の変更について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第61号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-12",
+      "level": "normal",
+      "summary": "「山之村辺地に係る公共的施設の総合整備計画の変更について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第62号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「山之村辺地に係る公共的施設の総合整備計画の変更について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第62号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-13",
+      "level": "normal",
+      "summary": "「飛騨市集落有集会施設整備支援基金条例について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第63号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市集落有集会施設整備支援基金条例について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第63号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-14",
+      "level": "normal",
+      "summary": "「令和8年度飛騨市一般会計補正予算（補正第2号）」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第64号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和8年度飛騨市一般会計補正予算（補正第2号）」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第64号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-15",
+      "level": "normal",
+      "summary": "「令和8年度飛騨市一般会計補正予算（補正第3号）」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第65号として掲載されています。結果は「撤回」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和8年度飛騨市一般会計補正予算（補正第3号）」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第65号として掲載されています。結果は「撤回」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-16",
+      "level": "normal",
+      "summary": "「令和8年度飛騨市国民健康保険特別会計補正予算（補正第1号）」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第66号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和8年度飛騨市国民健康保険特別会計補正予算（補正第1号）」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第66号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-17",
+      "level": "normal",
+      "summary": "「令和8年度飛騨市介護保険特別会計補正予算（補正第1号）」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第67号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和8年度飛騨市介護保険特別会計補正予算（補正第1号）」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第67号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-18",
+      "level": "normal",
+      "summary": "「令和8年度飛騨市国民健康保険病院事業会計補正予算（補正第2号）」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第68号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和8年度飛騨市国民健康保険病院事業会計補正予算（補正第2号）」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に議案第68号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-19",
+      "level": "normal",
+      "summary": "「令和7年度飛騨市一般会計歳入歳出決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第1号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和7年度飛騨市一般会計歳入歳出決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第1号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-20",
+      "level": "normal",
+      "summary": "「令和7年度飛騨市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第2号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和7年度飛騨市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第2号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-21",
+      "level": "normal",
+      "summary": "「令和7年度飛騨市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第3号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和7年度飛騨市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第3号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-22",
+      "level": "normal",
+      "summary": "「令和7年度飛騨市介護保険特別会計歳入歳出決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第4号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和7年度飛騨市介護保険特別会計歳入歳出決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第4号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-23",
+      "level": "normal",
+      "summary": "「令和7年度飛騨市下水道汚泥処理事業特別会計歳入歳出決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第5号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和7年度飛騨市下水道汚泥処理事業特別会計歳入歳出決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第5号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-24",
+      "level": "normal",
+      "summary": "「令和7年度飛騨市駐車場事業特別会計歳入歳出決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第6号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和7年度飛騨市駐車場事業特別会計歳入歳出決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第6号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-25",
+      "level": "normal",
+      "summary": "「令和7年度飛騨市給食費特別会計歳入歳出決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第7号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和7年度飛騨市給食費特別会計歳入歳出決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第7号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-26",
+      "level": "normal",
+      "summary": "「令和7年度飛騨市水道事業会計未処分利益剰余金の処分及び決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第8号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和7年度飛騨市水道事業会計未処分利益剰余金の処分及び決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第8号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-27",
+      "level": "normal",
+      "summary": "「令和7年度飛騨市下水道事業会計未処分利益剰余金の処分及び決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第9号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和7年度飛騨市下水道事業会計未処分利益剰余金の処分及び決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第9号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-28",
+      "level": "normal",
+      "summary": "「令和7年度飛騨市国民健康保険病院事業会計決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第10号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和7年度飛騨市国民健康保険病院事業会計決算の認定について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に認定第10号として掲載されています。結果は「原案認定」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-29",
+      "level": "normal",
+      "summary": "「飛騨市議会政務活動費の交付に関する条例の一部を改正する条例の一部を改正する条例について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に発議第8号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市議会政務活動費の交付に関する条例の一部を改正する条例の一部を改正する条例について」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に発議第8号として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-30",
+      "level": "normal",
+      "summary": "「（件名未確認：議会だよりで意見2件と公表）」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に意見（番号未確認）1として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「（件名未確認：議会だよりで意見2件と公表）」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に意見（番号未確認）1として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-september-31",
+      "level": "normal",
+      "summary": "「（件名未確認：議会だよりで意見2件と公表）」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に意見（番号未確認）2として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「（件名未確認：議会だよりで意見2件と公表）」は、令和8年第4回飛騨市議会（9月定例会）の公式資料に意見（番号未確認）2として掲載されています。結果は「原案可決」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/36551.pdf"
+    },
+    {
+      "bill_id": "hida-r8-december-01",
+      "level": "normal",
+      "summary": "「損害賠償の額の決定について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に報告第7号として掲載されています。結果は「報告終了」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「損害賠償の額の決定について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に報告第7号として掲載されています。結果は「報告終了」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-02",
+      "level": "normal",
+      "summary": "「飛騨市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第69号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第69号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-03",
+      "level": "normal",
+      "summary": "「飛騨市ふるさとエントランス施設条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第70号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市ふるさとエントランス施設条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第70号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-04",
+      "level": "normal",
+      "summary": "「飛騨市職員等の旅費に関する条例の全部改正等に伴う関係条例の整備に関する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第71号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市職員等の旅費に関する条例の全部改正等に伴う関係条例の整備に関する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第71号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-05",
+      "level": "normal",
+      "summary": "「飛騨市職員の給与に関する条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第72号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市職員の給与に関する条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第72号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-06",
+      "level": "normal",
+      "summary": "「飛騨市一般職の任期付職員の採用等に関する条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第73号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市一般職の任期付職員の採用等に関する条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第73号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-07",
+      "level": "normal",
+      "summary": "「飛騨市常勤の特別職職員の給与に関する条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第74号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市常勤の特別職職員の給与に関する条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第74号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-08",
+      "level": "normal",
+      "summary": "「飛騨市教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第75号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第75号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-09",
+      "level": "normal",
+      "summary": "「飛騨市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第76号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第76号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-10",
+      "level": "normal",
+      "summary": "「飛騨市観光施設条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第77号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市観光施設条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第77号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-11",
+      "level": "normal",
+      "summary": "「飛騨市健康増進施設条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第78号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市健康増進施設条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第78号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-12",
+      "level": "normal",
+      "summary": "「指定管理者の指定について（古川味処施設）」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第79号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「指定管理者の指定について（古川味処施設）」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第79号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-13",
+      "level": "normal",
+      "summary": "「指定管理者の指定について（山之村キャンプ場）の変更について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第80号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「指定管理者の指定について（山之村キャンプ場）の変更について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第80号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-14",
+      "level": "normal",
+      "summary": "「飛騨市種蔵山里の暮らし体験施設条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第81号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市種蔵山里の暮らし体験施設条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第81号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-15",
+      "level": "normal",
+      "summary": "「指定管理者の指定について（介護医療院たかはら）」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第82号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「指定管理者の指定について（介護医療院たかはら）」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第82号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-16",
+      "level": "normal",
+      "summary": "「飛騨市老人福祉センター割石温泉条例及び飛騨市老人福祉センター割石温泉条例の一部を改正する条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第83号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市老人福祉センター割石温泉条例及び飛騨市老人福祉センター割石温泉条例の一部を改正する条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第83号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-17",
+      "level": "normal",
+      "summary": "「飛騨市宮川町老人福祉センター条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第84号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市宮川町老人福祉センター条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第84号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-18",
+      "level": "normal",
+      "summary": "「飛騨市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第85号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第85号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-19",
+      "level": "normal",
+      "summary": "「飛騨市使用料徴収条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第86号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市使用料徴収条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第86号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-20",
+      "level": "normal",
+      "summary": "「飛騨市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第87号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第87号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-21",
+      "level": "normal",
+      "summary": "「飛騨市文化交流施設条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第88号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市文化交流施設条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第88号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-22",
+      "level": "normal",
+      "summary": "「飛騨市火災予防条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第89号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市火災予防条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第89号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-23",
+      "level": "normal",
+      "summary": "「飛騨市手数料徴収条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第90号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市手数料徴収条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第90号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-24",
+      "level": "normal",
+      "summary": "「飛騨市水道事業給水条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第91号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市水道事業給水条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第91号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-25",
+      "level": "normal",
+      "summary": "「飛騨市林業総合センター条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第92号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市林業総合センター条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第92号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-26",
+      "level": "normal",
+      "summary": "「指定管理者の指定について（古川町農産物直売施設）」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第93号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「指定管理者の指定について（古川町農産物直売施設）」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第93号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-27",
+      "level": "normal",
+      "summary": "「飛騨市地域産業振興施設条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第94号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「飛騨市地域産業振興施設条例の一部を改正する条例について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第94号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-28",
+      "level": "normal",
+      "summary": "「市道路線の認定について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第95号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「市道路線の認定について」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第95号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-29",
+      "level": "normal",
+      "summary": "「令和8年度飛騨市一般会計補正予算（補正第4号）」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第96号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和8年度飛騨市一般会計補正予算（補正第4号）」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第96号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-30",
+      "level": "normal",
+      "summary": "「令和8年度飛騨市国民健康保険特別会計補正予算（補正第2号）」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第97号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和8年度飛騨市国民健康保険特別会計補正予算（補正第2号）」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第97号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-31",
+      "level": "normal",
+      "summary": "「令和8年度飛騨市介護保険特別会計補正予算（補正第2号）」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第98号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和8年度飛騨市介護保険特別会計補正予算（補正第2号）」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第98号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-32",
+      "level": "normal",
+      "summary": "「令和8年度飛騨市国民健康保険病院事業会計補正予算（補正第3号）」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第99号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和8年度飛騨市国民健康保険病院事業会計補正予算（補正第3号）」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第99号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
+    },
+    {
+      "bill_id": "hida-r8-december-33",
+      "level": "normal",
+      "summary": "「令和8年度飛騨市一般会計補正予算（補正第5号）」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第100号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "body": "「令和8年度飛騨市一般会計補正予算（補正第5号）」は、令和8年第5回飛騨市議会（12月定例会）の公式資料に議案第100号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（飛騨市公式ウェブサイト／飛騨市議会公式動画）に基づきます。議員別賛否は、賛否が分かれた案件について議会だより『こんにちは議会です』で公表されています。",
+      "source_url": "https://www.youtube.com/watch?v=muB1J_rLon8"
     }
   ],
   "general_questions": [
     {
-      "session_id": "r8-june",
-      "member_name": "今木啓一郎",
-      "faction": "有隣クラブ",
+      "session_id": "r8-december",
+      "member_name": "上ケ吹豊孝",
+      "faction": null,
       "topics": [
-        "地域共生社会の実現に向けて",
-        "悪水路清掃のあり方と持続可能な地域管理体制について"
+        "飛騨市の電子投票の導入は",
+        "市の除雪制度について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/0802tuukokuichirann.pdf",
+      "source_url": "https://www.youtube.com/watch?v=lyk05W7NAWE",
       "sort_order": 1
     },
     {
-      "session_id": "r8-june",
-      "member_name": "庄田昭人",
-      "faction": "有隣クラブ",
+      "session_id": "r8-december",
+      "member_name": "前川文博",
+      "faction": null,
       "topics": [
-        "環境問題について",
-        "安全・安心できるまちについて"
+        "消防指令業務の共同運用について",
+        "林野火災応用消防車両の配備と運用について",
+        "J-クレジットの歳入減と今後の計画について",
+        "消雪装置の整備計画と既存施設の維持管理について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/0802tuukokuichirann.pdf",
+      "source_url": "https://www.youtube.com/watch?v=Bhi7JYXPQZ4",
       "sort_order": 2
     },
     {
-      "session_id": "r8-june",
-      "member_name": "関谷守彦",
-      "faction": "日本共産党",
+      "session_id": "r8-december",
+      "member_name": "住田清美",
+      "faction": null,
       "topics": [
-        "放課後児童クラブの昼食について",
-        "保育所の育休退園について",
-        "財政シミュレーションについて",
-        "新庁舎建設について"
+        "飛騨市図書館の活用について",
+        "不登校児の理解や居場所づくりについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/0802tuukokuichirann.pdf",
+      "source_url": "https://www.youtube.com/watch?v=JcYQzK-TwwM",
       "sort_order": 3
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "馬渕ひろし",
-      "faction": "無会派",
-      "topics": [
-        "瑞穂市都市計画マスタープラン改定について",
-        "電子地域通貨“かきりんpay（仮）”について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/0802tuukokuichirann.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "宮川頌健",
-      "faction": "創緑会",
-      "topics": [
-        "指定ゴミ袋の価格、品質及び安定供給について",
-        "地域未来戦略交付金等の国交付金の戦略的活用について",
-        "英語検定以外の各種検定への受験料補助について",
-        "子どもの通学環境における交通安全及び熱中症対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/0802tuukokuichirann.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "若園五朗",
-      "faction": "新生クラブ",
-      "topics": [
-        "部活動の送迎車両の安全管理体制について",
-        "犀川上流部の美江寺橋歩道橋以東の整備について",
-        "誰もが安心して暮らせるまち"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/0802tuukokuichirann.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "広瀬守克",
-      "faction": "創緑会",
-      "topics": [
-        "瑞穂市の防災・減災、人口減少対策と今後のまちづくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/0802tuukokuichirann.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "今井充子",
-      "faction": "創緑会",
-      "topics": [
-        "プレコンセプションケアについて",
-        "地域子育て支援センター事業及び保育体制強化事業について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/0802tuukokuichirann.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "北村彰敏",
-      "faction": "無会派",
-      "topics": [
-        "特定外来生物クビアカツヤカミキリの被害に備える瑞穂市の体制整備について",
-        "管理不全空き地への対応と土地の利活用への影響について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/0802tuukokuichirann.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "鳥居佳史",
-      "faction": "市民の会",
-      "topics": [
-        "3大事業と財政計画について",
-        "新庁舎建設に関して",
-        "自治会の水路清掃について",
-        "ゴミ屋敷条例の制定に向けて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/0802tuukokuichirann.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "森清一",
-      "faction": "創緑会",
-      "topics": [
-        "「瑞穂市ゼロカーボンシティ宣言」の取り組みについて",
-        "小中学校のプール（水泳授業）について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/0802tuukokuichirann.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "横田真澄",
-      "faction": "創緑会",
-      "topics": [
-        "防災気象情報の新体系への対応について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/0802tuukokuichirann.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "関谷英樹",
-      "faction": "無会派",
-      "topics": [
-        "学校給食について",
-        "西小・中小学校の児童数増加を目指した「教育移住」の提案",
-        "豪雨被害の軽減に向けた田んぼダムについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/0802tuukokuichirann.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "藤橋直樹",
-      "faction": "創緑会",
-      "topics": [
-        "県が推進する政策オリンピックについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/0802tuukokuichirann.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "今井充子",
-      "faction": "創緑会",
-      "topics": [
-        "ふるさと住民登録制度を活用した関係人口の創出について",
-        "自転車通学生徒の命を守る安全対策について",
-        "子どもの声を市政に生かす仕組みと、こどもまんなかのまちづくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/r83tippansitsumontuukokujikouichiran.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "棚橋敏明",
-      "faction": "無会派",
-      "topics": [
-        "災害について",
-        "通学路の安全確保について",
-        "穂積駅南土地区画整理事業について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/r83tippansitsumontuukokujikouichiran.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "関谷守彦",
-      "faction": "日本共産党",
-      "topics": [
-        "就学援助制度について",
-        "桜並木の保護について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/r83tippansitsumontuukokujikouichiran.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "馬渕ひろし",
-      "faction": "無会派",
-      "topics": [
-        "学校運営協議会と地域学校協働本部の活性化について",
-        "小学校における遊具の充実と校庭・体育館の放課後活用について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/r83tippansitsumontuukokujikouichiran.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "庄田昭人",
-      "faction": "有隣クラブ",
-      "topics": [
-        "下水道事業について",
-        "敬老事業について",
-        "真夏の災害対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/r83tippansitsumontuukokujikouichiran.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "広瀬守克",
-      "faction": "創緑会",
-      "topics": [
-        "猛暑の中での災害対策",
-        "瑞穂市の体育施設の整備について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/r83tippansitsumontuukokujikouichiran.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "鳥居佳史",
-      "faction": "市民の会",
-      "topics": [
-        "新庁舎建設について",
-        "財政計画について",
-        "想定外の災害に対する対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/r83tippansitsumontuukokujikouichiran.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "関谷英樹",
-      "faction": "無会派",
-      "topics": [
-        "柔軟剤などの香害について",
-        "不登校の子たちへの給食提供について",
-        "農地バンクの活用について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/r83tippansitsumontuukokujikouichiran.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "杉原克巳",
-      "faction": "みずほ令和の会",
-      "topics": [
-        "都市計画マスタープラン改定について",
-        "令和6年度県内市別財政指標比較について",
-        "岐阜県・全国工場立地状況分析と企業誘致活動"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/r83tippansitsumontuukokujikouichiran.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "森清一",
-      "faction": "創緑会",
-      "topics": [
-        "瑞穂市内の企業誘致について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/r83tippansitsumontuukokujikouichiran.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "宮川頌健",
-      "faction": "創緑会",
-      "topics": [
-        "遊休農地について",
-        "電子投票について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/r83tippansitsumontuukokujikouichiran.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "若園五朗",
-      "faction": "新生クラブ",
-      "topics": [
-        "皇女和宮150回忌記念事業について",
-        "物価高騰対策について",
-        "保育施設の待機児童対策・乳児等通園支援事業について",
-        "ふるさと納税の推進について",
-        "誰もが安心して暮らせる都市（まち）について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/r83tippansitsumontuukokujikouichiran.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "北村彰敏",
-      "faction": "無会派",
-      "topics": [
-        "5歳児健康診査と就学前の切れ目のない支援について",
-        "スケートボードを安心して楽しめる場所づくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/r83tippansitsumontuukokujikouichiran.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "横田真澄",
-      "faction": "創緑会",
-      "topics": [
-        "こども誰でも通園制度及び土曜保育について",
-        "不登校対応について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.mizuho.lg.jp/secure/15506/r83tippansitsumontuukokujikouichiran.pdf",
-      "sort_order": 14
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "宮川頌健",
+      "name": "佐藤克成",
       "role": null,
-      "faction": "創緑会",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
+      "faction": null,
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/34592.pdf"
     },
     {
       "seat_number": 2,
-      "name": "横田真澄",
+      "name": "中田利昭",
       "role": null,
-      "faction": "創緑会",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
+      "faction": null,
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/34592.pdf"
     },
     {
       "seat_number": 3,
-      "name": "北村彰敏",
+      "name": "小笠原美保子",
       "role": null,
-      "faction": "無会派",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
+      "faction": null,
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/34592.pdf"
     },
     {
       "seat_number": 4,
-      "name": "関谷英樹",
+      "name": "水上雅廣",
       "role": null,
-      "faction": "無会派",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
-    },
-    {
-      "seat_number": 5,
-      "name": "今井充子",
-      "role": null,
-      "faction": "創緑会",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
+      "faction": null,
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/34592.pdf"
     },
     {
       "seat_number": 6,
-      "name": "広瀬守克",
+      "name": "上ケ吹豊孝",
       "role": null,
-      "faction": "創緑会",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
+      "faction": null,
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/34592.pdf"
     },
     {
       "seat_number": 7,
-      "name": "藤橋直樹",
-      "role": "副議長",
-      "faction": "創緑会",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
+      "name": "森要",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/34592.pdf"
     },
     {
       "seat_number": 8,
-      "name": "若原達夫",
+      "name": "井端浩二",
       "role": null,
       "faction": null,
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/34592.pdf"
     },
     {
       "seat_number": 9,
-      "name": "鳥居佳史",
-      "role": null,
-      "faction": "市民の会",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
+      "name": "澤史朗",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/34592.pdf"
     },
     {
       "seat_number": 10,
-      "name": "関谷守彦",
-      "role": null,
-      "faction": "日本共産党",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
+      "name": "住田清美",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/34592.pdf"
     },
     {
       "seat_number": 11,
-      "name": "森清一",
+      "name": "前川文博",
       "role": null,
-      "faction": "創緑会",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
+      "faction": null,
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/34592.pdf"
     },
     {
       "seat_number": 12,
-      "name": "馬渕ひろし",
+      "name": "野村勝憲",
       "role": null,
-      "faction": "無会派",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
+      "faction": null,
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/34592.pdf"
     },
     {
       "seat_number": 13,
-      "name": "今木啓一郎",
+      "name": "籠山恵美子",
       "role": null,
-      "faction": "有隣クラブ",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
+      "faction": null,
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/34592.pdf"
     },
     {
       "seat_number": 14,
-      "name": "杉原克巳",
+      "name": "高原邦子",
       "role": null,
-      "faction": "みずほ令和の会",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
-    },
-    {
-      "seat_number": 15,
-      "name": "棚橋敏明",
-      "role": null,
-      "faction": "無会派",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
-    },
-    {
-      "seat_number": 16,
-      "name": "庄田昭人",
-      "role": null,
-      "faction": "有隣クラブ",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
-    },
-    {
-      "seat_number": 17,
-      "name": "若井千尋",
-      "role": "議長",
-      "faction": "公明党",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
-    },
-    {
-      "seat_number": 18,
-      "name": "若園五朗",
-      "role": null,
-      "faction": "新生クラブ",
-      "source_url": "http://www.city.mizuho.lg.jp/secure/15805/r82t3.pdf"
+      "faction": null,
+      "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/34592.pdf"
     }
   ]
 }
